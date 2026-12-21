@@ -1,7 +1,7 @@
 # 天衍 · AI 网文创作系统
 
 [![License: Non-Commercial](https://img.shields.io/badge/License-Non--Commercial-orange.svg)](LICENSE)
-[![Version: 1.0.8](https://img.shields.io/badge/Version-1.0.8-blue.svg)](https://github.com/zy-zmc/tianyan)
+[![Version: 1.0.8](https://img.shields.io/badge/Version-1.0.8-blue.svg)](https://github.com/zy-zmc/tianyan-novel-ai-writer)
 ![.NET 10](https://img.shields.io/badge/.NET-10.0-purple.svg)
 ![WPF](https://img.shields.io/badge/UI-WPF-0078D6.svg)
 ![Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
