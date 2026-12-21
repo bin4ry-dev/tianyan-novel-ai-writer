@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Reset &amp; wipe</value>
+  </data>
+  <data name="SectionReset" xml:space="preserve">
+    <value>What to reset</value>
+  </data>
+  <data name="SectionCleanup" xml:space="preserve">
+    <value>What to wipe</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="CheckSelected" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="FieldBulk" xml:space="preserve">
+    <value>Bulk</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Path</value>
+  </data>
+  <data name="FieldDetail" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="FieldChildren" xml:space="preserve">
+    <value>Contents</value>
+  </data>
+  <data name="AccessScopes" xml:space="preserve">
+    <value>Scope list</value>
+  </data>
+  <data name="ButtonSelectAll" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="ButtonSelectNone" xml:space="preserve">
+    <value>Select none</value>
+  </data>
+  <data name="ButtonReset" xml:space="preserve">
+    <value>Reset selected</value>
+  </data>
+  <data name="ButtonClean" xml:space="preserve">
+    <value>Wipe selected</value>
+  </data>
+  <data name="ButtonToCleanup" xml:space="preserve">
+    <value>Switch to wipe</value>
+  </data>
+  <data name="ButtonToReset" xml:space="preserve">
+    <value>Switch to reset</value>
+  </data>
+  <data name="ButtonRestart" xml:space="preserve">
+    <value>Restart now</value>
+  </data>
+  <data name="StatusEmptyPreview" xml:space="preserve">
+    <value>Select an item above to see its path and details</value>
+  </data>
+  <data name="HintScopes" xml:space="preserve">
+    <value>Tick the settings you want to restore to factory defaults. Resetting writes to disk and takes effect right away, using the same defaults as the “Restore defaults” button on each page. Your works, backup restore points, logs and crash reports are never touched. This cannot be undone.</value>
+  </data>
+  <data name="HintCleanup" xml:space="preserve">
+    <value>Choose from framework data, business data, service data and logs. Settings, custom content and history in the selected areas are permanently deleted. Works, chapters and conversations are preserved. To delete a work, use My works.</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>Click any row above and the panel below shows its disk path and what gets cleaned; wipe scopes also list the subfolders and files the area currently holds so you can confirm what will go.</value>
+  </data>
+  <data name="HintRestart" xml:space="preserve">
+    <value>After wiping data, restart so every feature reloads from a clean state. Language and regional format only take full effect after a restart; everything else applies immediately.</value>
+  </data>
+  <data name="ConfirmTitle" xml:space="preserve">
+    <value>Reset settings?</value>
+  </data>
+  <data name="ConfirmButton" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="PurgeTitle" xml:space="preserve">
+    <value>Wipe the selected data?</value>
+  </data>
+  <data name="PurgeButton" xml:space="preserve">
+    <value>Wipe</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>Canceled. Items already processed are not rolled back.</value>
+  </data>
+  <data name="StatusRestartFailed" xml:space="preserve">
+    <value>Restart is unavailable. Close and reopen the app manually.</value>
+  </data>
+  <data name="NotifyTitle" xml:space="preserve">
+    <value>Settings reset</value>
+  </data>
+  <data name="PurgeNotifyTitle" xml:space="preserve">
+    <value>Data wiped</value>
+  </data>
+  <data name="AreaFramework" xml:space="preserve">
+    <value>Framework data</value>
+  </data>
+  <data name="AreaModules" xml:space="preserve">
+    <value>Business data</value>
+  </data>
+  <data name="AreaServices" xml:space="preserve">
+    <value>Service data</value>
+  </data>
+  <data name="AreaLog" xml:space="preserve">
+    <value>Logs</value>
+  </data>
+  <data name="DetailReset" xml:space="preserve">
+    <value>Restores this feature's settings to their defaults and takes effect on save. Works, backup restore points and logs are unaffected; this cannot be undone.</value>
+  </data>
+  <data name="DetailFramework" xml:space="preserve">
+    <value>Settings, data and caches for framework-layer features (appearance, general, data, platform) under Storage\Framework. Wiping returns them to their first-run state.</value>
+  </data>
+  <data name="DetailModules" xml:space="preserve">
+    <value>Settings, usage and history for features like models, prompts, skill packs and works under Storage\Modules. Wiping also removes their user-created content.</value>
+  </data>
+  <data name="DetailServices" xml:space="preserve">
+    <value>Runtime data written by service implementations under Storage\Services. It is rebuilt automatically on the next run.</value>
+  </data>
+  <data name="DetailLog" xml:space="preserve">
+    <value>Run log files under Storage\Log. Deleting them does not affect features; today's log, still open for writing, may be skipped.</value>
+  </data>
+  <data name="ConfirmMessage" xml:space="preserve">
+    <value>{0} selected areas will be reset to their defaults and take effect immediately.
+
+Your works, backup restore points, logs and crash reports are unaffected, but this cannot be undone.</value>
+  </data>
+  <data name="PurgeMessage" xml:space="preserve">
+    <value>This permanently deletes all data in the {0} selected areas. Your works, chapters and conversations will be preserved. Continue?</value>
+  </data>
+  <data name="StatusReset" xml:space="preserve">
+    <value>Reset {0} areas to their defaults</value>
+  </data>
+  <data name="StatusResetWithFailures" xml:space="preserve">
+    <value>Reset {0} areas, {1} failed. See the log for why.</value>
+  </data>
+  <data name="NotifyMessage" xml:space="preserve">
+    <value>{0} areas are back to their default values</value>
+  </data>
+  <data name="StatusPurging" xml:space="preserve">
+    <value>Wiping… {0}%</value>
+  </data>
+  <data name="StatusPurged" xml:space="preserve">
+    <value>Cleared {0} areas</value>
+  </data>
+  <data name="StatusPurgedWithSkips" xml:space="preserve">
+    <value>Cleared {0} areas, skipped {1} items in use</value>
+  </data>
+  <data name="PurgeNotifyMessage" xml:space="preserve">
+    <value>Cleared data in {0} areas</value>
+  </data>
+</root>

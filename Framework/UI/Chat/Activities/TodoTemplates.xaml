@@ -1,0 +1,336 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:chat="clr-namespace:TY.Framework.UI.Chat">
+
+    <BooleanToVisibilityConverter x:Key="BooleanToVisibility" />
+    <chat:TextFilledConverter x:Key="ChatTextFilled" />
+    <chat:ChatExpandNameConverter x:Key="ChatExpandName" />
+    <chat:ChatTodoStatusConverter x:Key="ChatTodoStatus" />
+
+    <PathGeometry x:Key="TodoRingGeometry" Figures="M8,2 A6,6 0 1 1 7.99,2 Z" />
+
+    <PathGeometry x:Key="TodoArcGeometry" Figures="M8,2 A6,6 0 0 1 14,8" />
+
+    <PathGeometry x:Key="TodoDiscGeometry" Figures="M8,1.4 A6.6,6.6 0 1 1 7.99,1.4 Z" />
+
+    <PathGeometry x:Key="TodoCheckGeometry" Figures="M5.1,8.2 L7.1,10.2 L10.9,6.1" />
+
+    <PathGeometry x:Key="TodoBangGeometry" Figures="M8,4.4 L8,8.7 M8,10.5 A0.95,0.95 0 1 1 7.99,10.5 Z" />
+
+    <PathGeometry x:Key="TodoBlockGeometry" Figures="M5.7,5.7 H10.3 V10.3 H5.7 Z" />
+
+    <Style x:Key="ChatTodoMarkStyle" TargetType="Path">
+        <Setter Property="Width" Value="16" />
+        <Setter Property="Height" Value="16" />
+        <Setter Property="Stretch" Value="None" />
+        <Setter Property="StrokeThickness" Value="1.5" />
+        <Setter Property="Data" Value="{StaticResource TodoRingGeometry}" />
+        <Setter Property="Stroke" Value="{DynamicResource IconTrackBrush}" />
+        <Setter Property="Fill" Value="{x:Null}" />
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding State}" Value="Running">
+                <Setter Property="Data" Value="{StaticResource TodoArcGeometry}" />
+                <Setter Property="Stroke" Value="{DynamicResource ShellAccentBrush}" />
+                <Setter Property="StrokeThickness" Value="1.8" />
+                <Setter Property="StrokeStartLineCap" Value="Round" />
+                <Setter Property="StrokeEndLineCap" Value="Round" />
+            </DataTrigger>
+            <MultiDataTrigger>
+                <MultiDataTrigger.Conditions>
+                    <Condition Binding="{Binding State}" Value="Running" />
+                    <Condition Binding="{Binding IsVisible, RelativeSource={RelativeSource Self}}" Value="True" />
+                </MultiDataTrigger.Conditions>
+                <MultiDataTrigger.EnterActions>
+                    <BeginStoryboard x:Name="TodoSpin">
+                        <Storyboard>
+                            <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(RotateTransform.Angle)"
+                                             From="0"
+                                             To="360"
+                                             Duration="0:0:1"
+                                             RepeatBehavior="Forever" />
+                        </Storyboard>
+                    </BeginStoryboard>
+                </MultiDataTrigger.EnterActions>
+                <MultiDataTrigger.ExitActions>
+                    <RemoveStoryboard BeginStoryboardName="TodoSpin" />
+                </MultiDataTrigger.ExitActions>
+            </MultiDataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Done">
+                <Setter Property="Data" Value="{StaticResource TodoDiscGeometry}" />
+                <Setter Property="Fill" Value="{DynamicResource IconOkBrush}" />
+                <Setter Property="Stroke" Value="{x:Null}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Partial">
+                <Setter Property="Data" Value="{StaticResource TodoDiscGeometry}" />
+                <Setter Property="Fill" Value="{DynamicResource IconWarnBrush}" />
+                <Setter Property="Stroke" Value="{x:Null}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Stopped">
+                <Setter Property="Data" Value="{StaticResource TodoDiscGeometry}" />
+                <Setter Property="Fill" Value="{DynamicResource ShellDangerBrush}" />
+                <Setter Property="Stroke" Value="{x:Null}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Skipped">
+                <Setter Property="StrokeDashArray" Value="2.6 2.4" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style x:Key="ChatTodoGlyphStyle" TargetType="Path">
+        <Setter Property="Width" Value="16" />
+        <Setter Property="Height" Value="16" />
+        <Setter Property="Stretch" Value="None" />
+        <Setter Property="StrokeThickness" Value="1.7" />
+        <Setter Property="StrokeStartLineCap" Value="Round" />
+        <Setter Property="StrokeEndLineCap" Value="Round" />
+        <Setter Property="StrokeLineJoin" Value="Round" />
+        <Setter Property="IsHitTestVisible" Value="False" />
+        <Setter Property="Visibility" Value="Collapsed" />
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding State}" Value="Done">
+                <Setter Property="Visibility" Value="Visible" />
+                <Setter Property="Data" Value="{StaticResource TodoCheckGeometry}" />
+                <Setter Property="Stroke" Value="{DynamicResource ShellContentBrush}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Partial">
+                <Setter Property="Visibility" Value="Visible" />
+                <Setter Property="Data" Value="{StaticResource TodoBangGeometry}" />
+                <Setter Property="Stroke" Value="{DynamicResource ShellContentBrush}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Stopped">
+                <Setter Property="Visibility" Value="Visible" />
+                <Setter Property="Data" Value="{StaticResource TodoBlockGeometry}" />
+                <Setter Property="Stroke" Value="{x:Null}" />
+                <Setter Property="Fill" Value="{DynamicResource ShellContentBrush}" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style x:Key="ChatTodoTitleStyle" TargetType="TextBlock">
+        <Setter Property="TextWrapping" Value="Wrap" />
+        <Setter Property="Foreground" Value="{DynamicResource ShellForegroundBrush}" />
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding State}" Value="Pending">
+                <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Running">
+                <Setter Property="Foreground" Value="{DynamicResource ShellAccentBrush}" />
+                <Setter Property="FontWeight" Value="SemiBold" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Stopped">
+                <Setter Property="Foreground" Value="{DynamicResource ShellDangerBrush}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Skipped">
+                <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+                <Setter Property="TextDecorations" Value="Strikethrough" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+
+    <DataTemplate x:Key="ChatTodoRowTemplate" DataType="{x:Type chat:ChatTodo}">
+        <Border x:Name="Row"
+                Margin="-4,1"
+                Padding="4,2"
+                CornerRadius="4"
+                Background="Transparent"
+                AutomationProperties.Name="{Binding Title}"
+                AutomationProperties.ItemStatus="{Binding State, Converter={StaticResource ChatTodoStatus}}">
+            <Grid ColumnDefinitions="Auto,*">
+                <Grid Grid.Column="0" Margin="0,2,0,0" VerticalAlignment="Top">
+                    <Path x:Name="Track"
+                          Width="16"
+                          Height="16"
+                          Stretch="None"
+                          Data="{StaticResource TodoRingGeometry}"
+                          Stroke="{DynamicResource ShellAccentBrush}"
+                          StrokeThickness="1.8"
+                          Opacity="0.25"
+                          Visibility="Collapsed" />
+                    <Path x:Name="Mark"
+                          Style="{StaticResource ChatTodoMarkStyle}"
+                          RenderTransformOrigin="0.5,0.5">
+                        <Path.RenderTransform>
+                            <RotateTransform Angle="0" />
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path x:Name="Glyph" Style="{StaticResource ChatTodoGlyphStyle}" />
+                </Grid>
+                <StackPanel Grid.Column="1" Margin="7,0,0,0">
+                    <TextBlock Style="{StaticResource ChatTodoTitleStyle}" Text="{Binding Title}" />
+                    <TextBlock x:Name="Note"
+                               Margin="0,1,0,0"
+                               Text="{x:Static chat:ChatText.StatusTodoSkipped}"
+                               TextWrapping="Wrap"
+                               FontSize="{DynamicResource AppFontSizeSmall}"
+                               Foreground="{DynamicResource ShellMutedBrush}"
+                               Visibility="Collapsed" />
+                    <TextBlock x:Name="Detail"
+                               Margin="0,1,0,0"
+                               Text="{Binding Detail}"
+                               TextWrapping="Wrap"
+                               FontSize="{DynamicResource AppFontSizeSmall}"
+                               Foreground="{DynamicResource ShellDangerBrush}"
+                               Visibility="Collapsed" />
+                </StackPanel>
+            </Grid>
+        </Border>
+        <DataTemplate.Triggers>
+            <DataTrigger Binding="{Binding State}" Value="Running">
+                <Setter TargetName="Row" Property="Background" Value="{DynamicResource ShellSelectionHoverBrush}" />
+                <Setter TargetName="Track" Property="Visibility" Value="Visible" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding State}" Value="Skipped">
+                <Setter TargetName="Note" Property="Visibility" Value="Visible" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding HasDetail}" Value="True">
+                <Setter TargetName="Detail" Property="Visibility" Value="Visible" />
+            </DataTrigger>
+        </DataTemplate.Triggers>
+    </DataTemplate>
+
+    <Style x:Key="ChatTodoFoldStyle" TargetType="ToggleButton">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Padding" Value="2,1" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ToggleButton">
+                    <Border x:Name="Surface"
+                            Background="{TemplateBinding Background}"
+                            CornerRadius="4"
+                            Padding="{TemplateBinding Padding}">
+                        <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                          VerticalAlignment="Center" />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="Surface" Property="Background" Value="{DynamicResource ShellFieldHoverBrush}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <DataTemplate x:Key="ChatProgressTemplate" DataType="{x:Type chat:ChatBubble}">
+        <Border x:Name="Surface"
+                Margin="0,4,0,11"
+                HorizontalAlignment="Stretch"
+                Padding="10,8"
+                CornerRadius="8"
+                Background="{DynamicResource ShellFieldBrush}"
+                BorderBrush="{DynamicResource ShellGlassBorderBrush}"
+                BorderThickness="1">
+            <Grid ColumnDefinitions="*,Auto">
+                <StackPanel Grid.Column="0" VerticalAlignment="Center">
+                    <ToggleButton x:Name="Fold"
+                                  Style="{StaticResource ChatTodoFoldStyle}"
+                                  IsChecked="{Binding IsExpanded, Mode=TwoWay}"
+                                  ToolTip="{Binding IsExpanded, Converter={StaticResource ChatExpandName}}"
+                                  AutomationProperties.Name="{Binding IsExpanded, Converter={StaticResource ChatExpandName}}">
+                        <Grid ColumnDefinitions="*,Auto" HorizontalAlignment="Left">
+                            <TextBlock x:Name="Title"
+                                       Grid.Column="0"
+                                       Text="{Binding Header}"
+                                       TextWrapping="Wrap" />
+                            <TextBlock x:Name="Chevron"
+                                       Grid.Column="1"
+                                       Margin="8,0,0,0"
+                                       VerticalAlignment="Center"
+                                       Text="&gt;"
+                                       Foreground="{DynamicResource ShellMutedBrush}"
+                                       RenderTransformOrigin="0.5,0.5"
+                                       Visibility="Collapsed">
+                                <TextBlock.RenderTransform>
+                                    <RotateTransform Angle="0" />
+                                </TextBlock.RenderTransform>
+                            </TextBlock>
+                        </Grid>
+                    </ToggleButton>
+
+                    <ContentControl x:Name="Standing"
+                                    Margin="0,3,0,0"
+                                    Focusable="False"
+                                    Content="{Binding Standing}"
+                                    ContentTemplate="{StaticResource ChatTodoRowTemplate}"
+                                    Visibility="Collapsed" />
+
+                    <TextBlock Margin="0,2,0,0"
+                               Text="{Binding Body}"
+                               TextWrapping="Wrap"
+                               Foreground="{DynamicResource ShellMutedBrush}"
+                               FontSize="{DynamicResource AppFontSizeSmall}"
+                               Visibility="{Binding Body, Converter={StaticResource ChatTextFilled}}" />
+
+                    <Border x:Name="List"
+                            Margin="0,7,0,0"
+                            Padding="0,7,0,0"
+                            BorderBrush="{DynamicResource ShellGlassBorderBrush}"
+                            BorderThickness="0,1,0,0"
+                            Visibility="Collapsed">
+                        <ItemsControl ItemsSource="{Binding Todos}"
+                                      ItemTemplate="{StaticResource ChatTodoRowTemplate}"
+                                      Focusable="False"
+                                      AutomationProperties.Name="{x:Static chat:ChatText.AccessPlanSteps}">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <StackPanel />
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                        </ItemsControl>
+                    </Border>
+                </StackPanel>
+
+                <Button x:Name="Act"
+                        Grid.Column="1"
+                        Margin="8,0,0,0"
+                        Padding="12,4"
+                        VerticalAlignment="Center"
+                        Content="{Binding Action}"
+                        Visibility="{Binding Action, Converter={StaticResource ChatTextFilled}}"
+                        Command="{Binding DataContext.ActCommand, RelativeSource={RelativeSource AncestorType={x:Type ItemsControl}}}"
+                        CommandParameter="{Binding}"
+                        AutomationProperties.Name="{Binding Action}" />
+            </Grid>
+        </Border>
+        <DataTemplate.Triggers>
+            <DataTrigger Binding="{Binding HasTodos}" Value="False">
+                <Setter TargetName="Fold" Property="IsHitTestVisible" Value="False" />
+                <Setter TargetName="Fold" Property="Focusable" Value="False" />
+                <Setter TargetName="Fold" Property="Cursor" Value="Arrow" />
+                <Setter TargetName="Fold" Property="ToolTip" Value="{x:Null}" />
+                <Setter TargetName="Fold" Property="AutomationProperties.Name" Value="{Binding Header}" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding HasTodos}" Value="True">
+                <Setter TargetName="Surface" Property="BorderBrush" Value="{DynamicResource ShellAccentBrush}" />
+                <Setter TargetName="Title" Property="FontWeight" Value="SemiBold" />
+                <Setter TargetName="Chevron" Property="Visibility" Value="Visible" />
+                <Setter TargetName="Act" Property="VerticalAlignment" Value="Top" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding IsExpanded}" Value="True">
+                <Setter TargetName="Chevron" Property="RenderTransform">
+                    <Setter.Value>
+                        <RotateTransform Angle="90" />
+                    </Setter.Value>
+                </Setter>
+            </DataTrigger>
+            <MultiDataTrigger>
+                <MultiDataTrigger.Conditions>
+                    <Condition Binding="{Binding HasTodos}" Value="True" />
+                    <Condition Binding="{Binding IsExpanded}" Value="True" />
+                </MultiDataTrigger.Conditions>
+                <Setter TargetName="List" Property="Visibility" Value="Visible" />
+            </MultiDataTrigger>
+            <MultiDataTrigger>
+                <MultiDataTrigger.Conditions>
+                    <Condition Binding="{Binding HasStanding}" Value="True" />
+                    <Condition Binding="{Binding IsExpanded}" Value="False" />
+                </MultiDataTrigger.Conditions>
+                <Setter TargetName="Standing" Property="Visibility" Value="Visible" />
+            </MultiDataTrigger>
+        </DataTemplate.Triggers>
+    </DataTemplate>
+
+</ResourceDictionary>

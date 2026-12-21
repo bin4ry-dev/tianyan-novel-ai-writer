@@ -1,0 +1,34 @@
+<Project>
+
+  <ItemGroup>
+    <Page Include="..\..\Services\Modules\**\*.xaml"
+          Link="Services\Modules\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Services\Modules\**\*.cs"
+             Link="Services\Modules\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Services\Framework\**\*.cs"
+             Link="Services\Framework\%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\Services\Framework\**\Resources\*.resx"
+                      Link="Services\Framework\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\Services\Modules\**\Resources\**\*.onnx"
+             Link="Services\Modules\%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Services\Modules\**\Resources\**\*.txt"
+             Link="Services\Modules\%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Services\Modules\**\Resources\**\*.json"
+             Link="Services\Modules\%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

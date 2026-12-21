@@ -1,0 +1,70 @@
+<Project>
+
+  <ItemGroup>
+    <Page Include="..\..\Framework\Common\**\*.xaml"
+          Link="Framework\Common\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Framework\Common\**\*.cs"
+             Link="Framework\Common\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\..\Framework\UI\**\*.xaml"
+          Link="Framework\UI\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Framework\UI\**\*.cs"
+             Link="Framework\UI\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Resource Include="..\..\Framework\UI\Controls\Icons\**\*.ico"
+              Link="Framework\UI\Controls\Icons\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Resource Include="..\..\Framework\UI\Controls\Icons\**\*.png"
+              Link="Framework\UI\Controls\Icons\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Resource Include="..\..\Framework\UI\Fonts\**\*.ttf"
+              Link="Framework\UI\Fonts\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Resource Include="..\..\Framework\UI\Fonts\**\*.otf"
+              Link="Framework\UI\Fonts\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\..\Framework\Appearance\**\*.xaml"
+          Link="Framework\Appearance\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Framework\Appearance\**\*.cs"
+             Link="Framework\Appearance\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\..\Framework\General\**\*.xaml"
+          Link="Framework\General\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Framework\General\**\*.cs"
+             Link="Framework\General\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\..\Framework\Data\**\*.xaml"
+          Link="Framework\Data\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Framework\Data\**\*.cs"
+             Link="Framework\Data\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\Framework\**\Resources\*.resx"
+                      Link="Framework\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\..\Framework\Platform\**\*.xaml"
+          Link="Framework\Platform\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Framework\Platform\**\*.cs"
+             Link="Framework\Platform\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

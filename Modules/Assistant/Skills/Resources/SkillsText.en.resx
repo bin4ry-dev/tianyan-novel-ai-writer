@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Skills</value>
+  </data>
+  <data name="PageAssembly" xml:space="preserve">
+    <value>Skill assembly</value>
+  </data>
+  <data name="PageListing" xml:space="preserve">
+    <value>Skill list</value>
+  </data>
+  <data name="SectionList" xml:space="preserve">
+    <value>Skill list</value>
+  </data>
+  <data name="SectionListSet" xml:space="preserve">
+    <value>Skill list ({0})</value>
+  </data>
+  <data name="SectionEditor" xml:space="preserve">
+    <value>Editor</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="SectionView" xml:space="preserve">
+    <value>Skill preview</value>
+  </data>
+  <data name="AccessList" xml:space="preserve">
+    <value>Skill list</value>
+  </data>
+  <data name="FieldTitle" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="FieldPrompt" xml:space="preserve">
+    <value>Prompt</value>
+  </data>
+  <data name="FieldPurpose" xml:space="preserve">
+    <value>Model purpose</value>
+  </data>
+  <data name="FieldOrchestration" xml:space="preserve">
+    <value>Orchestration</value>
+  </data>
+  <data name="FieldOutput" xml:space="preserve">
+    <value>Output shape</value>
+  </data>
+  <data name="FieldChildren" xml:space="preserve">
+    <value>Sub skills</value>
+  </data>
+  <data name="HintList" xml:space="preserve">
+    <value>A skill pack assembles a prompt bucket, a model purpose, an orchestration and an output shape. Built-in packs ship with the app: they cannot be edited or deleted, only switched on and off, while the ones you assemble can be deleted. Toggling Enabled is stored right away, so this page has no save button.</value>
+  </data>
+  <data name="HintSwitch" xml:space="preserve">
+    <value>The list starts on the built-in set; one click switches to the packs you assembled yourself. The two sets are shown separately, and deleting only applies to yours.</value>
+  </data>
+  <data name="HintView" xml:space="preserve">
+    <value>Pick a row in the list and the instructions it assembles show up below: the global rules followed by the prompts of that bucket, read-only.</value>
+  </data>
+  <data name="HintEditor" xml:space="preserve">
+    <value>This page only creates: pick which prompt bucket and which model purpose the pack uses, fill in the name, save, and you have one more pack of your own. The purpose only names a slot; which concrete model that is comes from the assignments on the model page.</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>The preview assembles the current selection on the spot; a missing prompt or a missing sub skill shows up in the status line below.</value>
+  </data>
+  <data name="HintChildren" xml:space="preserve">
+    <value>Sub skills are called by the main pack according to the orchestration: as tools the model itself decides who to call, while pipelines and plan mode run them in order. Enter pack keys separated by commas.</value>
+  </data>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>New pack</value>
+  </data>
+  <data name="ButtonSwitchTo" xml:space="preserve">
+    <value>Switch to {0}</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="LabelBuiltIn" xml:space="preserve">
+    <value>Built-in</value>
+  </data>
+  <data name="LabelUser" xml:space="preserve">
+    <value>Yours</value>
+  </data>
+  <data name="LabelOverridden" xml:space="preserve">
+    <value>Edited</value>
+  </data>
+  <data name="LabelEnabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Delete skill pack</value>
+  </data>
+  <data name="DeleteMessage" xml:space="preserve">
+    <value>Once deleted this assembly is gone. Delete it?</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="StatusDeleted" xml:space="preserve">
+    <value>Deleted</value>
+  </data>
+  <data name="StatusDeleteFailed" xml:space="preserve">
+    <value>Delete failed; another program may be holding the file</value>
+  </data>
+  <data name="StatusEmptyTitle" xml:space="preserve">
+    <value>The name cannot be empty</value>
+  </data>
+  <data name="StatusRunnable" xml:space="preserve">
+    <value>This assembly is complete and can run</value>
+  </data>
+  <data name="ListNoneBuiltIn" xml:space="preserve">
+    <value>The built-in list is empty; the shipped table could not be read</value>
+  </data>
+  <data name="ListNoneUser" xml:space="preserve">
+    <value>No packs of your own yet; assemble one on the skill assembly page</value>
+  </data>
+  <data name="OrchestrationSingle" xml:space="preserve">
+    <value>Single call</value>
+  </data>
+  <data name="OrchestrationTools" xml:space="preserve">
+    <value>Sub skills as tools</value>
+  </data>
+  <data name="OrchestrationPipeline" xml:space="preserve">
+    <value>Fixed pipeline</value>
+  </data>
+  <data name="OrchestrationPlan" xml:space="preserve">
+    <value>Plan first, then run</value>
+  </data>
+  <data name="OutputText" xml:space="preserve">
+    <value>Plain text</value>
+  </data>
+  <data name="OutputStructured" xml:space="preserve">
+    <value>Structured</value>
+  </data>
+  <data name="PurposeChat" xml:space="preserve">
+    <value>Chat</value>
+  </data>
+  <data name="PurposeStructured" xml:space="preserve">
+    <value>Structured output</value>
+  </data>
+  <data name="FieldCategory" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="CategoryManuscript" xml:space="preserve">
+    <value>Manuscript</value>
+  </data>
+  <data name="CategoryPolish" xml:space="preserve">
+    <value>Polish</value>
+  </data>
+  <data name="HintCategory" xml:space="preserve">
+    <value>The category at the top splits skills into Manuscript and Polish by their scope: Manuscript = drafting, Polish = polishing. Pick one and you see only that category; search and paging stay inside it, and both sets — built-in and your own — are split the same way.</value>
+  </data>
+  <data name="StatusMissing" xml:space="preserve">
+    <value>Cannot assemble; missing: {0}</value>
+  </data>
+  <data name="SummaryChildren" xml:space="preserve">
+    <value>{0} sub skills</value>
+  </data>
+</root>

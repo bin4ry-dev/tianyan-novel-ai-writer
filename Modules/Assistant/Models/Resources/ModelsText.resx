@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>模型管理</value>
+  </data>
+  <data name="PageConfig" xml:space="preserve">
+    <value>模型配置</value>
+  </data>
+  <data name="PageParameters" xml:space="preserve">
+    <value>模型参数</value>
+  </data>
+  <data name="ProtocolAuto" xml:space="preserve">
+    <value>自动适配</value>
+  </data>
+  <data name="ProtocolOpenAI" xml:space="preserve">
+    <value>OpenAI 兼容</value>
+  </data>
+  <data name="ProtocolResponses" xml:space="preserve">
+    <value>OpenAI Responses</value>
+  </data>
+  <data name="ProtocolAnthropic" xml:space="preserve">
+    <value>Anthropic 消息协议</value>
+  </data>
+  <data name="ProtocolGemini" xml:space="preserve">
+    <value>Gemini 原生</value>
+  </data>
+  <data name="EndpointOfficial" xml:space="preserve">
+    <value>官方端点</value>
+  </data>
+  <data name="EndpointRelay" xml:space="preserve">
+    <value>中转端点</value>
+  </data>
+  <data name="EndpointReverse" xml:space="preserve">
+    <value>反代端点</value>
+  </data>
+  <data name="ProviderZhipu" xml:space="preserve">
+    <value>智谱</value>
+  </data>
+  <data name="ProviderQwen" xml:space="preserve">
+    <value>通义千问</value>
+  </data>
+  <data name="ProviderDoubao" xml:space="preserve">
+    <value>火山方舟</value>
+  </data>
+  <data name="ProviderHunyuan" xml:space="preserve">
+    <value>腾讯混元</value>
+  </data>
+  <data name="ProviderSiliconFlow" xml:space="preserve">
+    <value>硅基流动</value>
+  </data>
+  <data name="SectionEndpoint" xml:space="preserve">
+    <value>端点选择</value>
+  </data>
+  <data name="SectionModels" xml:space="preserve">
+    <value>模型清单</value>
+  </data>
+  <data name="SectionAssignments" xml:space="preserve">
+    <value>按用途分配</value>
+  </data>
+  <data name="SectionParameters" xml:space="preserve">
+    <value>模型参数</value>
+  </data>
+  <data name="SectionGeneration" xml:space="preserve">
+    <value>生成参数</value>
+  </data>
+  <data name="SectionCapability" xml:space="preserve">
+    <value>能力与上限</value>
+  </data>
+  <data name="AccessEndpoints" xml:space="preserve">
+    <value>端点列表</value>
+  </data>
+  <data name="AccessModels" xml:space="preserve">
+    <value>模型列表</value>
+  </data>
+  <data name="FieldEndpointKind" xml:space="preserve">
+    <value>端点类型</value>
+  </data>
+  <data name="FieldEndpointName" xml:space="preserve">
+    <value>端点名称</value>
+  </data>
+  <data name="NoticeOfficialEndpointName" xml:space="preserve">
+    <value>官方端点无需输入名称</value>
+  </data>
+  <data name="FieldEndpoint" xml:space="preserve">
+    <value>当前端点</value>
+  </data>
+  <data name="FieldScope" xml:space="preserve">
+    <value>配置层级</value>
+  </data>
+  <data name="FieldListScope" xml:space="preserve">
+    <value>清单范围</value>
+  </data>
+  <data name="FieldModel" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="NoticeModelHeader" xml:space="preserve">
+    <value>模型（{0}）</value>
+  </data>
+  <data name="FieldModelId" xml:space="preserve">
+    <value>模型 ID</value>
+  </data>
+  <data name="FieldKind" xml:space="preserve">
+    <value>种类</value>
+  </data>
+  <data name="FieldProtocol" xml:space="preserve">
+    <value>协议</value>
+  </data>
+  <data name="FieldBaseUrl" xml:space="preserve">
+    <value>端点地址</value>
+  </data>
+  <data name="FieldChatPath" xml:space="preserve">
+    <value>对话路径</value>
+  </data>
+  <data name="FieldHeaders" xml:space="preserve">
+    <value>自定义请求头</value>
+  </data>
+  <data name="FieldKey" xml:space="preserve">
+    <value>密钥</value>
+  </data>
+  <data name="FieldConcurrency" xml:space="preserve">
+    <value>并发上限</value>
+  </data>
+  <data name="FieldEffort" xml:space="preserve">
+    <value>思考强度</value>
+  </data>
+  <data name="FieldTemperature" xml:space="preserve">
+    <value>温度</value>
+  </data>
+  <data name="FieldTopP" xml:space="preserve">
+    <value>Top P</value>
+  </data>
+  <data name="FieldTopK" xml:space="preserve">
+    <value>Top K</value>
+  </data>
+  <data name="FieldMaxOutput" xml:space="preserve">
+    <value>最大输出</value>
+  </data>
+  <data name="FieldSeed" xml:space="preserve">
+    <value>随机种子</value>
+  </data>
+  <data name="FieldFrequencyPenalty" xml:space="preserve">
+    <value>频率惩罚</value>
+  </data>
+  <data name="FieldPresencePenalty" xml:space="preserve">
+    <value>存在惩罚</value>
+  </data>
+  <data name="FieldStop" xml:space="preserve">
+    <value>停止词（多个用英文逗号分隔，最多 8 个）</value>
+  </data>
+  <data name="FieldThinking" xml:space="preserve">
+    <value>思考</value>
+  </data>
+  <data name="FieldBudget" xml:space="preserve">
+    <value>思考预算（token）</value>
+  </data>
+  <data name="FieldShowThinking" xml:space="preserve">
+    <value>回显思考过程</value>
+  </data>
+  <data name="FieldTier" xml:space="preserve">
+    <value>上下文档位</value>
+  </data>
+  <data name="FieldFast" xml:space="preserve">
+    <value>Fast</value>
+  </data>
+  <data name="FieldContext" xml:space="preserve">
+    <value>上下文长度</value>
+  </data>
+  <data name="FieldOutputLimit" xml:space="preserve">
+    <value>最大输出上限</value>
+  </data>
+  <data name="FieldTools" xml:space="preserve">
+    <value>支持工具</value>
+  </data>
+  <data name="FieldVision" xml:space="preserve">
+    <value>支持视觉</value>
+  </data>
+  <data name="FieldAcceptsTemperature" xml:space="preserve">
+    <value>接受温度</value>
+  </data>
+  <data name="ScopeEndpoint" xml:space="preserve">
+    <value>端点级</value>
+  </data>
+  <data name="ScopeModel" xml:space="preserve">
+    <value>模型级</value>
+  </data>
+  <data name="SwitchFollow" xml:space="preserve">
+    <value>跟随</value>
+  </data>
+  <data name="SwitchOn" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="SwitchOff" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="HintEndpointKind" xml:space="preserve">
+    <value>官方：官方地址，内置表直连
+中转：第三方代发聚合服务
+反代：私人架设反向代理</value>
+  </data>
+  <data name="HintEndpointName" xml:space="preserve">
+    <value>中转与反代直接填地址就能用，名称只是给这个端点起个记号，方便在模型清单里认出它。保存之后表单留在这个端点上，改名、改地址、改密钥都是改它这一行；要再加一个端点按「新建端点」。留空就是「中转端点」「反代端点」这两个默认位置。选官方端点时这一格用不上，名字与地址都来自内置表。</value>
+  </data>
+  <data name="HintProtocol" xml:space="preserve">
+    <value>自动适配：中转与反代默认口径。目录统一按 OpenAI 口径拉取，每个模型再按它自己支持的协议或名称判定该走哪套报文，claude 走 Anthropic、gemini 走 Gemini、其余走 OpenAI，同一个地址混装多协议模型也能各自正常调用。
+OpenAI 兼容：只按 OpenAI 报文调用，认准这一种。
+Anthropic 消息协议：Claude 原生，官方端点选它。
+Gemini 原生：Google 原生，官方端点选它。</value>
+  </data>
+  <data name="HintBaseUrl" xml:space="preserve">
+    <value>填服务方给的完整地址，到版本号那一段为止，后面的路径由协议补。</value>
+  </data>
+  <data name="HintBaseUrlOfficial" xml:space="preserve">
+    <value>地址来自内置表，改不了。要换地址就选中转或反代端点。</value>
+  </data>
+  <data name="HintChatPath" xml:space="preserve">
+    <value>留空就用协议自带的路径。网关把对话接口挂在别的路径上时才填，例如 /v1/openai/chat/completions。</value>
+  </data>
+  <data name="HintHeaders" xml:space="preserve">
+    <value>一行一条，写成「名称: 取值」，最多 16 条。密钥不要填在这里，它有自己的输入框。</value>
+  </data>
+  <data name="HintKey" xml:space="preserve">
+    <value>密钥按当前 Windows 账户加密后存盘，换机器解不开，也不会出现在日志里。</value>
+  </data>
+  <data name="HintConcurrency" xml:space="preserve">
+    <value>同一个端点同时最多发几个请求，选「关闭」就不设上限。批量生成撞到限流时选个小数字。</value>
+  </data>
+  <data name="HintModels" xml:space="preserve">
+    <value>清单从端点拉回来，也可以手填一条。启用开关更改后立即生效并保存；测试与删除使用每一行自己的按钮。</value>
+  </data>
+  <data name="HintListScope" xml:space="preserve">
+    <value>清单默认只看当前端点。切到全部端点就能一次看齐所有端点的模型，每一行前面标出它属于哪个端点；这个范围下端点下拉与「手填添加」不可用，因为两者都需要一个确定的端点。全启用、全停用与删除都跟着范围走，按钮文字会说明这一次动的是哪一边。「当前已启用」把清单收窄到已经勾上的模型。</value>
+  </data>
+  <data name="HintAssignments" xml:space="preserve">
+    <value>每档各选一个首选与一个备选，选择后立即生效并保存；主对话的模型下拉只显示「对话」这一档的首选和备选，并默认使用首选。「润色」这一档只给润色子 agent 用，其余十二个域仍走「结构化生成」，润色的首选和备选单独配置。单次请求失败先按退避重试几次，重试都失败才算首选失效：这时自动切到备选，首选进入 15 分钟冷却，冷却结束由备选切回首选试一次；再失败冷却变 30 分钟，还失败变 1 小时，三级到顶不再加长，首选成功一次就把冷却清零。备选也失败时弹窗告知。</value>
+  </data>
+  <data name="HintParameters" xml:space="preserve">
+    <value>这里调的是每个端点自己的参数，改完按保存。取消勾选就把这个端点整个停掉，它下面的模型也一起不可用。</value>
+  </data>
+  <data name="HintScope" xml:space="preserve">
+    <value>端点级改的是这个端点的模板，它下面每个没单独调过的模型都跟着走；模型级只改选中的那一个，改过的格子从此不再跟随模板。</value>
+  </data>
+  <data name="HintGeneration" xml:space="preserve">
+    <value>留空表示跟随上一层：模型级留空跟随端点模板，端点级留空就不发这个参数、用厂商默认。填得不是数字的格子会被当成留空，并在下面点出来是哪几项。</value>
+  </data>
+  <data name="HintCapability" xml:space="preserve">
+    <value>这几项是模型自己的事实，端点级统一不了。一改就不再跟内置产物同步，按「改回自动」能还回去。</value>
+  </data>
+  <data name="HintEndpointState" xml:space="preserve">
+    <value>新配好的端点就是启用状态，按钮上写的是下一步会做的事：写着「停用端点」就是现在启用着，点一下停掉；停掉后按钮变成「启用端点」，密钥、模型清单、参数模板都留着，点回来接着用。配额用完想换一家用一段时间，用这个，不用删端点。</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="ButtonFetch" xml:space="preserve">
+    <value>获取模型并保存</value>
+  </data>
+  <data name="ButtonRefetch" xml:space="preserve">
+    <value>重新获取模型</value>
+  </data>
+  <data name="ButtonTest" xml:space="preserve">
+    <value>测试连接</value>
+  </data>
+  <data name="ButtonTestModel" xml:space="preserve">
+    <value>测试选中模型</value>
+  </data>
+  <data name="ButtonAuto" xml:space="preserve">
+    <value>改回自动</value>
+  </data>
+  <data name="ButtonRemoveEndpoint" xml:space="preserve">
+    <value>删除端点</value>
+  </data>
+  <data name="ButtonNewEndpoint" xml:space="preserve">
+    <value>新建端点</value>
+  </data>
+  <data name="ButtonAddModel" xml:space="preserve">
+    <value>手填添加</value>
+  </data>
+  <data name="ButtonRemoveModel" xml:space="preserve">
+    <value>删除模型</value>
+  </data>
+  <data name="ButtonEnableAll" xml:space="preserve">
+    <value>当前全启用</value>
+  </data>
+  <data name="ButtonDisableAll" xml:space="preserve">
+    <value>当前全停用</value>
+  </data>
+  <data name="ButtonEnableEvery" xml:space="preserve">
+    <value>全部启用</value>
+  </data>
+  <data name="ButtonDisableEvery" xml:space="preserve">
+    <value>全部停用</value>
+  </data>
+  <data name="ButtonEnabledHere" xml:space="preserve">
+    <value>正在启用</value>
+  </data>
+  <data name="ButtonEnabledEvery" xml:space="preserve">
+    <value>全部已启用</value>
+  </data>
+  <data name="ButtonShowAll" xml:space="preserve">
+    <value>显示全部</value>
+  </data>
+  <data name="ButtonRemoveEvery" xml:space="preserve">
+    <value>全部删除</value>
+  </data>
+  <data name="ButtonScopeEvery" xml:space="preserve">
+    <value>切换到全部</value>
+  </data>
+  <data name="ButtonScopeHere" xml:space="preserve">
+    <value>切换到当前</value>
+  </data>
+  <data name="ButtonStopEndpoint" xml:space="preserve">
+    <value>停用端点</value>
+  </data>
+  <data name="ButtonStartEndpoint" xml:space="preserve">
+    <value>启用端点</value>
+  </data>
+  <data name="EndpointsNone" xml:space="preserve">
+    <value>还没有配好的端点，先到模型配置里填一个</value>
+  </data>
+  <data name="ModelsNone" xml:space="preserve">
+    <value>这个端点还没有模型，先填好密钥再获取一次</value>
+  </data>
+  <data name="ModelsNoneEnabled" xml:space="preserve">
+    <value>这个端点还没有启用的模型，先到模型配置里勾一个</value>
+  </data>
+  <data name="ModelsNoneEvery" xml:space="preserve">
+    <value>所有端点都还没有模型，先填好密钥再获取一次</value>
+  </data>
+  <data name="ModelsNoneEnabledEvery" xml:space="preserve">
+    <value>所有端点都还没有启用的模型，先在清单里勾一个</value>
+  </data>
+  <data name="PurposeChat" xml:space="preserve">
+    <value>对话</value>
+  </data>
+  <data name="PurposeStructured" xml:space="preserve">
+    <value>结构化生成</value>
+  </data>
+  <data name="PurposePolish" xml:space="preserve">
+    <value>润色</value>
+  </data>
+  <data name="PurposeEmbedding" xml:space="preserve">
+    <value>嵌入</value>
+  </data>
+  <data name="PurposeImage" xml:space="preserve">
+    <value>绘图</value>
+  </data>
+  <data name="PurposeRerank" xml:space="preserve">
+    <value>重排序</value>
+  </data>
+  <data name="LabelPrimary" xml:space="preserve">
+    <value>首选</value>
+  </data>
+  <data name="LabelFallback" xml:space="preserve">
+    <value>备选</value>
+  </data>
+  <data name="SummaryAssignment" xml:space="preserve">
+    <value>{0}（可用 {1} 个，首选：{2}，备选：{3}）</value>
+  </data>
+  <data name="SummaryAssignmentAlone" xml:space="preserve">
+    <value>{0}（可用 {1} 个，当前：{2}；这一档不设备选，一份索引只认一个模型）</value>
+  </data>
+  <data name="LabelUnset" xml:space="preserve">
+    <value>未指定</value>
+  </data>
+  <data name="LabelBuiltinEmbedding" xml:space="preserve">
+    <value>内置本地模型（离线，不计费）</value>
+  </data>
+  <data name="KindChat" xml:space="preserve">
+    <value>对话</value>
+  </data>
+  <data name="KindEmbedding" xml:space="preserve">
+    <value>嵌入</value>
+  </data>
+  <data name="KindImage" xml:space="preserve">
+    <value>绘图</value>
+  </data>
+  <data name="KindRerank" xml:space="preserve">
+    <value>重排序</value>
+  </data>
+  <data name="LabelStreaming" xml:space="preserve">
+    <value>流式输出</value>
+  </data>
+  <data name="LabelEnabled" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="LabelConcurrencyOff" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="StatusFetching" xml:space="preserve">
+    <value>正在获取模型清单…</value>
+  </data>
+  <data name="StatusFetchFailed" xml:space="preserve">
+    <value>获取失败，检查端点地址与密钥</value>
+  </data>
+  <data name="StatusTesting" xml:space="preserve">
+    <value>正在测试连接…</value>
+  </data>
+  <data name="StatusMismatch" xml:space="preserve">
+    <value>端点通了，但它没按这套协议返回模型目录，换个协议或核对地址</value>
+  </data>
+  <data name="StatusCatalogEmpty" xml:space="preserve">
+    <value>端点通了，密钥也认，但这把密钥名下一个可用模型都没有，换协议拿到的也是同一份空目录；去服务方后台查这把令牌的分组、模型限制与账户状态</value>
+  </data>
+  <data name="StatusWebPage" xml:space="preserve">
+    <value>这个地址回的是网页，不是接口，多半少了版本段：OpenAI 兼容与 Responses 填到 /v1，Gemini 填到 /v1beta，Anthropic 填网关根地址；拿不准就选自动适配并填根地址</value>
+  </data>
+  <data name="StatusUnauthorized" xml:space="preserve">
+    <value>密钥被拒，检查密钥与账户额度</value>
+  </data>
+  <data name="StatusNotFound" xml:space="preserve">
+    <value>地址不对，这个端点上没有模型目录接口</value>
+  </data>
+  <data name="StatusRefused" xml:space="preserve">
+    <value>端点拒绝了这次请求</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>端点前面的网关把请求拦下了，多半是防护或限流，不是密钥问题，稍后再试或换个端点</value>
+  </data>
+  <data name="StatusThrottled" xml:space="preserve">
+    <value>被限流了，把并发上限调小或稍后再试</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>连不上，检查网络与代理设置</value>
+  </data>
+  <data name="StatusInvalidAddress" xml:space="preserve">
+    <value>端点地址无效，请填写以 http:// 或 https:// 开头的完整地址</value>
+  </data>
+  <data name="StatusInvalidRequest" xml:space="preserve">
+    <value>自定义请求项格式无效，请检查请求头名称与内容</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>已保存</value>
+  </data>
+  <data name="StatusSaveFailed" xml:space="preserve">
+    <value>保存失败，已恢复原值</value>
+  </data>
+  <data name="StatusBothFailedTitle" xml:space="preserve">
+    <value>首选与备选都不可用</value>
+  </data>
+  <data name="StatusPrimaryOnlyFailedTitle" xml:space="preserve">
+    <value>这一档只有首选，而它不可用</value>
+  </data>
+  <data name="StatusModelExists" xml:space="preserve">
+    <value>这个模型 ID 已经在清单里了</value>
+  </data>
+  <data name="StatusNewEndpoint" xml:space="preserve">
+    <value>可以开始填新端点了，填好地址与密钥再保存</value>
+  </data>
+  <data name="ConfirmNewEndpoint" xml:space="preserve">
+    <value>放弃正在填的端点地址、密钥与名称，开始新建一个？已经保存过的端点不受影响。</value>
+  </data>
+  <data name="StatusNoEndpoint" xml:space="preserve">
+    <value>先选一个端点</value>
+  </data>
+  <data name="StatusNoModel" xml:space="preserve">
+    <value>先在清单里选一个模型</value>
+  </data>
+  <data name="StatusIgnored" xml:space="preserve">
+    <value>这几项填的不是数字，已按留空处理：{0}</value>
+  </data>
+  <data name="StatusTemplateSaved" xml:space="preserve">
+    <value>已保存，这个端点下 {0} 个模型跟着这份模板走</value>
+  </data>
+  <data name="StatusNoAddress" xml:space="preserve">
+    <value>先把端点地址填上</value>
+  </data>
+  <data name="StatusArtifactMissing" xml:space="preserve">
+    <value>内置表读不到，能力一律走系列兜底</value>
+  </data>
+  <data name="StatusReachable" xml:space="preserve">
+    <value>连接正常，协议对得上，端点上有 {0} 个模型</value>
+  </data>
+  <data name="StatusFetched" xml:space="preserve">
+    <value>获取完成，新增 {0} 个，下架 {1} 个</value>
+  </data>
+  <data name="SummaryEndpointNameHeader" xml:space="preserve">
+    <value>端点名称（上次获取于 {0}）</value>
+  </data>
+  <data name="SummaryArtifact" xml:space="preserve">
+    <value>清单来自端点模型目录，能力来自内置表，内置表里没有的会按系列兜底（内置表更新时间为 {0}，收录 {1} 个模型）。</value>
+  </data>
+  <data name="StatusWithDetail" xml:space="preserve">
+    <value>{0}；端点回话：{1}</value>
+  </data>
+  <data name="StatusFaultUnauthorized" xml:space="preserve">
+    <value>端点拒绝了这把密钥，可能无效、过期，或者没有这个模型的权限</value>
+  </data>
+  <data name="StatusFaultNotFound" xml:space="preserve">
+    <value>端点上找不到这个模型或这个接口地址</value>
+  </data>
+  <data name="StatusFaultThrottled" xml:space="preserve">
+    <value>端点在限流（429），稍后再试</value>
+  </data>
+  <data name="StatusFaultTimeout" xml:space="preserve">
+    <value>等端点响应超时</value>
+  </data>
+  <data name="StatusFaultConnect" xml:space="preserve">
+    <value>连不上端点，建连超时或被拒绝</value>
+  </data>
+  <data name="StatusFaultDns" xml:space="preserve">
+    <value>解析不了端点的域名</value>
+  </data>
+  <data name="StatusFaultTls" xml:space="preserve">
+    <value>和端点握手失败，证书或加密协议谈不下来</value>
+  </data>
+  <data name="StatusFaultProxy" xml:space="preserve">
+    <value>代理不通，到网络设置里核对代理配置</value>
+  </data>
+  <data name="StatusFaultDropped" xml:space="preserve">
+    <value>连接在传输中途断开</value>
+  </data>
+  <data name="StatusFaultTool" xml:space="preserve">
+    <value>工具执行出错，不是模型或网络的问题</value>
+  </data>
+  <data name="StatusFaultUnknown" xml:space="preserve">
+    <value>调用失败，详细原因已写进日志</value>
+  </data>
+  <data name="StatusFaultServer" xml:space="preserve">
+    <value>端点暂时不可用（{0}）</value>
+  </data>
+  <data name="StatusFaultRejected" xml:space="preserve">
+    <value>端点不接受这次请求的内容（{0}）</value>
+  </data>
+  <data name="StatusPrimaryOnlyFailedCause" xml:space="preserve">
+    <value>{0}这一档只配了首选，没有备选可切，它这次失败了：{1}</value>
+  </data>
+  <data name="StatusBothFailedCause" xml:space="preserve">
+    <value>{0}这一档的首选和备选都失败了：{1}</value>
+  </data>
+  <data name="StatusBothFailedMessage" xml:space="preserve">
+    <value>{0}这一档的首选和备选都调用失败了，到模型配置里换一个可用的模型，或者检查端点与网络。</value>
+  </data>
+  <data name="StatusPrimaryOnlyFailedMessage" xml:space="preserve">
+    <value>{0}这一档只配了首选，而它这次调用失败了，到模型配置里给这一档补一个备选，或者检查端点与网络。</value>
+  </data>
+  <data name="StatusStalledMessage" xml:space="preserve">
+    <value>模型连续 {0} 秒没有任何新输出，判定卡住，这次调用已停下。</value>
+  </data>
+  <data name="StatusDeadlineMessage" xml:space="preserve">
+    <value>模型 {0} 秒内没有返回完整结果，这次调用已停下。</value>
+  </data>
+  <data name="StatusModelReachable" xml:space="preserve">
+    <value>{0} 已通过实测，端点成功返回一次应答</value>
+  </data>
+  <data name="StatusKindNotTestable" xml:space="preserve">
+    <value>{0}模型不接对话请求，这一条测不了；它能不能用要等真正用到它的那一步</value>
+  </data>
+  <data name="StatusEndpointAdded" xml:space="preserve">
+    <value>已新建端点 {0}，接着填地址与密钥</value>
+  </data>
+  <data name="StatusEndpointRemoved" xml:space="preserve">
+    <value>已删除端点 {0}，它下面的模型一起清掉了</value>
+  </data>
+  <data name="StatusEndpointStopped" xml:space="preserve">
+    <value>已停用端点 {0}，它下面的模型暂时不参与生成，密钥与模型清单都留着</value>
+  </data>
+  <data name="StatusEndpointStarted" xml:space="preserve">
+    <value>已启用端点 {0}，它下面启用的模型可以正常调用了</value>
+  </data>
+  <data name="StatusModelAdded" xml:space="preserve">
+    <value>已添加并启用 {0}</value>
+  </data>
+  <data name="StatusModelRemoved" xml:space="preserve">
+    <value>已删除 {0}</value>
+  </data>
+  <data name="StatusBulk" xml:space="preserve">
+    <value>已改动 {0} 个模型的启用状态</value>
+  </data>
+  <data name="ConfirmRemoveEndpoint" xml:space="preserve">
+    <value>删除端点 {0}？它的地址、密钥与整份模型清单都会清掉，用到它的默认模型会一并留空。</value>
+  </data>
+  <data name="ConfirmRemoveModel" xml:space="preserve">
+    <value>从清单里删掉 {0}？下次获取模型时它还会回来。</value>
+  </data>
+  <data name="ConfirmRemoveEvery" xml:space="preserve">
+    <value>删掉全部 {0} 个端点？地址、密钥与每一份模型清单都会清掉，按用途分配的首选备选一并留空。密钥是按当前 Windows 账户加密存的，删掉只能一个个重新输。</value>
+  </data>
+  <data name="ConfirmDisableEvery" xml:space="preserve">
+    <value>停用全部 {0} 个端点下的模型？按用途分配的首选备选会一并留空，端点、密钥与模型清单都留着，重新勾选即可恢复。</value>
+  </data>
+  <data name="StatusEveryRemoved" xml:space="preserve">
+    <value>已删除全部 {0} 个端点</value>
+  </data>
+  <data name="DirectiveToolProtocol" xml:space="preserve">
+    <value>你自己没有联网能力，也看不到本地的任何数据；网址里的内容、作品里的条目，都只能通过下面列出的工具取得。需要用到这些内容时第一步就调用工具，不要先下结论说打不开或者看不到，也不要只凭名字和网址猜里面是什么。
+
+调用工具时，单独输出一段：
+&lt;tool_call&gt;
+{"name": "工具名", "arguments": {"参数名": "参数值"}}
+&lt;/tool_call&gt;
+
+arguments 必须是符合该工具参数说明的 JSON 对象。输出这一段之后立刻停下，不要替工具编写结果；工具的结果会用 &lt;tool_response&gt; 包住发回给你，拿到结果再继续。不需要工具时直接回答，不要输出这个标签。</value>
+  </data>
+  <data name="DirectiveToolRequired" xml:space="preserve">
+    <value>这一轮必须调用工具，不要直接回答。</value>
+  </data>
+  <data name="DirectiveToolNamed" xml:space="preserve">
+    <value>这一轮必须调用 {0} 这个工具，不要直接回答，也不要调用别的工具。</value>
+  </data>
+  <data name="DirectiveProbeTool" xml:space="preserve">
+    <value>连通性探测，不做任何事，也不改动任何数据。</value>
+  </data>
+  <data name="DirectiveProbeAsk" xml:space="preserve">
+    <value>调用一次 {0} 这个工具。除了这次调用之外不要输出任何内容。</value>
+  </data>
+</root>

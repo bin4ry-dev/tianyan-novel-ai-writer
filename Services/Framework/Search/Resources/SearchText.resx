@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ToolSearchDescription" xml:space="preserve"><value>联网搜索：传入关键词，跨多个搜索引擎检索公开网页，返回标题、网址与摘要，供你判断要不要进一步抓取正文。用于查资料或按书名找目录页链接。</value></data>
+  <data name="ToolFetchDescription" xml:space="preserve"><value>抓取网页正文：传入一个网址，取回清洗后的正文文本（去脚本、导航与广告），供进一步阅读或分析。只读，不改动任何数据。</value></data>
+  <data name="ArgumentQuery" xml:space="preserve"><value>搜索关键词。</value></data>
+  <data name="ArgumentUrl" xml:space="preserve"><value>要抓取正文的完整网址（http 或 https 开头）。</value></data>
+  <data name="PreviewSearch" xml:space="preserve"><value>联网搜索：{0}</value></data>
+  <data name="PreviewFetch" xml:space="preserve"><value>抓取网页：{0}</value></data>
+  <data name="StatusSearchEmpty" xml:space="preserve"><value>这次没搜到结果，换一组关键词再试，或直接贴一个网址。</value></data>
+  <data name="StatusFetchFailed" xml:space="preserve"><value>没能取回这个网页，可能是地址无效、站点拒绝或超时。换一个网址再试。</value></data>
+  <data name="StatusResponseTooLarge" xml:space="preserve"><value>网页响应超过 {0} 字节读取上限，未返回内容。</value></data>
+  <data name="StatusAddressRejected" xml:space="preserve"><value>地址或跳转未通过公网地址与重定向检查，未取得网页内容。</value></data>
+  <data name="StatusResponseEmpty" xml:space="preserve"><value>网页服务返回的响应正文为空。</value></data>
+  <data name="StatusContentUnavailable" xml:space="preserve"><value>响应中未提取到本工具支持的可读正文。</value></data>
+</root>

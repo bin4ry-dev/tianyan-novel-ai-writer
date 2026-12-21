@@ -1,0 +1,361 @@
+<UserControl x:Class="TY.Modules.Assistant.Models.ParametersPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:models="clr-namespace:TY.Modules.Assistant.Models">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibility" />
+    </UserControl.Resources>
+
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static models:ModelsText.SectionParameters}"
+                        IconKey="{x:Static icons:IconKeys.Config}"
+                        Count="{Binding Session.Configured.Count}"
+                        Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldEndpoint}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Session.Configured}"
+                                  SelectedItem="{Binding Session.CurrentEndpoint, Mode=TwoWay}"
+                                  DisplayMemberPath="Caption"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldEndpoint}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldScope}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Scopes}"
+                                  SelectedItem="{Binding SelectedScope, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldScope}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="0"
+                                  Header="{Binding ModelHeader}"
+                                  HorizontalContentAlignment="Stretch"
+                                  IsEnabled="{Binding IsModelScope}">
+                        <ComboBox ItemsSource="{Binding EnabledModels}"
+                                  SelectedItem="{Binding SelectedTunedModel, Mode=TwoWay}"
+                                  DisplayMemberPath="Title"
+                                  MaxDropDownHeight="320"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldModel}">
+                            <ComboBox.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <VirtualizingStackPanel VirtualizationMode="Recycling" />
+                                </ItemsPanelTemplate>
+                            </ComboBox.ItemsPanel>
+                        </ComboBox>
+                    </ui:FormField>
+                </Grid>
+
+                <TextBlock Text="{Binding NoticeEndpoint}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static models:ModelsText.SectionGeneration}"
+                        IconKey="{x:Static icons:IconKeys.Config}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <Grid DataContext="{Binding Tuning}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldTemperature}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding Temperature, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldTemperature}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldTopP}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding TopP, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldTopP}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldTopK}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding TopK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldTopK}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldMaxOutput}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding MaxOutput, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldMaxOutput}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="2"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldFrequencyPenalty}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding FrequencyPenalty, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldFrequencyPenalty}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="2"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldPresencePenalty}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding PresencePenalty, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldPresencePenalty}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="3"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldSeed}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding Seed, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldSeed}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="3"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldStop}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding Stop, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldStop}" />
+                    </ui:FormField>
+                </Grid>
+
+                <Grid DataContext="{Binding Tuning}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldThinking}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Switches}"
+                                  SelectedItem="{Binding Thinking, Mode=TwoWay}"
+                                  IsEnabled="{Binding CanEditThinking}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldThinking}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldTier}"
+                                  HorizontalContentAlignment="Stretch"
+                                  Visibility="{Binding DataContext.IsModelScope, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibility}}">
+                        <ComboBox ItemsSource="{Binding Tiers}"
+                                  SelectedItem="{Binding Tier, Mode=TwoWay}"
+                                  IsEnabled="{Binding HasTiers}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldTier}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="4"
+                                  Header="{x:Static models:ModelsText.FieldEffort}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Efforts}"
+                                  SelectedItem="{Binding Effort, Mode=TwoWay}"
+                                  IsEnabled="{Binding HasEfforts}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldEffort}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="6"
+                                  Header="{x:Static models:ModelsText.FieldFast}"
+                                  HorizontalContentAlignment="Stretch"
+                                  Visibility="{Binding DataContext.IsModelScope, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibility}}">
+                        <ComboBox ItemsSource="{Binding Switches}"
+                                  SelectedItem="{Binding Fast, Mode=TwoWay}"
+                                  IsEnabled="{Binding CanEditFast}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldFast}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldBudget}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding Budget, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 IsEnabled="{Binding HasBudget}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldBudget}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldShowThinking}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Switches}"
+                                  SelectedItem="{Binding ShowThinking, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldShowThinking}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="4"
+                                  Header="{x:Static models:ModelsText.FieldConcurrency}"
+                                  HorizontalContentAlignment="Stretch"
+                                  Visibility="{Binding DataContext.IsEndpointScope, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibility}}">
+                        <ComboBox ItemsSource="{Binding DataContext.Session.CurrentEndpoint.Levels, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                  SelectedItem="{Binding DataContext.Session.CurrentEndpoint.Concurrency, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay}"
+                                  MaxDropDownHeight="320"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldConcurrency}">
+                            <ComboBox.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <VirtualizingStackPanel VirtualizationMode="Recycling" />
+                                </ItemsPanelTemplate>
+                            </ComboBox.ItemsPanel>
+                        </ComboBox>
+                    </ui:FormField>
+                </Grid>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static models:ModelsText.SectionCapability}"
+                        IconKey="{x:Static icons:IconKeys.File}"
+                        Visibility="{Binding IsModelScope, Converter={StaticResource BooleanToVisibility}}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <Grid DataContext="{Binding Limits}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldContext}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding Context, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldContext}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldOutputLimit}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding Output, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldOutputLimit}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="0"
+                                  Grid.Column="4"
+                                  Header="{x:Static models:ModelsText.FieldAcceptsTemperature}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Supports}"
+                                  SelectedItem="{Binding Temperature, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldAcceptsTemperature}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldKind}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Kinds}"
+                                  SelectedItem="{Binding Kind, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldKind}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Row="1"
+                                  Grid.Column="2"
+                                  Grid.ColumnSpan="3"
+                                  Header="{x:Static models:ModelsText.FieldTools}">
+                        <StackPanel Orientation="Horizontal">
+                            <CheckBox Content="{x:Static models:ModelsText.FieldTools}"
+                                      IsChecked="{Binding Tools, Mode=TwoWay}"
+                                      VerticalAlignment="Center" />
+                            <CheckBox Content="{x:Static models:ModelsText.FieldVision}"
+                                      IsChecked="{Binding Vision, Mode=TwoWay}"
+                                      Margin="16,0,0,0"
+                                      VerticalAlignment="Center" />
+                            <CheckBox Content="{x:Static models:ModelsText.LabelStreaming}"
+                                      IsChecked="{Binding Streaming, Mode=TwoWay}"
+                                      Margin="16,0,0,0"
+                                      VerticalAlignment="Center" />
+                        </StackPanel>
+                    </ui:FormField>
+                </Grid>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static models:ModelsText.SectionEndpoint}"
+                        IconKey="{x:Static icons:IconKeys.Assistant}"
+                        Visibility="{Binding IsEndpointScope, Converter={StaticResource BooleanToVisibility}}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static models:ModelsText.FieldChatPath}"
+                              HorizontalContentAlignment="Stretch">
+                    <TextBox Text="{Binding Session.CurrentEndpoint.ChatPath, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                             FontFamily="{DynamicResource AppFontFamilyMono}"
+                             AutomationProperties.Name="{x:Static models:ModelsText.FieldChatPath}" />
+                </ui:FormField>
+
+                <ui:FormField Header="{x:Static models:ModelsText.FieldHeaders}"
+                              HorizontalContentAlignment="Stretch">
+                    <TextBox Text="{Binding Session.CurrentEndpoint.HeaderText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                             AcceptsReturn="True"
+                             MinLines="8"
+                             MaxLines="16"
+                             VerticalScrollBarVisibility="Auto"
+                             FontFamily="{DynamicResource AppFontFamilyMono}"
+                             AutomationProperties.Name="{x:Static models:ModelsText.FieldHeaders}" />
+                </ui:FormField>
+            </StackPanel>
+        </ui:FormSection>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,10,0">
+            <Button Content="{x:Static models:ModelsText.ButtonAuto}"
+                    Command="{Binding AutomaticCommand}"
+                    Padding="18,6"
+                    Visibility="{Binding IsModelScope, Converter={StaticResource BooleanToVisibility}}" />
+            <Button Content="{Binding EndpointAction}"
+                    Command="{Binding ToggleEndpointCommand}"
+                    Margin="10,0,0,0"
+                    Padding="18,6" />
+            <Button Content="{x:Static models:ModelsText.ButtonSave}"
+                    Command="{Binding SaveCommand}"
+                    Margin="10,0,0,0"
+                    Padding="18,6" />
+        </StackPanel>
+
+    </ui:PageBody>
+</UserControl>

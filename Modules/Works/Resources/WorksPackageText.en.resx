@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionPackageDomains" xml:space="preserve"><value>Compiled domains</value></data>
+  <data name="SectionPreviewPick" xml:space="preserve"><value>Pick a volume and a chapter</value></data>
+  <data name="SectionPreviewBudget" xml:space="preserve"><value>What the assembly produced</value></data>
+  <data name="SectionPreviewInjection" xml:space="preserve"><value>Injected context</value></data>
+  <data name="SectionPreviewConstraints" xml:space="preserve"><value>Constraints</value></data>
+  <data name="SectionPreviewPlan" xml:space="preserve"><value>Chapter plan</value></data>
+  <data name="SectionPreviewSkeleton" xml:space="preserve"><value>Changes skeleton</value></data>
+  <data name="SectionPreviewReferences" xml:space="preserve"><value>Reference roster</value></data>
+  <data name="SectionPreviewBackground" xml:space="preserve"><value>Background design</value></data>
+  <data name="SectionPreviewMemory" xml:space="preserve"><value>Earlier chapters</value></data>
+  <data name="SectionPreviewTask" xml:space="preserve"><value>This chapter's task</value></data>
+  <data name="SectionPreviewSystem" xml:space="preserve"><value>System prompt</value></data>
+  <data name="FieldPreviewVolume" xml:space="preserve"><value>Volume</value></data>
+  <data name="FieldPreviewChapter" xml:space="preserve"><value>Chapter</value></data>
+  <data name="FieldPreviewTier" xml:space="preserve"><value>Rung it landed on</value></data>
+  <data name="FieldPreviewFitted" xml:space="preserve"><value>Injected / available this time</value></data>
+  <data name="FieldPreviewChain" xml:space="preserve"><value>How the budget was derived</value></data>
+  <data name="FieldPreviewRaw" xml:space="preserve"><value>Show the raw text sent to the model</value></data>
+  <data name="NonePreviewGroup" xml:space="preserve"><value>This part is empty.</value></data>
+  <data name="NonePreviewChapter" xml:space="preserve"><value>Pick a chapter first.</value></data>
+  <data name="SummaryPackageEntries" xml:space="preserve"><value>{0} entries</value></data>
+  <data name="SummaryPreviewScale" xml:space="preserve"><value>The package holds {0} volumes and {1} chapters</value></data>
+  <data name="SummaryPreviewFitted" xml:space="preserve"><value>{0} / {1} tokens</value></data>
+  <data name="SummaryPreviewSection" xml:space="preserve"><value>{0} tokens</value></data>
+  <data name="SummaryPreviewDropped" xml:space="preserve"><value>not injected, would have been {0} tokens</value></data>
+  <data name="SummaryPreviewTrimmed" xml:space="preserve"><value>{0} tokens, {1} before trimming</value></data>
+  <data name="SummaryPreviewChain" xml:space="preserve"><value>context {0} − output reserve {1} − conversation history {2} (last {3} chapters) − system prompt and request {4} − safety margin {5} = {6}</value></data>
+  <data name="SummaryPreviewShortChain" xml:space="preserve"><value>input budget {0} − conversation history {1} (last {2} chapters) − system prompt and request {3} − safety margin {4} = {5}</value></data>
+  <data name="SummaryPreviewUnknown" xml:space="preserve"><value>No model available, so the budget is unbounded.</value></data>
+  <data name="StatusPreviewFailed" xml:space="preserve"><value>Assembly failed, so this chapter's context could not be read. See the log for details.</value></data>
+  <data name="StatusPreviewReady" xml:space="preserve"><value>Ready to write</value></data>
+  <data name="StatusPreviewAsks" xml:space="preserve"><value>Generation will ask you first</value></data>
+  <data name="StatusPreviewBlocked" xml:space="preserve"><value>This chapter is held back</value></data>
+  <data name="StatusPreviewComposing" xml:space="preserve"><value>Assembling with the generation-time algorithm…</value></data>
+  <data name="TierPreviewFull" xml:space="preserve"><value>Full</value></data>
+  <data name="TierPreviewLeanMemory" xml:space="preserve"><value>Lean memory</value></data>
+  <data name="TierPreviewDigestMemory" xml:space="preserve"><value>Memory kept to chapter digests</value></data>
+  <data name="TierPreviewNoMemory" xml:space="preserve"><value>Memory dropped</value></data>
+  <data name="TierPreviewLeanDesign" xml:space="preserve"><value>Lean design</value></data>
+  <data name="TierPreviewTrimmedDesign" xml:space="preserve"><value>Design halved</value></data>
+  <data name="TierPreviewBlocked" xml:space="preserve"><value>Over budget, held back</value></data>
+  <data name="NoticePreviewDebt" xml:space="preserve"><value>Before this chapter the model will be called once more to re-declare the changes for {0}.</value></data>
+  <data name="HintPackage" xml:space="preserve"><value>Packaging compiles the design domains into one artifact: three book-wide baselines (character looks, hard world rules, place traits) plus a content layer sliced per volume and per chapter, and the chapter blueprints. The prose agent reads only the artifact, never the entries, so any change to your settings needs a fresh package.</value></data>
+  <data name="HintPackageState" xml:space="preserve"><value>Three states. Never packaged means prose cannot be generated until you package once. Out of date means some domain has entries newer than the artifact - it still works but may be wrong. Latest means no domain is newer. Once you have packed, this line also carries the time of that pack. The line below the state only appears when no artifact can be built at all, in one of two cases: the book holds no content whatsoever, or the design domains hold content but not a single chapter has been laid out. That is not a check failing but the absence of anything to compile, so it sits here rather than among the packaging checks. The check also runs before prose generation: a missing chapter blocks it outright, while a stale package only raises a question first.</value></data>
+  <data name="HintPackageDomains" xml:space="preserve"><value>Only the domains whose content really enters the artifact are listed. Book analysis is a notebook of technique for you and the AI rather than settings for this book, so it is not compiled in, does not appear here, and editing it never makes the artifact stale. Each card shows how many entries the domain has and where it now stands against the artifact.</value></data>
+  <data name="HintPackageCheck" xml:space="preserve"><value>The packaging checks need no button: they run when this page opens and again at the start of every pack, one card per kind of check. They look at whether volume, chapter and blueprint references all point at real entries, whether chapters hang under volumes and blueprints under chapters, whether a chapter number repeats or falls outside the range allotted to its volume, whether a blueprint's viewpoint character is among the cast its chapter declares, chapters with all three element lists empty, foreshadowing planted but never paid off, conflicts no chapter touches, and whatever the volume allocation found. When a kind of check has no entries to read yet, its card says there is nothing to check rather than claiming a pass. The staging check only runs during a real pack and confirms that every id compiled into the package still exists in the design. Errors stop the pack and say so in a dialog; warnings do not.</value></data>
+  <data name="HintPackageClear" xml:space="preserve"><value>Clearing drops the artifact tree only; the tracking ledger, the prose and the design entries are untouched. The artifact can always be recompiled from the settings, which is why it counts as a cache. After clearing, prose generation is blocked until you package again.</value></data>
+  <data name="HintPreview" xml:space="preserve"><value>The preview is read-only. Pick a chapter and this page runs the same code the prose domain uses at generation time, so what you see is what the model actually receives - not the raw package, and not the prose. Assembling reads the ledger and the earlier chapters and runs recall, so switching chapters takes a moment; once a chapter has been assembled the result stays in memory and is not recomputed when you come back to it; writing a chapter back in the conversation, switching models or returning to this tab from another one assembles it again and keeps the volume and chapter you picked. It stays empty until you have packaged. The preview only assembles - it never sends anything and never changes anything.</value></data>
+  <data name="HintPreviewBudget" xml:space="preserve"><value>A model's context window cannot be spent entirely on this chapter. The output reserve comes off first, leaving the input budget; then the full text of the last few chapters kept for conversation history, the system prompt and request themselves, and a safety margin all come off, and what remains is the budget this assembly may use. The derivation line spells out all five subtractions. Going over that budget does not mean a worse result - it means the model is not called at all, so it is a gate rather than a suggestion.</value></data>
+  <data name="HintPreviewTier" xml:space="preserve"><value>When the budget is too small the code steps down rung by rung rather than scaling everything: first the earlier chapters are swapped for a lean summary, then cut back to the chapter digests alone, then dropped entirely, then factions not appearing in this chapter are cut to a few key fields and the list of entries given by name keeps only what this chapter needs, then each design family is halved and the writing material dropped. If none of the six rungs fit, the chapter is held back with a note asking you to reduce the cast or move to a model with a larger context. Every section of the earlier chapters already has its own length ceiling and keeps the part nearest this chapter when it runs over, so a long book cannot eat the whole budget. This line shows the rung finally reached, so "Lean design" already implies the earlier chapters are gone.</value></data>
+  <data name="HintPreviewInjection" xml:space="preserve"><value>The parts are ordered exactly as they are sent. Next to each title is the tag it carries in the prompt and the tokens it occupies. The system prompt is identical for every chapter and sits on its own at the top. In the background design, characters, places and writing material are given only by name and id, and the full fields are left for the model to fetch with the read-entry tool, so that part is far shorter than the entry pages. What you say in the conversation this turn is only sent with the request at generation time; neither the preview nor the budget line counts it, so the budget actually left when sending is smaller by those few tokens.</value></data>
+  <data name="HintPreviewSection" xml:space="preserve"><value>A part marked as not injected was left out whole at this rung; what is shown below it is the content and size it would have had, so you can judge what was cut. Marked as trimmed means it was sent but shortened. Switching to the raw view shows that part verbatim as it appears in the prompt, tags included, identical to what the model receives.</value></data>
+  <data name="HintAudit" xml:space="preserve"><value>A sweep re-runs the generation-time checks across the whole book: every chapter in full, no AI, reproducible, and free of tokens. It reads the prose and the ledger as they sit on disk, so it catches both what slipped through at the time and what was broken later. Every run is written next to the others and never overwrites the previous one.</value></data>
+  <data name="HintAuditFindings" xml:space="preserve"><value>What can be re-run is the reference whitelist, ledger consistency, missed declarations, word count, repetition and refusal. Shape and canonicalisation cannot: they happen at write time and what sits on disk is already canonical, so there is nothing left to re-run. The baseline is cut off before the chapter being checked, matching what generation saw, so the verdict is comparable to the original one.</value></data>
+  <data name="HintAuditIgnore" xml:space="preserve"><value>One rule can fire in every chapter, and nobody reads the tenth copy, so every finding can be marked as understood. The mark is stored per chapter and rule in the ledger issue list and survives re-declaring that chapter; restoring puts the finding back.</value></data>
+  <data name="SectionPackage" xml:space="preserve"><value>Packaging</value></data>
+  <data name="SectionPackageReady" xml:space="preserve"><value>Design is complete</value></data>
+  <data name="SectionPackageChecks" xml:space="preserve"><value>Packaging checks</value></data>
+  <data name="MenuPackageNow" xml:space="preserve"><value>Pack now</value></data>
+  <data name="MenuPackageLater" xml:space="preserve"><value>Keep designing</value></data>
+  <data name="MenuPackageOpen" xml:space="preserve"><value>Open packaging page</value></data>
+  <data name="MenuPackageIgnore" xml:space="preserve"><value>Leave it</value></data>
+  <data name="MessagePackageReady" xml:space="preserve"><value>Every volume and chapter in the allocation table now carries a blueprint, so the design side of the book is complete. Writing prose needs one pass of packaging first: it compiles the settings, outline, chapter outlines and blueprints into the product prose generation reads. Without that product prose generation is turned away. Pack now, or keep designing?</value></data>
+  <data name="MessagePackageFinished" xml:space="preserve"><value>Packed {0} chapters. Prose generation can start now.</value></data>
+  <data name="MessagePackageBlocked" xml:space="preserve"><value>Packaging did not go through this time. These need fixing first:
+
+{0}
+
+Fix them and pack again; neither the settings nor the manuscript were touched. Open the packaging page for the full checklist?</value></data>
+  <data name="MessagePackageBlockedKept" xml:space="preserve"><value>Packaging did not go through this time. These need fixing first:
+
+{0}
+
+Fix them and pack again; neither the settings nor the manuscript were touched. The previous package is still in place, but it was compiled from the settings as they were before these changes, so prose generation will be held back and asked to pack again first. Open the packaging page for the full checklist?</value></data>
+  <data name="FieldPackageState" xml:space="preserve"><value>Package state</value></data>
+  <data name="FieldPackageProducts" xml:space="preserve"><value>Package contents</value></data>
+  <data name="ButtonPack" xml:space="preserve"><value>Pack</value></data>
+  <data name="ButtonPackClear" xml:space="preserve"><value>Clear package</value></data>
+  <data name="AccessPackageProducts" xml:space="preserve"><value>Package contents</value></data>
+  <data name="AccessPackageChecks" xml:space="preserve"><value>Packaging check results</value></data>
+  <data name="CheckReferences" xml:space="preserve"><value>References</value></data>
+  <data name="CheckAttachment" xml:space="preserve"><value>Volume and chapter attachment</value></data>
+  <data name="CheckNumbering" xml:space="preserve"><value>Chapter numbers</value></data>
+  <data name="CheckScope" xml:space="preserve"><value>Blueprint scope</value></data>
+  <data name="CheckElements" xml:space="preserve"><value>Chapter elements</value></data>
+  <data name="CheckForeshadowing" xml:space="preserve"><value>Foreshadowing payoff</value></data>
+  <data name="CheckConflicts" xml:space="preserve"><value>Conflict coverage</value></data>
+  <data name="CheckAllocation" xml:space="preserve"><value>Volume allocation</value></data>
+  <data name="CheckStaging" xml:space="preserve"><value>Staged package</value></data>
+  <data name="SummaryCheckPassed" xml:space="preserve"><value>Passed</value></data>
+  <data name="SummaryCheckNothing" xml:space="preserve"><value>Nothing to check yet</value></data>
+  <data name="SummaryCheckAtPack" xml:space="preserve"><value>Checked while packing</value></data>
+  <data name="SummaryCheckErrors" xml:space="preserve"><value>{0} errors to fix first</value></data>
+  <data name="SummaryCheckWarnings" xml:space="preserve"><value>{0} warnings, packing goes ahead</value></data>
+  <data name="SummaryCheckBoth" xml:space="preserve"><value>{0} errors and {1} warnings</value></data>
+  <data name="StatusPackageNever" xml:space="preserve"><value>Nothing packed yet. Pack once before generating prose.</value></data>
+  <data name="StatusPackageChanged" xml:space="preserve"><value>The design changed, so the package may be stale.</value></data>
+  <data name="StatusPackageLatest" xml:space="preserve"><value>The package is up to date.</value></data>
+  <data name="NonePackaged" xml:space="preserve"><value>Not packaged</value></data>
+  <data name="StatusDomainChanged" xml:space="preserve"><value>Design changed</value></data>
+  <data name="StatusDomainLatest" xml:space="preserve"><value>Up to date</value></data>
+  <data name="SummaryPackageStamp" xml:space="preserve"><value>{0} (packed {1})</value></data>
+  <data name="StatusPackageCleared" xml:space="preserve"><value>The package is cleared. The ledger was left untouched.</value></data>
+  <data name="StatusPackageCancelled" xml:space="preserve"><value>Packing was cancelled.</value></data>
+  <data name="SummaryPackageDesign" xml:space="preserve"><value>Design dimensions</value></data>
+  <data name="SummaryPackageBlueprint" xml:space="preserve"><value>Blueprint layer</value></data>
+  <data name="StatusPackageDone" xml:space="preserve"><value>Packed {0} chapters.</value></data>
+  <data name="StatusPackageBlocked" xml:space="preserve"><value>Not packed: {0} errors to fix first.</value></data>
+  <data name="SummaryPackageProgress" xml:space="preserve"><value>Compiled {0} of {1} chapters</value></data>
+  <data name="SummaryPackageContent" xml:space="preserve"><value>Content layer {0}</value></data>
+  <data name="SectionAudit" xml:space="preserve"><value>Whole-book sweep</value></data>
+  <data name="SectionAuditFindings" xml:space="preserve"><value>What the sweep found</value></data>
+  <data name="FieldAuditRun" xml:space="preserve"><value>Last sweep</value></data>
+  <data name="NoneAuditRun" xml:space="preserve"><value>No sweep yet</value></data>
+  <data name="ButtonAudit" xml:space="preserve"><value>Sweep the book</value></data>
+  <data name="ButtonAuditIgnore" xml:space="preserve"><value>Leave this one</value></data>
+  <data name="ButtonAuditRestore" xml:space="preserve"><value>Undo leaving it</value></data>
+  <data name="ButtonAuditOpen" xml:space="preserve"><value>Open that chapter</value></data>
+  <data name="AccessAuditFindings" xml:space="preserve"><value>Findings of the sweep</value></data>
+  <data name="StatusAuditNever" xml:space="preserve"><value>No sweep yet. Run one to re-check the whole book against the prose and ledger on disk - no model call, no tokens.</value></data>
+  <data name="StatusAuditClean" xml:space="preserve"><value>The sweep finished and found nothing.</value></data>
+  <data name="StatusAuditDangling" xml:space="preserve"><value>{0} findings belonged to chapters that are gone, so they are no longer listed. Run the sweep again to refresh this record.</value></data>
+  <data name="StatusAuditCancelled" xml:space="preserve"><value>The sweep stopped; nothing was written for the chapters it had already checked.</value></data>
+  <data name="StatusAuditNothing" xml:space="preserve"><value>Nothing to sweep: this book has no chapter with prose on disk yet.</value></data>
+  <data name="StatusAuditDone" xml:space="preserve"><value>Swept {0} and found {1} findings</value></data>
+  <data name="SummaryAuditRun" xml:space="preserve"><value>{0} · swept {1}</value></data>
+  <data name="SummaryAuditFinding" xml:space="preserve"><value>{0}: {1}</value></data>
+</root>

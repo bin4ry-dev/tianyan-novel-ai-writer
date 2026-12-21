@@ -1,0 +1,81 @@
+<UserControl x:Class="TY.Framework.General.Language.LanguagePage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:text="clr-namespace:TY.Framework.UI.Text"
+             xmlns:language="clr-namespace:TY.Framework.General.Language">
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static language:LanguageText.SectionInterface}"
+                        IconKey="{x:Static icons:IconKeys.Language}"
+                        Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static language:LanguageText.FieldLanguage}">
+                    <ComboBox ItemsSource="{Binding AvailableLanguages}"
+                              DisplayMemberPath="Name"
+                              SelectedValuePath="Value"
+                              SelectedValue="{Binding Selected, Mode=TwoWay}"
+                              MinWidth="260"
+                              HorizontalAlignment="Left"
+                              AutomationProperties.Name="{x:Static language:LanguageText.AccessLanguage}" />
+                </ui:FormField>
+
+                <ui:FormField Header="{x:Static language:LanguageText.FieldRegionFormat}">
+                    <ComboBox ItemsSource="{Binding AvailableRegionFormats}"
+                              DisplayMemberPath="Name"
+                              SelectedValuePath="Value"
+                              SelectedValue="{Binding RegionFormat, Mode=TwoWay}"
+                              MinWidth="260"
+                              HorizontalAlignment="Left"
+                              AutomationProperties.Name="{x:Static language:LanguageText.AccessRegionFormat}" />
+                </ui:FormField>
+
+                <ui:FormField Header="{x:Static language:LanguageText.FieldEffective}">
+                    <StackPanel>
+                        <TextBlock Text="{Binding Effective}"
+                                   Foreground="{DynamicResource ShellForegroundBrush}" />
+                        <TextBlock Text="{Binding EffectiveFormats}"
+                                   Margin="0,4,0,0"
+                                   Foreground="{DynamicResource ShellMutedBrush}" />
+                        <TextBlock Text="{Binding Coverage}"
+                                   Margin="0,4,0,0"
+                                   Foreground="{DynamicResource ShellMutedBrush}" />
+                    </StackPanel>
+                </ui:FormField>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static text:FormText.Save}"
+                            Command="{Binding SaveCommand}"
+                            Padding="18,6" />
+                    <Button Content="{x:Static text:FormText.Reset}"
+                            Command="{Binding ResetCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                    <Button Content="{x:Static language:LanguageText.ButtonRestartNow}"
+                            Command="{Binding RestartNowCommand}"
+                            IsEnabled="{Binding CanRestart}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                </StackPanel>
+
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static text:FormText.ConfigFile}" IconKey="{x:Static icons:IconKeys.Config}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBlock Text="{Binding OptionsFilePath}"
+                           FontFamily="{DynamicResource AppFontFamilyMono}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+                <Button Content="{x:Static text:FormText.OpenConfigDirectory}"
+                        Command="{Binding OpenConfigDirectoryCommand}"
+                        Margin="0,10,0,0"
+                        Padding="14,6"
+                        HorizontalAlignment="Right" />
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

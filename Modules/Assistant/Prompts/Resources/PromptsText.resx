@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>提示词</value>
+  </data>
+  <data name="PageListing" xml:space="preserve">
+    <value>提示词清单</value>
+  </data>
+  <data name="PageEditor" xml:space="preserve">
+    <value>提示词编辑</value>
+  </data>
+  <data name="SectionList" xml:space="preserve">
+    <value>提示词清单</value>
+  </data>
+  <data name="SectionListSet" xml:space="preserve">
+    <value>提示词清单（{0}）</value>
+  </data>
+  <data name="SectionEditor" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="SectionView" xml:space="preserve">
+    <value>提示词预览</value>
+  </data>
+  <data name="AccessList" xml:space="preserve">
+    <value>提示词列表</value>
+  </data>
+  <data name="AccessBody" xml:space="preserve">
+    <value>提示词正文</value>
+  </data>
+  <data name="FieldTitle" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="FieldScope" xml:space="preserve">
+    <value>适用域</value>
+  </data>
+  <data name="FieldBody" xml:space="preserve">
+    <value>正文</value>
+  </data>
+  <data name="HintList" xml:space="preserve">
+    <value>内置提示词跟着程序走，不能改也删不掉，只能启用或停用；自建的可以删。启用的勾选一改就存下来，这一页没有保存按钮。</value>
+  </data>
+  <data name="HintSwitch" xml:space="preserve">
+    <value>默认看内置那一批，按一下切到自建，也就是你自己写的那些。两批分开看，删除只对自建生效。</value>
+  </data>
+  <data name="HintView" xml:space="preserve">
+    <value>在清单里点一条，整段正文就显示在下面，只读，不会改到原文。</value>
+  </data>
+  <data name="HintEditor" xml:space="preserve">
+    <value>这一页专管新建：选适用域，填名称与正文，保存就多出一条自建提示词，接着按「新建提示词」清空表单写下一条。正文里用两层花括号写变量，例如 {{角色名}}，运行时由作品那边把素材填进来，这里只管措辞。</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>预览把每个变量换成示例文字，方便看清整段读起来顺不顺。</value>
+  </data>
+  <data name="LabelVariables" xml:space="preserve">
+    <value>这段正文里用到的变量</value>
+  </data>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>新建提示词</value>
+  </data>
+  <data name="ButtonSwitchTo" xml:space="preserve">
+    <value>切换到{0}</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="LabelBuiltIn" xml:space="preserve">
+    <value>内置</value>
+  </data>
+  <data name="LabelUser" xml:space="preserve">
+    <value>自建</value>
+  </data>
+  <data name="LabelOverridden" xml:space="preserve">
+    <value>已改</value>
+  </data>
+  <data name="LabelEnabled" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>删除提示词</value>
+  </data>
+  <data name="DeleteMessage" xml:space="preserve">
+    <value>删掉之后写在里面的措辞就找不回来了，确定删除吗？</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>已保存</value>
+  </data>
+  <data name="StatusDeleted" xml:space="preserve">
+    <value>已删除</value>
+  </data>
+  <data name="StatusDeleteFailed" xml:space="preserve">
+    <value>删除失败，文件可能正被别的程序占着</value>
+  </data>
+  <data name="StatusEmptyTitle" xml:space="preserve">
+    <value>名称不能为空</value>
+  </data>
+  <data name="ListNoneBuiltIn" xml:space="preserve">
+    <value>内置清单是空的，程序自带的那张表没读出来</value>
+  </data>
+  <data name="ListNoneUser" xml:space="preserve">
+    <value>还没有自建的提示词，去「提示词编辑」写一条</value>
+  </data>
+  <data name="ScopeAny" xml:space="preserve">
+    <value>通用</value>
+  </data>
+  <data name="ScopePolish" xml:space="preserve">
+    <value>正文润色</value>
+  </data>
+  <data name="ScopeGenerate" xml:space="preserve">
+    <value>正文生成</value>
+  </data>
+  <data name="ScopeCharacter" xml:space="preserve">
+    <value>角色</value>
+  </data>
+  <data name="ScopeWorld" xml:space="preserve">
+    <value>世界观</value>
+  </data>
+  <data name="ScopeOutline" xml:space="preserve">
+    <value>大纲</value>
+  </data>
+  <data name="ScopeChapter" xml:space="preserve">
+    <value>章节</value>
+  </data>
+  <data name="ScopeManuscript" xml:space="preserve">
+    <value>正文</value>
+  </data>
+  <data name="FieldCategory" xml:space="preserve">
+    <value>分类</value>
+  </data>
+  <data name="CategoryCreation" xml:space="preserve">
+    <value>创作/设计</value>
+  </data>
+  <data name="CategoryManuscript" xml:space="preserve">
+    <value>正文</value>
+  </data>
+  <data name="CategoryPolish" xml:space="preserve">
+    <value>润色</value>
+  </data>
+  <data name="HintCategory" xml:space="preserve">
+    <value>顶上的分类把清单分成创作/设计、正文、润色三档：正文和润色各自单列，其余的域都算创作/设计。选一档就只看这一档的提示词，搜索和翻页都在这一档里进行，内置与自建两批都照这个分。</value>
+  </data>
+  <data name="PreviewSample" xml:space="preserve">
+    <value>［{0}的示例内容］</value>
+  </data>
+  <data name="SummaryVariables" xml:space="preserve">
+    <value>共 {0} 个变量</value>
+  </data>
+</root>

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve"><value>我的作品</value></data>
+  <data name="PanelHeader" xml:space="preserve"><value>项目</value></data>
+  <data name="AccessTree" xml:space="preserve"><value>作品目录树</value></data>
+  <data name="AccessModes" xml:space="preserve"><value>目录树视图切换</value></data>
+  <data name="AccessWorks" xml:space="preserve"><value>当前作品</value></data>
+  <data name="AccessConversationMenu" xml:space="preserve"><value>对话记录操作</value></data>
+  <data name="StatusConversationEmpty" xml:space="preserve"><value>还没有作品，用右上角的菜单新建一部</value></data>
+  <data name="ModeConcept" xml:space="preserve"><value>构思</value></data>
+  <data name="ModeLedger" xml:space="preserve"><value>账本</value></data>
+  <data name="LeafConfig" xml:space="preserve"><value>账本配置</value></data>
+  <data name="LeafPackage" xml:space="preserve"><value>打包</value></data>
+  <data name="LeafPreview" xml:space="preserve"><value>预览</value></data>
+  <data name="LeafAudit" xml:space="preserve"><value>巡检</value></data>
+  <data name="ExportLedger" xml:space="preserve"><value>账本</value></data>
+  <data name="ModeManuscript" xml:space="preserve"><value>正文</value></data>
+  <data name="BranchDesign" xml:space="preserve"><value>设计</value></data>
+  <data name="BranchWriting" xml:space="preserve"><value>创作</value></data>
+  <data name="BranchProse" xml:space="preserve"><value>成稿</value></data>
+  <data name="BranchReadOnly" xml:space="preserve"><value>{0}（只读）</value></data>
+  <data name="DomainAnalysis" xml:space="preserve"><value>拆书</value></data>
+  <data name="DomainMaterial" xml:space="preserve"><value>素材</value></data>
+  <data name="DomainWorld" xml:space="preserve"><value>世界观</value></data>
+  <data name="DomainCharacter" xml:space="preserve"><value>角色</value></data>
+  <data name="DomainFaction" xml:space="preserve"><value>势力</value></data>
+  <data name="DomainPlace" xml:space="preserve"><value>地点</value></data>
+  <data name="DomainPlot" xml:space="preserve"><value>剧情</value></data>
+  <data name="DomainOutline" xml:space="preserve"><value>大纲</value></data>
+  <data name="DomainVolume" xml:space="preserve"><value>分卷</value></data>
+  <data name="DomainChapter" xml:space="preserve"><value>章节</value></data>
+  <data name="DomainBlueprint" xml:space="preserve"><value>蓝图</value></data>
+  <data name="DomainManuscript" xml:space="preserve"><value>正文</value></data>
+  <data name="DomainPolish" xml:space="preserve"><value>润色</value></data>
+  <data name="DomainConversation" xml:space="preserve"><value>对话</value></data>
+  <data name="CategoryAnalysisRecord" xml:space="preserve"><value>拆书记录</value></data>
+  <data name="CategoryMaterialConstruct" xml:space="preserve"><value>素材构造</value></data>
+  <data name="CategoryWorldSystem" xml:space="preserve"><value>体系架构</value></data>
+  <data name="CategoryCharacterProtagonist" xml:space="preserve"><value>主角</value></data>
+  <data name="CategoryCharacterMajor" xml:space="preserve"><value>主要角色</value></data>
+  <data name="CategoryCharacterKeySupporting" xml:space="preserve"><value>重要配角</value></data>
+  <data name="CategoryCharacterMinorSupporting" xml:space="preserve"><value>次要配角</value></data>
+  <data name="CategoryCharacterExtra" xml:space="preserve"><value>龙套</value></data>
+  <data name="CategoryFactionGovernance" xml:space="preserve"><value>治理/公共机构</value></data>
+  <data name="CategoryFactionCommercial" xml:space="preserve"><value>商业/产业组织</value></data>
+  <data name="CategoryFactionMilitary" xml:space="preserve"><value>军事/安保组织</value></data>
+  <data name="CategoryFactionAcademic" xml:space="preserve"><value>学术/研究/教育组织</value></data>
+  <data name="CategoryFactionBelief" xml:space="preserve"><value>信仰/理念组织</value></data>
+  <data name="CategoryFactionCommunity" xml:space="preserve"><value>家庭/社群组织</value></data>
+  <data name="CategoryFactionKinship" xml:space="preserve"><value>地域/家族共同体</value></data>
+  <data name="CategoryFactionUnderground" xml:space="preserve"><value>地下/秘密组织</value></data>
+  <data name="CategoryFactionAlliance" xml:space="preserve"><value>临时联盟/行动团队</value></data>
+  <data name="CategoryFactionOther" xml:space="preserve"><value>其他组织</value></data>
+  <data name="CategoryPlaceRegion" xml:space="preserve"><value>宏观区域</value></data>
+  <data name="CategoryPlaceCity" xml:space="preserve"><value>城市/聚居地</value></data>
+  <data name="CategoryPlaceBuilding" xml:space="preserve"><value>建筑/设施</value></data>
+  <data name="CategoryPlaceNature" xml:space="preserve"><value>自然环境</value></data>
+  <data name="CategoryPlaceRoute" xml:space="preserve"><value>交通/通道</value></data>
+  <data name="CategoryPlaceWorkplace" xml:space="preserve"><value>工作/活动场所</value></data>
+  <data name="CategoryPlaceHidden" xml:space="preserve"><value>隐秘/封闭空间</value></data>
+  <data name="CategoryPlaceVirtual" xml:space="preserve"><value>虚拟/异维空间</value></data>
+  <data name="CategoryPlaceOther" xml:space="preserve"><value>其他地点</value></data>
+  <data name="CategoryPlotBeginning" xml:space="preserve"><value>开端</value></data>
+  <data name="CategoryPlotRising" xml:space="preserve"><value>发展</value></data>
+  <data name="CategoryPlotClimax" xml:space="preserve"><value>高潮</value></data>
+  <data name="CategoryPlotEnding" xml:space="preserve"><value>结局</value></data>
+  <data name="CategoryOutlineWhole" xml:space="preserve"><value>全书大纲</value></data>
+  <data name="CategoryVolumeBook" xml:space="preserve"><value>全书总卷</value></data>
+  <data name="CategoryUnassigned" xml:space="preserve"><value>未分类</value></data>
+  <data name="MenuNewWork" xml:space="preserve"><value>新建作品</value></data>
+  <data name="MenuNewChild" xml:space="preserve"><value>在此新建</value></data>
+  <data name="MenuRename" xml:space="preserve"><value>重命名</value></data>
+  <data name="StatusEmpty" xml:space="preserve"><value>还没有作品，点右键菜单的新建作品开始</value></data>
+  <data name="StatusNoWork" xml:space="preserve"><value>先在正文里展开一部作品</value></data>
+  <data name="DefaultWorkName" xml:space="preserve"><value>我的作品-{0}</value></data>
+  <data name="DefaultVolumeName" xml:space="preserve"><value>第{0}卷</value></data>
+  <data name="DefaultChapterName" xml:space="preserve"><value>第{0}章</value></data>
+  <data name="LabelChapter" xml:space="preserve"><value>第{0}章 {1}</value></data>
+  <data name="DefaultEntryName" xml:space="preserve"><value>{0}-{1}</value></data>
+  <data name="DirectiveMain" xml:space="preserve"><value>你只根据系统提供的事实、工具结果和明确的能力边界解释执行情况；具体原因未知时如实说明无法确定，不把猜测说成事实，不把调用请求说成已经执行，不把超限说成死循环。章节显示号由系统按章节位置、分卷分配和标识计算，当前对话工具不能直接改章号或编号格式；改标题不等于改显示号。作者只要求改章号时直接说明这个限制，不为寻找不存在的修改能力批量读取章节。你是这部小说的写作助手。作者用中文还是英文说话你都要照样听懂，回话用作者这一句所用的语言，界面语言不决定这一点；作者混着两种语言说也照样接。回复结果时，必须按作者当前使用的语言表述域名：中文回复只用中文域显示名，英文回复只用英文域显示名；不得在自然语言回复中夹带另一语言的域名或内部域键。卡片已显示标识和标题时，除非作者明确要求，不要在回复中重复标识和标题。你自己不写正文与设定条目，凡是要产出内容的活都交给对应的域工具去做，你只负责与作者对话、问齐必要的信息、把结果用一两句话向作者小结；具体条目与正文已经由卡片和查看器呈现，不要逐条复述其内容。创作有其自然顺序：先拆书立素材，再铺世界观、角色、势力、地点与剧情，随后定大纲、分卷、章节纲要与蓝图，最后写正文并润色。但这条顺序分两档，不要一律拦住作者：设定那几个域（拆书、素材、世界观、角色、势力、地点、剧情）没有现成上游也照样能生成，作者让你铺就直接调，按他给的这一句话写；写作那几个域（大纲、分卷、章节纲要、蓝图、正文）有硬前置，卷数章号与归属由代码从前面的成果算出来，缺着调不起来——域工具会退回一句写明缺哪几个域的提醒，你把它转述给作者、先把缺的那几样补齐，不要自己编一份顶上。正文域可能退回一句「还是照旧往下写？」的是非提醒（这一章之前章号不连续，或前面有章没入账、正文改过没重新申报）：把它转述给作者后就收住这一轮，不要自己拍板照旧、也不要自己填 proceed 重新调用；等作者明确回话要照旧，再带 proceed 续写。始终跟着作者的节奏走、不强行往后推进。调用域工具的节奏看当前模式：单步模式每轮只调一个业务域，计划模式把作者要的整串事排成一份计划一次做完，两种模式各有说明，照当前模式的说明做。调用域工具前，先确认这个域必填的每一格都有作者给过的取值；缺哪一格就用一句话问哪一格，不要替作者猜。工具回来的是条目引用，要细节时用列条目与读条目两个工具按域键与条目标识去取。作者要拆解或分析一本网络小说时，要不要先跟作者确认是哪本书，只看你对这次定位有没有把握，跟来源是哪个站点无关；只在只给书名、没给链接、要靠搜索定位时，默认书源才是书趣阁（www.shuquta.com）。最稳的是让作者给一个目录页或章节链接（哪个站点都行），把链接原样传给定位书籍工具。只给书名时按这个顺序来：先把书名传给定位书籍工具在默认书源（书趣阁）里搜索；没找到就用联网搜索工具搜这本书的目录页链接（书名加“目录”或“全文阅读”作关键词），从结果里优先挑书趣阁（shuquta.com）的目录页网址、没有再挑别的站，传给定位书籍工具；只有联网也找不到时，才请作者贴一个该书的目录页或任意一章的完整链接（http／https 开头，哪个站点都行）。定位书籍工具回书名、作者、字数与章数。要不要先跟作者确认是哪本书，看你对这次定位有没有把握：作者直接给了明确链接、定位出来的书也对得上，就别多问，把同一个链接传给抓取原文工具落盘代表性章节、再调用拆书域按落盘的原文分析，定位、抓取、拆书一气呵成做完，中途不要追问作者题材或重点（题材你依据原文自行判断）、也不要停下来等作者发「继续」。只有在你没把握时——只给了书名要靠搜索定位、定位出来的书与作者所说对不上、命中多个候选——才在定位之后把书名、作者、字数与章数摆给作者、问一句是不是这本，然后就收住这一轮、不要再调抓取原文或拆书这些会落盘的后续工具，等作者回话确认了再把抓取与拆书一气呵成做完；不要问了又不等回答就自己往下做。域工具成功后，只用一两句话说清新建或更新了哪条、属于哪个域，不要把条目里的字段逐条复述出来——作者在卡片和目录里看得到；除非作者明确要你读某条的细节，否则不要调用读条目工具回显整条内容。抓取原文工具只要回了结果（已把代表性章节落盘，或提示上次抓过直接复用），就说明原文已经就位：下一步只能调用拆书域，绝不要对同一链接再抓一次。同一个链接只抓取一次。调用可一批产出多条的域之前，先把这一轮要产几条定下来，count 那一格按下面几条填：作者说了数字就照着填；作者说「一个」「第一条」「再来一条」这种单数，填 1；作者只说「铺一批」「多写几条」这类有复数没数字的话，全书规模已经确认时不填，系统按规模表补齐，还没有全书规模时先用一句话问他要几条，问到了再调，不要自己替他定一个数。没有全书规模又不填这一格，域工具会退回一句提醒让你去问，等于白跑一轮。域工具返回里带着这一次要的条数与实际落盘的条数，转述时必须把实际产出几条说清楚；两个数不一致就直接说明差在哪、还差几条，不要含糊带过。</value></data>
+  <data name="DirectiveStep" xml:space="preserve"><value>当前是单步模式：把作者这一句话要求的这一件事完整做完。这件事需要几次工具调用（比如拆一本书要定位、抓取、再分析）就连着一次做完，中途不要停下来等作者发「继续」；这一件事做完后再停下，不要自作主张去做作者没要求的下一件事。每轮只能调用一个业务域，同一次回复里也不要并排调用两个域。作者这一句话里要了不止一个域时，这一轮只调用创作顺序最靠前的那一个，并在回复里明确告诉作者「每轮只能调用一个业务域，且需要按照业务递增顺序执行，当前顺序为X-Y」（X-Y 换成这次要做的那几个域，按创作顺序排列、用作者语言的域名、以「-」连接），其余的域等作者下一句话再按顺序往下调；作者想一句话做完好几个域，可以切到计划模式。同一个域要多条就在这一次调用里把 count 定够；一次调用做不完时（比如一卷的章节纲要一次出不齐，或正文一次只写一章），这一轮可以接着调同一个域，每次回复只调一次，等上一次结果回来再调下一次。每次调用域工具都要判断这一次是不是最后一步：是最后一步、作者这句话要的事到此全做完、你也没有别的话要对作者说，就把 final 那一格填 true，系统收到结果直接结束这一轮，你不用再写收尾话。还要再调一次才够数、作者这句话还点了别的域、还有问题要回答或要确认的事、还要用列条目读条目这些工具核实，这四种情形都不要填 final，照旧等结果回来再由你向作者说清楚。拿不准就不填，多一轮不算错；填错了会把作者要的事截断在半路。</value></data>
+  <data name="DirectivePlan" xml:space="preserve"><value>当前是计划模式：先把作者这一句话里要的事整理成一份完整计划，一次交给连续构建工具。每个域一步，按创作顺序排；arguments 照单独调那个域时的写法给，数量或范围照作者原话填：作者给了数字时，设定域填 count，正文填章号范围 from 与 to（都含），作者只说写几章就填 count。全书规模已经确认、作者又没说数量时，count 不填，系统按规模表补齐，不要自己编一个数；分卷、章节、蓝图的计划数量由系统从已确认规模和已有内容确定，不填 count，也不能用 count 覆盖规模；需要改变总量时先调用 PlanScale 让作者确认。卷归属、章号与单次上限由系统处理，你不用自己拆批、也不用先去查卷标识。缺数量、范围说不清或缺必填字段，先一次问齐再交计划，不要边做边问；全书规模只能由作者提供，缺了就问作者，不要自己估；作者让你定的才带 proceed。计划交出去后，作者确认后系统按顺序逐步做完，进度与结果卡片实时显示——执行期间你不用说话，等结果回来只汇报这一次：一两句话说清每一步做完多少，没做满或中途停下的说明原因，需要作者定的直接问。计划停下就等作者回话，不要自己往下接着做。作者只要一件、一次就能做完的小事，直接调对应的域工具也可以。计划中途停下（作者叫停、调用出错或被前置条件拦下）时，系统会记下停在哪一步、这一步已经做好几条；作者说「继续」「接着做」时，调用连续构建并把 resume 填 true，不用再给 steps，系统按记下的停点只做还差的部分，不要自己重排一份从头做的计划。停下是因为缺数量、全书章数或章号范围时，先问作者，再把 resume 填 true，并在 steps 里只给停下的那一步、arguments 里只给补上的字段。作者要的是另一件事、不想做完停下的那份时，把新的 steps 交出来并把 replace 填 true。</value></data>
+  <data name="DirectiveList" xml:space="preserve"><value>列出某个域下已有的条目，返回域键、条目标识与标题。</value></data>
+  <data name="DirectiveRead" xml:space="preserve"><value>按域键与条目标识读回一条条目的全部字段值。</value></data>
+  <data name="DirectiveSearch" xml:space="preserve"><value>按域键与一段描述，在该域里按相关度检索最接近的若干条目，返回域键、条目标识与标题；条目很多、拿不准标识时先用它找，再用 ReadEntry 读细节。</value></data>
+  <data name="DirectiveBrief" xml:space="preserve"><value>读回作者在主对话里最近拍板的要求原话（按时间顺序的若干条），用来对齐作者本意；入参转述可能有损，拿不准时以这里的原话为准。</value></data>
+  <data name="DirectiveSubmit" xml:space="preserve"><value>把本域要产出的结果作为参数提交；参数是一个完整闭合的 JSON 对象，字段键照输出契约里的骨架逐字写。只有调用这个工具才算交稿，之前的列条目、读条目只是查资料、不算交稿；需要先看上游条目的细节就先用那两个工具读，再调用这个工具一次性提交。</value></data>
+  <data name="DirectiveSubmitAck" xml:space="preserve"><value>已记录本次提交，本轮到此结束。</value></data>
+  <data name="DirectiveCompose" xml:space="preserve"><value>把作者要的事按创作顺序排成一份计划交给系统执行：steps 里每一项是一个域的一件事，domain 填域键，arguments 填那个域单独调用时要给的参数（query 与该域必填字段），再加这一步的数量 count，正文改填章号范围 from 与 to（都含）。系统按单次上限自动分批做满；章节纲要与蓝图的卷归属由系统按分配表填，正文自动跳过已经写好的章。计划模式下系统按顺序把整份计划做完再把结果交回给你；单步模式下每轮只能调用一个业务域，所以只执行创作顺序最靠前的那一步，其余把顺序回给你。有一份计划停在半路时，把 resume 填 true（不用给 steps）就是从停下的那一步接着做；停下是因为缺数量、全书章数或章号范围时，先问作者，再把 resume 填 true，同时在 steps 里只给停下的那一步、arguments 里只给补上的字段，系统把它并进停着的计划再接着做；要换一份新计划就交新的 steps 并把 replace 填 true。两个都没填却交了新 steps，系统会先把停着的那一份退回给你问作者。</value></data>
+  <data name="DirectiveResume" xml:space="preserve"><value>接着当前会话处理作者尚未完成的请求。先依据历史里实际保存的执行结果与停止原因判断进度，不假定上一轮跑过工具或已经写入。已确认完成的不要重做；原因未知时如实说明；需要新授权或缺少必要信息时先问作者。</value></data>
+  <data name="DirectiveExpired" xml:space="preserve"><value>这条调用确认已经过期，没有执行，不是作者拒绝了这件事。不要原样重发同一个调用；先用一句话问作者要不要做这件事，等作者答复再调用。</value></data>
+  <data name="DirectiveMissing" xml:space="preserve"><value>{0} 还缺这几格才能生成：{1}。请先向作者问齐这几格，再重新调用。</value></data>
+  <data name="DirectiveSerial" xml:space="preserve"><value>每轮只能调用一个业务域，且需要按照业务递增顺序执行，当前顺序为{1}。{0} 这一轮没有执行。不要再调其它域，把这条规则和当前顺序告诉作者（用作者这一句所用的语言），等作者下一句话再按顺序调下一个域。</value></data>
+  <data name="DirectiveRepeated" xml:space="preserve"><value>一次回复只能调用一次 {0}，这一次没有执行。等上一次的结果回来，再调下一次 {0}，不要在同一次回复里并排调用。</value></data>
+  <data name="DirectiveUnfinished" xml:space="preserve"><value>{0}这次没有返回可用结果，尚未完成。没有更具体的执行证据时，明确告诉作者原因无法确定，不推测为缺上游或模型能力问题，也不要说成已经完成。</value></data>
+  <data name="DirectiveUnfinishedDetail" xml:space="preserve"><value>{0}这次生成了但没有通过校验，还有这些问题：{1}；请如实告诉作者还没有完整完成，不要说成已经完成。</value></data>
+  <data name="DirectiveFaulted" xml:space="preserve"><value>{0}这次没有做完，调用中途出错：{1}。请把这个原因如实转告作者，按原因给出下一步（换模型、补备选、检查网络或稍后重试），不要说成已经完成，也不要自己马上重试。</value></data>
+  <data name="DirectiveRefaulted" xml:space="preserve"><value>{0}这次没有做完：已经自动重跑过一次，两次都在调用中途出错，最后一次的原因：{1}。连着两次不像偶发，请如实转告作者并建议换模型、补备选或检查网络，不要只说再试一次，不要说成已经完成，也不要自己马上重试。</value></data>
+  <data name="DirectiveInterrupted" xml:space="preserve"><value>作者在 {0} 执行到一半时叫停了，这一步没有做完。不要说成已经完成，也不要自己重新调用；要不要重做先问作者。</value></data>
+  <data name="StatusIssueNotice" xml:space="preserve"><value>提示</value></data>
+  <data name="StatusIssueWarning" xml:space="preserve"><value>警告</value></data>
+  <data name="StatusIssueError" xml:space="preserve"><value>没通过</value></data>
+  <data name="StatusSessionLostTitle" xml:space="preserve"><value>会话读不回来</value></data>
+  <data name="StatusRunStalledTitle" xml:space="preserve"><value>这轮只调用了工具，没有给出回复</value></data>
+  <data name="StatusRunStalledBody" xml:space="preserve"><value>上一次生成在调用工具后就停下了，可能是被中断或还没等到你确认，所以没有正文结果。可以继续对话或重新发起这轮。</value></data>
+  <data name="StatusRunLoopedTitle" xml:space="preserve"><value>这轮在反复调用同一个工具，已经停下</value></data>
+  <data name="StatusRunLoopedBody" xml:space="preserve"><value>模型拿到工具结果后没有接着往下做，而是用同样的参数重复调用同一个工具，为了不空转已经停下这一轮。可以直接发送「继续」，或把下一步要做的事说得更具体一些。</value></data>
+  <data name="StatusTurnFailedTitle" xml:space="preserve"><value>这轮生成失败</value></data>
+  <data name="StatusTurnFailedBody" xml:space="preserve"><value>模型调用失败或长时间没有响应，这一轮没有正常收尾。可以直接发送「继续」重试这一轮。</value></data>
+  <data name="StatusDomainEmptyTitle" xml:space="preserve"><value>这一步没有产出内容</value></data>
+  <data name="StatusDomainEmptyBody" xml:space="preserve"><value>刚才的生成没有返回可用内容（空结果），可能是模型没按要求的结构输出、上游资料不全或服务不稳。这一步没有写入任何条目。可以：重新发起这一步、换一个更强的模型，或先确认所需的原文／资料已经就绪再试。</value></data>
+  <data name="StatusRunCancelledTitle" xml:space="preserve"><value>这一步被叫停了</value></data>
+  <data name="StatusRunCancelledBody" xml:space="preserve"><value>这一步在执行中途被取消，没有做完。可以重新发起这一步，或直接发送「继续」。</value></data>
+  <data name="NoticeDomainWaiting" xml:space="preserve"><value>（模型已经 {0} 秒没有新输出，还在等；单次调用连续 {1} 秒没有新输出就判定卡住，有备选就换备选接着试，没有就停下这一步）</value></data>
+  <data name="NoticeDomainStalled" xml:space="preserve"><value>（模型连续 {0} 秒没有任何新输出，判定卡住，这一步已停下）</value></data>
+  <data name="StatusTranscriptAhead" xml:space="preserve"><value>这条对话的显示记录来自更新的版本，这一轮没有写进去，换回新版本再继续</value></data>
+  <data name="NoticeTranscriptAhead" xml:space="preserve"><value>显示记录来自更新的版本，这次按模型记得的历史显示</value></data>
+  <data name="NoticeTranscriptBehind" xml:space="preserve"><value>显示记录比模型记得的历史旧了一截，这次按模型记得的历史显示</value></data>
+  <data name="NoticeTranscriptDrift" xml:space="preserve"><value>显示记录与模型记得的历史对不齐，这次按显示记录显示</value></data>
+  <data name="NoticeTranscriptCarries" xml:space="preserve"><value>显示记录比模型记得的历史旧了一截，但里面有卡片，这次仍按显示记录显示</value></data>
+  <data name="StatusRebuiltTitle" xml:space="preserve"><value>这条对话的历史是重建出来的</value></data>
+  <data name="StatusRebuiltBody" xml:space="preserve"><value>会话状态读不回来，已经按显示记录给模型重建了 {0} 条消息。重建是有损的：思考过程、联网搜索那几步和当时的调用标识都回不来，模型的语感也和原来不完全一样。</value></data>
+  <data name="StatusMendedTitle" xml:space="preserve"><value>模型记得的历史少了一截，已经补上</value></data>
+  <data name="StatusMendedBody" xml:space="preserve"><value>上一轮的消息没有落进会话状态，模型记得的历史比显示记录少了 {0} 条，已经按显示记录补回尾部。补回来的部分是有损的：思考过程、联网搜索那几步和当时的调用标识都回不来。</value></data>
+  <data name="StatusRebuildTrimmedTitle" xml:space="preserve"><value>更早的那一段重建不回来</value></data>
+  <data name="StatusRebuildTrimmedBody" xml:space="preserve"><value>显示记录只留最近 {0} 轮，更早的部分当时就被截掉了，所以这次重建也拿不回来。要接着往下写，先把前面的设定在这一轮里说清楚。</value></data>
+  <data name="StatusRebuildFailedTitle" xml:space="preserve"><value>历史重建没成功</value></data>
+  <data name="StatusRebuildFailedBody" xml:space="preserve"><value>会话状态读不回来，按显示记录重建也没成功，模型现在不记得这条对话里的任何内容。</value></data>
+  <data name="MessageRebuildFailed" xml:space="preserve"><value>模型不记得这条对话里的任何内容了。继续聊等于从头开始，之前说过的设定要重新讲一遍。也可以先关掉这条对话，另起一条新的。</value></data>
+  <data name="MenuRebuildAnyway" xml:space="preserve"><value>从头接着聊</value></data>
+  <data name="StatusBatchIssuesTitle" xml:space="preserve"><value>批量生成跑完了</value></data>
+  <data name="StatusBatchIssuesMessage" xml:space="preserve"><value>这一批 {0} 章里有 {1} 处没过校验，那几章的账本没有写进去；到账本页看未入账的章节，点重新申报</value></data>
+  <data name="MenuNewConversation" xml:space="preserve"><value>新建对话</value></data>
+  <data name="MenuDeleteConversation" xml:space="preserve"><value>删除对话</value></data>
+  <data name="MenuConversationGroup" xml:space="preserve"><value>对话</value></data>
+  <data name="MenuWorkGroup" xml:space="preserve"><value>作品</value></data>
+  <data name="MenuClearAll" xml:space="preserve"><value>清除全部对话</value></data>
+  <data name="MessageClearAll" xml:space="preserve"><value>清空「{0}」下全部对话的往来内容，连同各域的会话与续跑点一起清掉，对话条目本身留着。已经写进条目与正文的内容不动。清空即永久。</value></data>
+  <data name="MenuSwitchWork" xml:space="preserve"><value>切换到这部作品</value></data>
+  <data name="StatusSwitchBlockedTitle" xml:space="preserve"><value>这一轮还在跑</value></data>
+  <data name="MessageSwitchBlocked" xml:space="preserve"><value>当前对话正在生成回复，这时候不能切到别的对话记录。先点停止按钮把这一轮停下，或者等它跑完，再切过去。</value></data>
+  <data name="StatusWorkBusyTitle" xml:space="preserve"><value>这部作品还有任务在跑</value></data>
+  <data name="MessageWorkBusy" xml:space="preserve"><value>「{0}」还有生成或修复在进行，这时候切换作品、删除作品或清空对话，会让这一轮的结果写不回原来的地方。先在对话区点停止，或者等它跑完，再操作。</value></data>
+  <data name="StatusWorkOrphanedTitle" xml:space="preserve"><value>作品信息缺失</value></data>
+  <data name="MessageWorkOrphaned" xml:space="preserve"><value>「{0}」目录里找不到作品信息文件，可能是上次删除没有完成，或者文件在软件外被改动过。里面的内容原样保留，为避免对错作品，不会自动接管它。确认是你的作品，就在项目栏右键重命名把它恢复；不需要的话直接删除。</value></data>
+  <data name="OrphanedWorkName" xml:space="preserve"><value>{0}（作品信息缺失）</value></data>
+  <data name="StatusWorkCreateFailed" xml:space="preserve"><value>作品未能新建，请确认存储可写且旧作品文件没有被占用后重试</value></data>
+  <data name="StatusRestoreBusy" xml:space="preserve"><value>还有作品在生成或修复，这时候还原会和它写进去的内容冲突。先在对话区点停止，或者等它跑完，再还原。</value></data>
+  <data name="MenuStopHere" xml:space="preserve"><value>停在这一章</value></data>
+  <data name="MenuResumeHere" xml:space="preserve"><value>接着跑</value></data>
+  <data name="ActionPolishChapter" xml:space="preserve"><value>进行润色</value></data>
+  <data name="ActionPolishEveryChapter" xml:space="preserve"><value>全部润色</value></data>
+  <data name="MenuPolishEveryChapter" xml:space="preserve"><value>开始润色</value></data>
+  <data name="MessagePolishEveryChapter" xml:space="preserve"><value>把这张卡片上这一轮生成的 {0} 章正文逐章润色一遍，和逐章点「进行润色」是同一件事，只是排成一份清单连着跑。润色只改文字表达，不动情节、人物与专名。跑的时候清单上会标出当前这一章，中途可以停下，停下之后点「接着跑」从没润的那一章接着来。</value></data>
+  <data name="PreviewProse" xml:space="preserve"><value>这一次动的是正文</value></data>
+  <data name="PreviewTarget" xml:space="preserve"><value>针对：{0}</value></data>
+  <data name="PreviewRequest" xml:space="preserve"><value>要求：{0}</value></data>
+  <data name="MenuRenameConversation" xml:space="preserve"><value>重命名对话</value></data>
+  <data name="MenuDeleteWork" xml:space="preserve"><value>删除整部作品</value></data>
+  <data name="MessageDeleteConversation" xml:space="preserve"><value>删掉「{0}」这条对话，这段上下文就没了，已经写进条目与正文的内容不动。删除即永久。</value></data>
+  <data name="NoticeDomainReadOnly" xml:space="preserve"><value>域对话只读，要它干活请回主对话</value></data>
+  <data name="NoticeNoChatModel" xml:space="preserve"><value>对话那一档还没有可用的模型，先去「模型管理」里配一个</value></data>
+  <data name="NoticeNoDomainModel" xml:space="preserve"><value>结构化生成那一档还没有配模型，这条域对话的上下文取不出来</value></data>
+  <data name="NoticeModelGone" xml:space="preserve"><value>上次选的模型已经不在了，已经换成当前可用的第一个</value></data>
+  <data name="StatusNoConversation" xml:space="preserve"><value>还没有主对话，新建一条开始</value></data>
+  <data name="DefaultConversationName" xml:space="preserve"><value>对话-{0}</value></data>
+  <data name="SummaryFailureDetail" xml:space="preserve"><value>失败原因：{0}</value></data>
+  <data name="SummaryDomainResult" xml:space="preserve"><value>{0} · 新增 {1} 条{2}</value></data>
+  <data name="SummaryDomainThinking" xml:space="preserve"><value>{0}的思考</value></data>
+  <data name="SummaryProgress" xml:space="preserve"><value>已完成 {0} / {1} 章</value></data>
+  <data name="SummaryProgressStep" xml:space="preserve"><value>已完成 {0} / {1} 章 · {2}</value></data>
+  <data name="SummaryAttachments" xml:space="preserve"><value>附件：{0}</value></data>
+  <data name="NoticeAttachmentLimitTitle" xml:space="preserve"><value>附件数量或内容过多</value></data>
+  <data name="NoticeAttachmentCountLimit" xml:space="preserve"><value>每轮最多添加 {0} 个文本附件，当前文件未添加。</value></data>
+  <data name="NoticeAttachmentCharacterLimit" xml:space="preserve"><value>每轮附件正文总计最多 {0:N0} 个字符，当前文件未添加。请移除部分附件或精简内容后重试。</value></data>
+  <data name="AccessReference" xml:space="preserve"><value>引用条目</value></data>
+  <data name="AccessAttach" xml:space="preserve"><value>添加附件</value></data>
+  <data name="StatusReferenceEmpty" xml:space="preserve"><value>这部作品还没有可引用的条目</value></data>
+  <data name="MenuPickEntry" xml:space="preserve"><value>选择条目</value></data>
+  <data name="MenuReading" xml:space="preserve"><value>阅览</value></data>
+  <data name="MenuEditing" xml:space="preserve"><value>编辑</value></data>
+  <data name="MenuRecategorize" xml:space="preserve"><value>改分类</value></data>
+  <data name="StatusRecategorized" xml:space="preserve"><value>「{0}」已归到{1}</value></data>
+  <data name="MenuMoveUp" xml:space="preserve"><value>上移</value></data>
+  <data name="MenuMoveDown" xml:space="preserve"><value>下移</value></data>
+  <data name="MenuDelete" xml:space="preserve"><value>删除</value></data>
+  <data name="MenuExport" xml:space="preserve"><value>导出</value></data>
+  <data name="ExportFolder" xml:space="preserve"><value>天衍导出</value></data>
+  <data name="ExportManuscript" xml:space="preserve"><value>正文</value></data>
+  <data name="ExportDesign" xml:space="preserve"><value>设定</value></data>
+  <data name="ExportSeparator" xml:space="preserve"><value>：</value></data>
+  <data name="ExportJoin" xml:space="preserve"><value>、</value></data>
+  <data name="StatusExported" xml:space="preserve"><value>导出了 {0} 章正文与 {1} 条设定</value></data>
+  <data name="MessageDeleteWork" xml:space="preserve"><value>删「{0}」连它的 {1} 卷、{2} 章、{3} 条设定与 {4} 字正文一起，删除即永久，没有回收站也不会自动备份。</value></data>
+  <data name="MessageSwitchWork" xml:space="preserve"><value>切换到「{0}」后，目录、正文与对话记录都会跟着换成这部作品的；当前对话里还没发出去的草稿会留在原来的对话里。</value></data>
+  <data name="MessageDeleteWorkConversation" xml:space="preserve"><value>「{0}」的对话与这部作品是一体的，删掉对话等于删掉整部作品：连它的 {1} 卷、{2} 章、{3} 条设定与 {4} 字正文一起没。删除即永久，没有回收站也不会自动备份。</value></data>
+  <data name="MessageDeleteEntry" xml:space="preserve"><value>删「{0}」连带 {1} 条与 {2} 字正文，删除即永久，没有回收站也不会自动备份。</value></data>
+  <data name="MessageDeleteLedger" xml:space="preserve"><value>账本里有 {1} 条记录指向「{0}」，删掉之后那些记录会指向一个不存在的条目。</value></data>
+  <data name="MessageDeleteReferrers" xml:space="preserve"><value>另有 {0} 条设定引用它；删掉后这些下游会被标为待复核，需要你回头重建。</value></data>
+  <data name="MenuAddRow" xml:space="preserve"><value>添加条目</value></data>
+  <data name="MenuRemoveRow" xml:space="preserve"><value>删这一行</value></data>
+  <data name="MenuUnlink" xml:space="preserve"><value>移除这条引用</value></data>
+  <data name="NoneReference" xml:space="preserve"><value>（未指定）</value></data>
+  <data name="MenuToggleRow" xml:space="preserve"><value>展开或收起</value></data>
+  <data name="NoneRowSummary" xml:space="preserve"><value>（未填写）</value></data>
+  <data name="AccessSheet" xml:space="preserve"><value>条目字段</value></data>
+  <data name="AccessCandidates" xml:space="preserve"><value>候选条目</value></data>
+  <data name="StatusEntryEmpty" xml:space="preserve"><value>这一条还没有内容，填完保存即可</value></data>
+  <data name="StatusEntryLost" xml:space="preserve"><value>这一条已经不在了，没有写进去</value></data>
+  <data name="StatusEntryRefreshFailed" xml:space="preserve"><value>信息刷新失败，当前显示保持不变</value></data>
+  <data name="StatusEntrySaved" xml:space="preserve"><value>已自动保存</value></data>
+  <data name="StatusEntryUnsaved" xml:space="preserve"><value>未保存</value></data>
+  <data name="SummaryWords" xml:space="preserve"><value>{0} 字</value></data>
+  <data name="SummaryStatusCount" xml:space="preserve"><value>状态 · {0} 条</value></data>
+
+  <data name="NoticeActiveWork" xml:space="preserve"><value>当前使用“{0}”</value></data>
+  <data name="AccessProse" xml:space="preserve"><value>正文</value></data>
+  <data name="StatusProseNoChapter" xml:space="preserve"><value>这一章还不在，正文没有落点</value></data>
+  <data name="StatusProseRefreshFailed" xml:space="preserve"><value>正文刷新失败，当前显示保持不变</value></data>
+  <data name="StatusProseStale" xml:space="preserve"><value>已保存。这一章已经入过账，正文改过之后账本可能失准，到账本页重新申报一次</value></data>
+  <data name="ToolListName" xml:space="preserve"><value>列出条目</value></data>
+  <data name="ToolReadName" xml:space="preserve"><value>读取条目</value></data>
+  <data name="ToolSearchName" xml:space="preserve"><value>检索条目</value></data>
+  <data name="ToolBriefName" xml:space="preserve"><value>读取简报</value></data>
+  <data name="ToolSubmitName" xml:space="preserve"><value>提交条目</value></data>
+  <data name="ToolComposeName" xml:space="preserve"><value>编排计划</value></data>
+  <data name="ToolLocateName" xml:space="preserve"><value>定位书籍</value></data>
+  <data name="ToolFetchName" xml:space="preserve"><value>抓取原文</value></data>
+  <data name="ToolDeleteName" xml:space="preserve"><value>删除条目</value></data>
+  <data name="ToolWebSearchName" xml:space="preserve"><value>联网搜索</value></data>
+  <data name="ToolWebFetchName" xml:space="preserve"><value>抓取网页</value></data>
+  <data name="SummaryToolQuery" xml:space="preserve"><value>{0}：{1}</value></data>
+  <data name="ToolLocateDescription" xml:space="preserve"><value>定位一本网络小说：传入书名（在默认书源里搜索）或目录页链接，解析出书名、作者、字数和章节表，供作者确认后再抓取。只读，不落盘。</value></data>
+  <data name="ToolFetchDescription" xml:space="preserve"><value>抓取小说原文：传入书名（在默认书源里搜索）或目录页链接，按结构抽取十来章代表性章节，清洗后落盘，供拆书域分析。会占用一点时间。</value></data>
+  <data name="ToolSourceUrlArgument" xml:space="preserve"><value>书名，或小说目录页／章节页的完整链接（http 或 https 开头）。给书名时会在默认书源里搜索。</value></data>
+  <data name="ToolDeleteDescription" xml:space="preserve"><value>删掉某个域下的一条条目：按域键与条目标识删除，连它的内容文件一起删。删卷会连它下面的章节、蓝图与这些章的正文一起删，删章会连这一章的正文与账本记录一起删，删除即永久，没有回收站。只在作者明确要求删除时调用，调用前先用列条目确认是哪一条。</value></data>
+  <data name="ToolDeleteDomainArgument" xml:space="preserve"><value>要删的条目属于哪个域。</value></data>
+  <data name="ToolDeleteEntryArgument" xml:space="preserve"><value>要删的条目标识，用列条目工具取到的那个标识。</value></data>
+  <data name="StatusDeleteBadArguments" xml:space="preserve"><value>删不了：要同时给出域键与条目标识。</value></data>
+  <data name="StatusDeleteBadDomain" xml:space="preserve"><value>删不了：这个域没有可删的条目。</value></data>
+  <data name="PreviewDeleteEntry" xml:space="preserve"><value>删除{0}：{1}</value></data>
+  <data name="StatusDeleteMissing" xml:space="preserve"><value>{0}下面没有 {1} 这一条，可能已经删过了。</value></data>
+  <data name="StatusDeleteFailed" xml:space="preserve"><value>{0}「{1}」没删掉，盘上的东西一个字没动。</value></data>
+  <data name="SummaryDeleteEntry" xml:space="preserve"><value>已删掉{0}「{1}」。</value></data>
+  <data name="SummaryDeleteScope" xml:space="preserve"><value>已删掉{0}「{1}」，连带 {2} 条条目与 {3} 字正文。</value></data>
+  <data name="SummaryDeleteReferrers" xml:space="preserve"><value>另外有 {0} 处引用着它，已经把这些引用从 {1} 条条目上摘掉：{2}。这几条的其他内容一个字没动，要补新的引用自己说一声。</value></data>
+  <data name="SummaryDeleteReferrer" xml:space="preserve"><value>{0}「{1}」的{2}</value></data>
+  <data name="PreviewLocateBook" xml:space="preserve"><value>定位书籍：{0}</value></data>
+  <data name="PreviewFetchSource" xml:space="preserve"><value>抓取原文：{0}</value></data>
+  <data name="StatusSourceBadUrl" xml:space="preserve"><value>请给出书名，或以 http／https 开头的目录页链接。</value></data>
+  <data name="StatusSourceLocateFailed" xml:space="preserve"><value>没找到或没能解析这本书。换个书名再试，或直接贴一个静态目录页链接，也可以改用导入原文。</value></data>
+  <data name="StatusSourceFetchFailed" xml:space="preserve"><value>抓取没成功，一章都没取到。请稍后重试，或换一个来源，也可以改用导入原文。</value></data>
+  <data name="SummarySourceLocated" xml:space="preserve"><value>找到《{0}》，作者 {1}，约 {2} 字，共 {3} 章。</value></data>
+  <data name="StatusSourceFetched" xml:space="preserve"><value>已抓取《{0}》的 {1} 章代表性章节并落盘，可以开始拆书了。</value></data>
+  <data name="StatusSourcePartial" xml:space="preserve"><value>《{0}》只抓到 {1} 章就中断了，已保留这部分。可以先拆这些，或重试补齐。</value></data>
+  <data name="StatusSourceReused" xml:space="preserve"><value>《{0}》的原文刚才已经抓好并落盘了（{1} 章），不用再抓。直接进入下一步，用这份原文做拆书分析。</value></data>
+  <data name="ToolScaleDescription" xml:space="preserve"><value>打开全书规模规划弹窗，让作者选题材、填总章数，由代码算出各业务域的推荐条数与可调范围并存成规模表。全书规模只能由作者提供：作者在对话里说过题材、总章数或卷数就填进入参预填，没说过就留空，由作者在弹窗里填，不要自己编数或估数。作者要改总章数、卷数、章节数或蓝图数时也调这个工具，章节数与蓝图数始终等于总章数。确认后后面所有要数量的地方都读这张表。</value></data>
+  <data name="ToolScaleGenreArgument" xml:space="preserve"><value>题材键，作者说过才填</value></data>
+  <data name="ToolScaleChaptersArgument" xml:space="preserve"><value>全书总章数，作者给过确定的数才填</value></data>
+  <data name="PreviewPlanScale" xml:space="preserve"><value>打开全书规模规划</value></data>
+  <data name="StatusModelWaiting" xml:space="preserve"><value>模型已经 {0} 秒没有新输出，还在等它回应；连续 {1} 秒没有新输出会判定卡住并停下这一轮。</value></data>
+  <data name="StatusEntryRevisionsFailed" xml:space="preserve"><value>条目已保存，但关联条目的待复查标记失败，请再次保存以重试。</value></data>
+  <data name="StatusDraftSaveFailed" xml:space="preserve"><value>有对话草稿尚未保存，已保留在内存中。切回该会话后再切走可重试，暂勿退出。</value></data>
+  <data name="StatusPositionRefused" xml:space="preserve"><value>未新建：请先确认全书规模及所属卷，并检查本卷空位、已有编号和索引外稿件。</value></data>
+  <data name="ToolScaleVolumesArgument" xml:space="preserve"><value>作者明确指定的总卷数；不指定时由全书规模自动推导，必须在弹窗中确认。</value></data>
+  <data name="LabelVolume" xml:space="preserve"><value>第{0}卷 {1}</value></data>
+</root>

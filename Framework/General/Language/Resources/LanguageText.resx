@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SectionInterface" xml:space="preserve">
+    <value>界面语言</value>
+  </data>
+  <data name="FieldLanguage" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="HintLanguage" xml:space="preserve">
+    <value>选「跟随系统」时按 Windows 的显示语言决定，认不出的语言用简体中文</value>
+  </data>
+  <data name="AccessLanguage" xml:space="preserve">
+    <value>界面语言选择</value>
+  </data>
+  <data name="FieldRegionFormat" xml:space="preserve">
+    <value>区域格式</value>
+  </data>
+  <data name="HintRegionFormat" xml:space="preserve">
+    <value>日期、数字、货币按哪一边格式化。选「跟随系统」就用 Windows 的区域设置</value>
+  </data>
+  <data name="AccessRegionFormat" xml:space="preserve">
+    <value>区域格式选择</value>
+  </data>
+  <data name="RegionFollowLanguage" xml:space="preserve">
+    <value>跟随界面语言</value>
+  </data>
+  <data name="FieldEffective" xml:space="preserve">
+    <value>当前生效</value>
+  </data>
+  <data name="HintCoverage" xml:space="preserve">
+    <value>没有对应翻译的文案自动回落简体中文，界面不会出现空白</value>
+  </data>
+  <data name="CoverageComplete" xml:space="preserve">
+    <value>翻译已完整</value>
+  </data>
+  <data name="CoveragePending" xml:space="preserve">
+    <value>正在统计翻译覆盖…</value>
+  </data>
+  <data name="ButtonRestartNow" xml:space="preserve">
+    <value>立即重启</value>
+  </data>
+  <data name="StatusRestart" xml:space="preserve">
+    <value>已保存，重启后生效</value>
+  </data>
+  <data name="StatusRestartFailed" xml:space="preserve">
+    <value>没能自动重启，请手动关掉再打开</value>
+  </data>
+  <data name="StatusPending" xml:space="preserve">
+    <value>改动尚未保存</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>语言已保存</value>
+  </data>
+  <data name="DualName" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="CoveragePartial" xml:space="preserve">
+    <value>已翻译 {0}%，其余回落简体中文</value>
+  </data>
+  <data name="EffectiveFormats" xml:space="preserve">
+    <value>区域格式为{0}</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>重启后界面切换为「{0}」</value>
+  </data>
+  <data name="EffectiveDescription" xml:space="preserve">
+    <value>当前实际为{0}</value>
+  </data>
+</root>

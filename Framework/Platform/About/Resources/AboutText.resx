@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="SectionMachine" xml:space="preserve">
+    <value>本机信息</value>
+  </data>
+  <data name="AccessEntries" xml:space="preserve">
+    <value>本机信息列表</value>
+  </data>
+  <data name="ButtonCopyDiagnostics" xml:space="preserve">
+    <value>复制诊断信息</value>
+  </data>
+  <data name="ButtonOpenDataDirectory" xml:space="preserve">
+    <value>打开数据目录</value>
+  </data>
+  <data name="ButtonOpenLogDirectory" xml:space="preserve">
+    <value>打开日志目录</value>
+  </data>
+  <data name="SectionPackages" xml:space="preserve">
+    <value>第三方组件</value>
+  </data>
+  <data name="HintPackages" xml:space="preserve">
+    <value>以下组件随本程序一同分发，许可要求保留其版权声明。</value>
+  </data>
+  <data name="AccessPackages" xml:space="preserve">
+    <value>第三方组件列表</value>
+  </data>
+  <data name="LabelVersion" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="LabelBuildTime" xml:space="preserve">
+    <value>构建时间</value>
+  </data>
+  <data name="LabelMode" xml:space="preserve">
+    <value>运行模式</value>
+  </data>
+  <data name="LabelDataRoot" xml:space="preserve">
+    <value>数据目录</value>
+  </data>
+  <data name="LabelLogRoot" xml:space="preserve">
+    <value>日志目录</value>
+  </data>
+  <data name="LabelRuntime" xml:space="preserve">
+    <value>运行时</value>
+  </data>
+  <data name="LabelOperatingSystem" xml:space="preserve">
+    <value>操作系统</value>
+  </data>
+  <data name="LabelArchitecture" xml:space="preserve">
+    <value>处理器架构</value>
+  </data>
+  <data name="ModePortable" xml:space="preserve">
+    <value>便携模式</value>
+  </data>
+  <data name="ModeInstalled" xml:space="preserve">
+    <value>安装模式</value>
+  </data>
+  <data name="UnknownBuildTime" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="StatusCopied" xml:space="preserve">
+    <value>诊断信息已复制到剪贴板</value>
+  </data>
+  <data name="StatusCopyFailed" xml:space="preserve">
+    <value>复制失败，剪贴板可能被其它程序占用</value>
+  </data>
+  <data name="PurposeDependencyInjection" xml:space="preserve">
+    <value>依赖注入容器</value>
+  </data>
+  <data name="PurposeLoggingAbstractions" xml:space="preserve">
+    <value>日志抽象</value>
+  </data>
+  <data name="PurposeMvvm" xml:space="preserve">
+    <value>MVVM 源生成</value>
+  </data>
+  <data name="PurposeToast" xml:space="preserve">
+    <value>应用内提示</value>
+  </data>
+  <data name="PurposeTray" xml:space="preserve">
+    <value>系统托盘与气泡</value>
+  </data>
+  <data name="PurposeDragDrop" xml:space="preserve">
+    <value>目录树拖拽</value>
+  </data>
+  <data name="PurposeSerilog" xml:space="preserve">
+    <value>日志实现</value>
+  </data>
+  <data name="PurposeSerilogBridge" xml:space="preserve">
+    <value>日志抽象桥接</value>
+  </data>
+  <data name="PurposeSerilogFile" xml:space="preserve">
+    <value>日志文件落盘</value>
+  </data>
+  <data name="PurposeSerilogAsync" xml:space="preserve">
+    <value>后台异步日志写入</value>
+  </data>
+  <data name="PurposeSerilogConsole" xml:space="preserve">
+    <value>调试期控制台输出</value>
+  </data>
+  <data name="PurposeAiMiddleware" xml:space="preserve">
+    <value>AI 客户端中间件：函数调用、日志、限流装配</value>
+  </data>
+  <data name="PurposeAiOpenAI" xml:space="preserve">
+    <value>OpenAI 协议与官方抽象之间的桥</value>
+  </data>
+  <data name="PurposeOpenAI" xml:space="preserve">
+    <value>OpenAI 官方 SDK，只在契约实现里出现</value>
+  </data>
+  <data name="PurposeAnthropic" xml:space="preserve">
+    <value>Anthropic 官方 SDK，只在契约实现里出现</value>
+  </data>
+  <data name="PurposeGemini" xml:space="preserve">
+    <value>Google 官方 SDK，只在契约实现里出现</value>
+  </data>
+  <data name="PurposeAgents" xml:space="preserve">
+    <value>agent 装配：主 agent 与子 agent</value>
+  </data>
+  <data name="PurposeWorkflows" xml:space="preserve">
+    <value>agent 图编排与人工介入</value>
+  </data>
+  <data name="PurposeRateLimiting" xml:space="preserve">
+    <value>并发上限，避免撞厂商限流</value>
+  </data>
+  <data name="PurposeSqlite" xml:space="preserve">
+    <value>调用统计的数据库，只落 Data 区</value>
+  </data>
+  <data name="PurposeOnnxRuntime" xml:space="preserve">
+    <value>本地跑内置的嵌入模型，不联网</value>
+  </data>
+  <data name="PurposeTokenizers" xml:space="preserve">
+    <value>嵌入模型的分词器</value>
+  </data>
+  <data name="PurposeHtmlParsing" xml:space="preserve">
+    <value>拆书抓取时解析网页 HTML</value>
+  </data>
+  <data name="PurposeReadability" xml:space="preserve">
+    <value>web_fetch 抓网页时按 Readability 提取正文</value>
+  </data>
+  <data name="HintData" xml:space="preserve">
+    <value>内置的模型能力数据来自 models.dev（MIT 许可），生成期抓取、随程序分发，运行期不联网。</value>
+  </data>
+  <data name="StatusOpenDataDirectoryFailed" xml:space="preserve">
+    <value>打不开数据目录 {0}</value>
+  </data>
+  <data name="StatusOpenLogDirectoryFailed" xml:space="preserve">
+    <value>打不开日志目录 {0}</value>
+  </data>
+  <data name="PurposeMarkdown" xml:space="preserve">
+    <value>Markdown 渲染</value>
+  </data>
+  <data name="PurposeVirtualText" xml:space="preserve">
+    <value>长文本按可见区域渲染</value>
+  </data>
+</root>

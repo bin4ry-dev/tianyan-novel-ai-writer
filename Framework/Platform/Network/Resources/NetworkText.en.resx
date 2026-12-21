@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Network</value>
+  </data>
+  <data name="SectionProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="FieldProxyMode" xml:space="preserve">
+    <value>Proxy mode</value>
+  </data>
+  <data name="HintProxyMode" xml:space="preserve">
+    <value>These settings apply to everything that goes online, not just AI. Saving is enough; no restart needed.</value>
+  </data>
+  <data name="ModeSystem" xml:space="preserve">
+    <value>Follow the system</value>
+  </data>
+  <data name="ModeNone" xml:space="preserve">
+    <value>No proxy</value>
+  </data>
+  <data name="ModeManual" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="FieldProxyServer" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="HintProxyServer" xml:space="preserve">
+    <value>Local proxy clients usually listen on HTTP port 7890 or SOCKS5 port 1080; check yours.</value>
+  </data>
+  <data name="AccessProxyProtocol" xml:space="preserve">
+    <value>Proxy protocol</value>
+  </data>
+  <data name="AccessProxyHost" xml:space="preserve">
+    <value>Proxy host</value>
+  </data>
+  <data name="AccessProxyPort" xml:space="preserve">
+    <value>Proxy port</value>
+  </data>
+  <data name="ProtocolHttp" xml:space="preserve">
+    <value>HTTP</value>
+  </data>
+  <data name="ProtocolHttps" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="ProtocolSocks4" xml:space="preserve">
+    <value>SOCKS4</value>
+  </data>
+  <data name="ProtocolSocks4a" xml:space="preserve">
+    <value>SOCKS4a</value>
+  </data>
+  <data name="ProtocolSocks5" xml:space="preserve">
+    <value>SOCKS5</value>
+  </data>
+  <data name="FieldProxyAuthentication" xml:space="preserve">
+    <value>Authentication</value>
+  </data>
+  <data name="HintProxyAuthentication" xml:space="preserve">
+    <value>Also applies when following the system: the credentials go to whatever proxy the system is configured with, so a corporate gateway needs no manual entry.</value>
+  </data>
+  <data name="SystemProxyNone" xml:space="preserve">
+    <value>Following the system: no proxy configured, going direct</value>
+  </data>
+  <data name="SystemProxyUsing" xml:space="preserve">
+    <value>Following the system: {0}</value>
+  </data>
+  <data name="AuthNone" xml:space="preserve">
+    <value>Not required</value>
+  </data>
+  <data name="AuthWindows" xml:space="preserve">
+    <value>Current Windows account</value>
+  </data>
+  <data name="AuthUserName" xml:space="preserve">
+    <value>User name and password</value>
+  </data>
+  <data name="FieldProxyUserName" xml:space="preserve">
+    <value>User name</value>
+  </data>
+  <data name="FieldProxyPassword" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="HintProxyPassword" xml:space="preserve">
+    <value>Windows encrypts the password for the current account before it is written; the config file never holds the original. Re-enter it after switching machines or accounts.</value>
+  </data>
+  <data name="FieldBypass" xml:space="preserve">
+    <value>Addresses that skip the proxy</value>
+  </data>
+  <data name="HintBypass" xml:space="preserve">
+    <value>One per line, * works as a wildcard, for example *.internal or 192.168.*.</value>
+  </data>
+  <data name="CheckBypassLocal" xml:space="preserve">
+    <value>Local and intranet addresses skip the proxy</value>
+  </data>
+  <data name="SectionResilience" xml:space="preserve">
+    <value>Timeout and Retry</value>
+  </data>
+  <data name="FieldConnectTimeout" xml:space="preserve">
+    <value>Connect timeout (seconds)</value>
+  </data>
+  <data name="HintConnectTimeout" xml:space="preserve">
+    <value>Covers establishing the connection only. When a proxy is unreachable, this decides how long before it reports failure.</value>
+  </data>
+  <data name="FieldRequestTimeout" xml:space="preserve">
+    <value>Request timeout (seconds)</value>
+  </data>
+  <data name="HintRequestTimeout" xml:space="preserve">
+    <value>The ceiling for one whole request. Long AI generations take a while, so a small value cuts them off midway.</value>
+  </data>
+  <data name="FieldRetryCount" xml:space="preserve">
+    <value>Retry attempts</value>
+  </data>
+  <data name="HintRetryCount" xml:space="preserve">
+    <value>Retries only on connection failures, timeouts, and server replies of 408, 429 or 5xx. Zero means never retry.</value>
+  </data>
+  <data name="FieldBackoff" xml:space="preserve">
+    <value>Retry spacing</value>
+  </data>
+  <data name="HintBackoff" xml:space="preserve">
+    <value>When the server sends Retry-After it always wins; the choice below only applies when it does not.</value>
+  </data>
+  <data name="BackoffFixed" xml:space="preserve">
+    <value>Fixed interval</value>
+  </data>
+  <data name="BackoffExponential" xml:space="preserve">
+    <value>Double each time</value>
+  </data>
+  <data name="BackoffJitter" xml:space="preserve">
+    <value>Double each time with jitter</value>
+  </data>
+  <data name="FieldRetryDelay" xml:space="preserve">
+    <value>First retry delay (milliseconds)</value>
+  </data>
+  <data name="HintRetryDelay" xml:space="preserve">
+    <value>The base for doubling: 500 ms with three attempts waits 0.5, 1 and 2 seconds.</value>
+  </data>
+  <data name="SectionConnection" xml:space="preserve">
+    <value>Connections</value>
+  </data>
+  <data name="FieldMaxConnections" xml:space="preserve">
+    <value>Maximum connections per server</value>
+  </data>
+  <data name="HintMaxConnections" xml:space="preserve">
+    <value>The concurrency ceiling when processing chapters in bulk. Too high invites rate limiting.</value>
+  </data>
+  <data name="FieldHttpVersion" xml:space="preserve">
+    <value>HTTP version</value>
+  </data>
+  <data name="HintHttpVersion" xml:space="preserve">
+    <value>Negotiation prefers this version and falls back automatically when the server does not support it.</value>
+  </data>
+  <data name="VersionHttp11" xml:space="preserve">
+    <value>HTTP/1.1</value>
+  </data>
+  <data name="VersionHttp20" xml:space="preserve">
+    <value>HTTP/2</value>
+  </data>
+  <data name="FieldConnectionLifetime" xml:space="preserve">
+    <value>Connection recycling (minutes)</value>
+  </data>
+  <data name="HintConnectionLifetime" xml:space="preserve">
+    <value>Expired connections are replaced, so a changed DNS record is picked up without a restart.</value>
+  </data>
+  <data name="FieldCertificates" xml:space="preserve">
+    <value>Certificate checks</value>
+  </data>
+  <data name="CheckAllowUntrusted" xml:space="preserve">
+    <value>Accept untrusted server certificates</value>
+  </data>
+  <data name="HintAllowUntrusted" xml:space="preserve">
+    <value>Turning this on stops verifying who the server is, so anyone in the middle can read and rewrite the traffic, AI keys included. Only turn it on when a corporate gateway demands it; while it is on, every start logs a warning.</value>
+  </data>
+  <data name="SectionDiagnostics" xml:space="preserve">
+    <value>Diagnostics</value>
+  </data>
+  <data name="FieldTestUrl" xml:space="preserve">
+    <value>Test address</value>
+  </data>
+  <data name="HintTest" xml:space="preserve">
+    <value>Sends one request using the settings on this page. To check whether the proxy reaches outside, point it at an overseas site.</value>
+  </data>
+  <data name="ButtonTest" xml:space="preserve">
+    <value>Test Connection</value>
+  </data>
+  <data name="FieldEffectiveProxy" xml:space="preserve">
+    <value>In effect now</value>
+  </data>
+  <data name="ProbeRunning" xml:space="preserve">
+    <value>Testing…</value>
+  </data>
+  <data name="ProbeTimedOut" xml:space="preserve">
+    <value>Timed out; nothing came back within the request timeout</value>
+  </data>
+  <data name="StatusTestCanceled" xml:space="preserve">
+    <value>Test canceled</value>
+  </data>
+  <data name="StatusPasswordFailed" xml:space="preserve">
+    <value>Encrypting the password failed, so it was not saved; everything else was</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>Network settings saved</value>
+  </data>
+  <data name="ValidationProxyHost" xml:space="preserve">
+    <value>A manual proxy needs a host name or IP</value>
+  </data>
+  <data name="ValidationProxyPort" xml:space="preserve">
+    <value>The port has to be between 1 and 65535</value>
+  </data>
+  <data name="ValidationTimeout" xml:space="preserve">
+    <value>Timeouts have to be above 0 seconds, and the request timeout cannot be below the connect timeout</value>
+  </data>
+  <data name="ValidationRetry" xml:space="preserve">
+    <value>Retry attempts cannot be negative, and the delay has to be between 100 and 60000 milliseconds</value>
+  </data>
+  <data name="ValidationConnection" xml:space="preserve">
+    <value>Connections have to be between 1 and 256, and recycling between 1 and 1440 minutes</value>
+  </data>
+  <data name="ValidationTestUrl" xml:space="preserve">
+    <value>The test address has to be a complete http or https address</value>
+  </data>
+  <data name="ProbeSucceeded" xml:space="preserve">
+    <value>Connected, status {0}, {1} ms</value>
+  </data>
+  <data name="ProbeFailed" xml:space="preserve">
+    <value>Connection failed: {0}</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>The proxy is now {0}</value>
+  </data>
+</root>

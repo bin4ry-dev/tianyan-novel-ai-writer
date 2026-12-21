@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Send" xml:space="preserve"><value>发送</value></data>
+  <data name="Conversations" xml:space="preserve"><value>对话记录</value></data>
+  <data name="Stop" xml:space="preserve"><value>停止</value></data>
+  <data name="Mode" xml:space="preserve"><value>模式</value></data>
+  <data name="Model" xml:space="preserve"><value>模型</value></data>
+  <data name="ModelAuto" xml:space="preserve"><value>AUTO</value></data>
+  <data name="ModelNone" xml:space="preserve"><value>当前没有启用模型</value></data>
+  <data name="NoticeModelAuto" xml:space="preserve"><value>自动选用已启用的第一个模型</value></data>
+  <data name="Approve" xml:space="preserve"><value>同意</value></data>
+  <data name="Reject" xml:space="preserve"><value>拒绝</value></data>
+  <data name="ApproveMore" xml:space="preserve"><value>更多同意方式</value></data>
+  <data name="ApproveCurrent" xml:space="preserve"><value>当前同意</value></data>
+  <data name="ApproveGlobal" xml:space="preserve"><value>全局同意</value></data>
+  <data name="ApprovePermanent" xml:space="preserve"><value>永久同意</value></data>
+  <data name="Usage" xml:space="preserve"><value>用量</value></data>
+  <data name="Quick" xml:space="preserve"><value>快捷设置</value></data>
+  <data name="QuickShared" xml:space="preserve"><value>按用途分配</value></data>
+  <data name="QuickModel" xml:space="preserve"><value>模型参数</value></data>
+  <data name="Gates" xml:space="preserve"><value>生成参数</value></data>
+  <data name="Attach" xml:space="preserve"><value>上传附件</value></data>
+  <data name="AttachPick" xml:space="preserve"><value>点击上传（用于上传小说进行拆分）</value></data>
+  <data name="GateProse" xml:space="preserve"><value>正文参数</value></data>
+  <data name="GatePolish" xml:space="preserve"><value>润色参数</value></data>
+  <data name="GateFloor" xml:space="preserve"><value>下限 %</value></data>
+  <data name="GateCeiling" xml:space="preserve"><value>上限 %</value></data>
+  <data name="GateWords" xml:space="preserve"><value>字数检查</value></data>
+  <data name="NoneGateTarget" xml:space="preserve"><value>题材未写目标字数</value></data>
+  <data name="SummaryGateProse" xml:space="preserve"><value>{0} → {1}~{2}</value></data>
+  <data name="SummaryGatePolish" xml:space="preserve"><value>原文 {0}%~{1}%</value></data>
+  <data name="ValidationGateRange" xml:space="preserve"><value>上下限请填 {0} 到 {1} 之间的整数</value></data>
+  <data name="ValidationGateOrder" xml:space="preserve"><value>下限不能大于上限</value></data>
+  <data name="StatusGateSaveFailed" xml:space="preserve"><value>生成参数没能保存，字数检查继续按上一次保存的值判</value></data>
+  <data name="Edit" xml:space="preserve"><value>调参</value></data>
+  <data name="Primary" xml:space="preserve"><value>首选</value></data>
+  <data name="Fallback" xml:space="preserve"><value>备选</value></data>
+  <data name="PurposeChat" xml:space="preserve"><value>对话</value></data>
+  <data name="PurposeStructured" xml:space="preserve"><value>结构化</value></data>
+  <data name="PurposePolish" xml:space="preserve"><value>润色</value></data>
+  <data name="RoleChatPrimary" xml:space="preserve"><value>对话（首选）</value></data>
+  <data name="RoleChatFallback" xml:space="preserve"><value>对话（备选）</value></data>
+  <data name="RoleStructuredPrimary" xml:space="preserve"><value>结构化（首选）</value></data>
+  <data name="RoleStructuredFallback" xml:space="preserve"><value>结构化（备选）</value></data>
+  <data name="RolePolishPrimary" xml:space="preserve"><value>润色（首选）</value></data>
+  <data name="RolePolishFallback" xml:space="preserve"><value>润色（备选）</value></data>
+  <data name="Thinking" xml:space="preserve"><value>思考</value></data>
+  <data name="Effort" xml:space="preserve"><value>思考强度</value></data>
+  <data name="Tier" xml:space="preserve"><value>上下文档位</value></data>
+  <data name="Fast" xml:space="preserve"><value>Fast</value></data>
+  <data name="Default" xml:space="preserve"><value>默认</value></data>
+  <data name="SwitchOn" xml:space="preserve"><value>开</value></data>
+  <data name="SwitchOff" xml:space="preserve"><value>关</value></data>
+  <data name="Unset" xml:space="preserve"><value>未指定</value></data>
+  <data name="FollowChat" xml:space="preserve"><value>跟随对话</value></data>
+  <data name="NoticeTuningRole" xml:space="preserve"><value>（当前修改'{0}'）</value></data>
+  <data name="SummaryModelTuned" xml:space="preserve"><value>改的是 {0}</value></data>
+  <data name="SummaryModelNoThinking" xml:space="preserve"><value>{0} 没有思考这一档</value></data>
+  <data name="SummaryModelThinksAlways" xml:space="preserve"><value>{0} 的思考内置，关不掉</value></data>
+  <data name="ModeStep" xml:space="preserve"><value>单步</value></data>
+  <data name="ModePlan" xml:space="preserve"><value>计划</value></data>
+  <data name="Reasoning" xml:space="preserve"><value>思考过程</value></data>
+  <data name="Me" xml:space="preserve"><value>我</value></data>
+  <data name="Aide" xml:space="preserve"><value>天衍</value></data>
+  <data name="AccessMessages" xml:space="preserve"><value>消息列表</value></data>
+  <data name="AccessPlanSteps" xml:space="preserve"><value>计划步骤</value></data>
+  <data name="StatusTodoPending" xml:space="preserve"><value>未开始</value></data>
+  <data name="StatusTodoRunning" xml:space="preserve"><value>进行中</value></data>
+  <data name="StatusTodoDone" xml:space="preserve"><value>完成</value></data>
+  <data name="StatusTodoPartial" xml:space="preserve"><value>没做满</value></data>
+  <data name="StatusTodoStopped" xml:space="preserve"><value>停下</value></data>
+  <data name="StatusTodoSkipped" xml:space="preserve"><value>没有执行</value></data>
+  <data name="AccessComposer" xml:space="preserve"><value>输入框</value></data>
+  <data name="AccessExpand" xml:space="preserve"><value>展开或折叠</value></data>
+  <data name="AccessExpanded" xml:space="preserve"><value>已展开，点击折叠</value></data>
+  <data name="AccessCollapsed" xml:space="preserve"><value>已折叠，点击展开</value></data>
+  <data name="OpenEntry" xml:space="preserve"><value>在编辑区打开</value></data>
+  <data name="AccessCopy" xml:space="preserve"><value>复制这一条</value></data>
+  <data name="AccessDelete" xml:space="preserve"><value>删除这一条</value></data>
+  <data name="AccessReference" xml:space="preserve"><value>引用条目</value></data>
+  <data name="AccessRemoveReference" xml:space="preserve"><value>移除引用</value></data>
+  <data name="AccessRemoveAttachment" xml:space="preserve"><value>移除附件</value></data>
+  <data name="AccessResize" xml:space="preserve"><value>拖动调整输入框高度</value></data>
+  <data name="Placeholder" xml:space="preserve"><value>说点什么，或粘贴一段原文</value></data>
+  <data name="NoticeApproval" xml:space="preserve"><value>要不要让它调用「{0}」</value></data>
+  <data name="NoticeApproveCurrent" xml:space="preserve"><value>在这段对话里，之后它调用工具就不用你每次点同意了（交给子智能体处理的那类除外）。换一段对话或重启程序后，会恢复逐次确认。</value></data>
+  <data name="NoticeApproveGlobal" xml:space="preserve"><value>在这段对话里，之后它调用任何工具都不再询问。换一段对话或重启程序后，会恢复逐次确认。</value></data>
+  <data name="NoticeApprovePermanent" xml:space="preserve"><value>以后在所有作品里调用工具都不再询问，重启程序依旧有效。想恢复逐次确认，到「数据 › 重置与清理」里清除即可。</value></data>
+  <data name="NoticeReferenceLimit" xml:space="preserve"><value>一次最多引用 {0} 个条目</value></data>
+  <data name="StatusEmpty" xml:space="preserve"><value>还没有消息，说一句话开始</value></data>
+  <data name="StatusCancelled" xml:space="preserve"><value>已停止</value></data>
+  <data name="StatusRunning" xml:space="preserve"><value>正在生成</value></data>
+  <data name="StatusThinking" xml:space="preserve"><value>思考中…</value></data>
+  <data name="StatusFailed" xml:space="preserve"><value>生成失败或长时间没有响应，请重试</value></data>
+  <data name="StatusRetrying" xml:space="preserve"><value>服务暂时没有响应，正在自动重试…</value></data>
+  <data name="StatusApproved" xml:space="preserve"><value>已同意，正在执行</value></data>
+  <data name="StatusRejected" xml:space="preserve"><value>已拒绝，没有写盘</value></data>
+  <data name="StatusCopyFailed" xml:space="preserve"><value>剪贴板被占着，这一条没有复制成功</value></data>
+  <data name="SummaryCompacted" xml:space="preserve"><value>已压缩早期对话</value></data>
+  <data name="SummaryTool" xml:space="preserve"><value>调用了 {0}</value></data>
+  <data name="Searched" xml:space="preserve"><value>联网搜索</value></data>
+  <data name="Thought" xml:space="preserve"><value>思考</value></data>
+  <data name="SummaryTimes" xml:space="preserve"><value>{0} 次</value></data>
+  <data name="SummarySeconds" xml:space="preserve"><value>{0} 秒</value></data>
+  <data name="SummaryReasoned" xml:space="preserve"><value>思考了 {0} 秒</value></data>
+  <data name="SummaryWaited" xml:space="preserve"><value>等待 {0} 秒</value></data>
+  <data name="SummaryNotThought" xml:space="preserve"><value>没有思考过程</value></data>
+  <data name="NoticeThoughtWithheld" xml:space="preserve"><value>这个模型内置思考，但这一轮没有返回思考过程。问题简单时模型可能没有展开思考，也可能是端点没有透传；如果连续几轮都这样，可以换一个端点，或在模型参数里调整思考档位。</value></data>
+  <data name="NoticeThoughtAbsent" xml:space="preserve"><value>这个模型没有思考档位，这一轮没有思考过程。</value></data>
+  <data name="SummaryActed" xml:space="preserve"><value>调用工具 {0} 次</value></data>
+  <data name="SummaryUsage" xml:space="preserve"><value>已用 {0}</value></data>
+  <data name="PreviousGroup" xml:space="preserve"><value>上一组</value></data>
+  <data name="NextGroup" xml:space="preserve"><value>下一组</value></data>
+  <data name="SummaryEntryGroup" xml:space="preserve"><value>第 {0} / {1} 组</value></data>
+  <data name="AccessCopySelection" xml:space="preserve">
+    <value>复制所选文字</value>
+  </data>
+  <data name="AccessSelectAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+</root>

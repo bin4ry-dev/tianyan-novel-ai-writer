@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>Notifications</value>
+  </data>
+  <data name="SectionPopup" xml:space="preserve">
+    <value>Pop-up behavior</value>
+  </data>
+  <data name="FieldEnabled" xml:space="preserve">
+    <value>Enable notifications</value>
+  </data>
+  <data name="CheckEnabled" xml:space="preserve">
+    <value>Show pop-ups in a screen corner</value>
+  </data>
+  <data name="FieldPlacement" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="AccessPlacement" xml:space="preserve">
+    <value>Position selector</value>
+  </data>
+  <data name="FieldDuration" xml:space="preserve">
+    <value>Duration (seconds)</value>
+  </data>
+  <data name="AccessDuration" xml:space="preserve">
+    <value>Duration</value>
+  </data>
+  <data name="FieldVisibleCount" xml:space="preserve">
+    <value>Shown at once</value>
+  </data>
+  <data name="FieldHover" xml:space="preserve">
+    <value>Mouse hover</value>
+  </data>
+  <data name="CheckHover" xml:space="preserve">
+    <value>Do not close while the pointer is over a notification</value>
+  </data>
+  <data name="AccessHover" xml:space="preserve">
+    <value>Keep visible on hover</value>
+  </data>
+  <data name="FieldMinimumLevel" xml:space="preserve">
+    <value>Minimum level</value>
+  </data>
+  <data name="FieldSound" xml:space="preserve">
+    <value>Sound</value>
+  </data>
+  <data name="CheckSound" xml:space="preserve">
+    <value>Play the system sound on pop-up</value>
+  </data>
+  <data name="AccessSound" xml:space="preserve">
+    <value>Notification sound</value>
+  </data>
+  <data name="FieldQuiet" xml:space="preserve">
+    <value>Quiet hours</value>
+  </data>
+  <data name="CheckQuiet" xml:space="preserve">
+    <value>Only record to history during the chosen hours, no pop-ups</value>
+  </data>
+  <data name="FieldQuietRange" xml:space="preserve">
+    <value>Quiet hours range</value>
+  </data>
+  <data name="AccessQuietFrom" xml:space="preserve">
+    <value>Quiet hours start</value>
+  </data>
+  <data name="AccessQuietTo" xml:space="preserve">
+    <value>Quiet hours end</value>
+  </data>
+  <data name="QuietRangeSeparator" xml:space="preserve">
+    <value>to</value>
+  </data>
+  <data name="HintPopup" xml:space="preserve">
+    <value>When the window is not in the foreground, notifications become tray balloons and are still recorded in the history below</value>
+  </data>
+  <data name="SectionTest" xml:space="preserve">
+    <value>Send a test</value>
+  </data>
+  <data name="HintTest" xml:space="preserve">
+    <value>Send one notification with the current settings, so you can see the result before saving. Colors follow the current theme palette.</value>
+  </data>
+  <data name="ButtonClearVisible" xml:space="preserve">
+    <value>Dismiss all notifications</value>
+  </data>
+  <data name="SectionHistory" xml:space="preserve">
+    <value>Recent notifications</value>
+  </data>
+  <data name="HintHistory" xml:space="preserve">
+    <value>Up to 100 entries, kept across restarts. Notifications received while the window is in the background are recorded here too.</value>
+  </data>
+  <data name="AccessHistory" xml:space="preserve">
+    <value>Notification history</value>
+  </data>
+  <data name="StatusEmptyHistory" xml:space="preserve">
+    <value>No recent notifications</value>
+  </data>
+  <data name="ButtonClearHistory" xml:space="preserve">
+    <value>Clear history</value>
+  </data>
+  <data name="AccessClearHistory" xml:space="preserve">
+    <value>Clear notification history</value>
+  </data>
+  <data name="SampleMessage" xml:space="preserve">
+    <value>This is a sample notification for checking position, duration and colors.</value>
+  </data>
+  <data name="StatusHistoryCleared" xml:space="preserve">
+    <value>Notification history cleared</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>Saved. Applied right away.</value>
+  </data>
+  <data name="StatusVisibleCleared" xml:space="preserve">
+    <value>Notifications on screen dismissed</value>
+  </data>
+  <data name="StatusDisabled" xml:space="preserve">
+    <value>Notifications are off. Turn them on and try again.</value>
+  </data>
+  <data name="ValidationQuietFormat" xml:space="preserve">
+    <value>Quiet hours must be written in 24-hour form, such as 22:00</value>
+  </data>
+  <data name="ValidationQuietSame" xml:space="preserve">
+    <value>Quiet hours cannot start and end at the same time</value>
+  </data>
+  <data name="PlacementBottomRight" xml:space="preserve">
+    <value>Bottom right</value>
+  </data>
+  <data name="PlacementTopRight" xml:space="preserve">
+    <value>Top right</value>
+  </data>
+  <data name="PlacementBottomLeft" xml:space="preserve">
+    <value>Bottom left</value>
+  </data>
+  <data name="PlacementTopLeft" xml:space="preserve">
+    <value>Top left</value>
+  </data>
+  <data name="PlacementBottomCenter" xml:space="preserve">
+    <value>Bottom center</value>
+  </data>
+  <data name="PlacementTopCenter" xml:space="preserve">
+    <value>Top center</value>
+  </data>
+  <data name="LevelInformation" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="LevelSuccess" xml:space="preserve">
+    <value>Success</value>
+  </data>
+  <data name="LevelWarning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="LevelError" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="ValidationDuration" xml:space="preserve">
+    <value>Duration must be between {0} and {1} seconds</value>
+  </data>
+  <data name="ValidationVisibleCount" xml:space="preserve">
+    <value>Number shown at once must be between {0} and {1}</value>
+  </data>
+  <data name="StatusTestSent" xml:space="preserve">
+    <value>Sent one {0} notification with the current settings</value>
+  </data>
+</root>

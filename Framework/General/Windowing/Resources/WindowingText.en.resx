@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Window</value>
+  </data>
+  <data name="SectionStartup" xml:space="preserve">
+    <value>Startup</value>
+  </data>
+  <data name="FieldLaunchAtLogin" xml:space="preserve">
+    <value>Launch at login</value>
+  </data>
+  <data name="CheckLaunchAtLogin" xml:space="preserve">
+    <value>Start automatically after signing in to Windows</value>
+  </data>
+  <data name="HintLaunchAtLogin" xml:space="preserve">
+    <value>The entry is written under the current user and needs no administrator rights; if the program moves, it is corrected on the next start</value>
+  </data>
+  <data name="FieldStartupState" xml:space="preserve">
+    <value>Window on startup</value>
+  </data>
+  <data name="HintStartupState" xml:space="preserve">
+    <value>Remember last reuses the position and size from the last close; pick Minimized together with Hide to the tray when minimized below to start straight into the tray</value>
+  </data>
+  <data name="AccessStartupState" xml:space="preserve">
+    <value>Startup window state</value>
+  </data>
+  <data name="FieldRememberPlacement" xml:space="preserve">
+    <value>Window placement</value>
+  </data>
+  <data name="CheckRememberPlacement" xml:space="preserve">
+    <value>Remember the position and size from the last close</value>
+  </data>
+  <data name="HintRememberPlacement" xml:space="preserve">
+    <value>With it off the window opens centred at the default size every time; if a monitor is unplugged or only a sliver of the window is visible, it falls back to centred either way</value>
+  </data>
+  <data name="StateRemember" xml:space="preserve">
+    <value>Remember last</value>
+  </data>
+  <data name="StateNormal" xml:space="preserve">
+    <value>Normal window</value>
+  </data>
+  <data name="StateMaximized" xml:space="preserve">
+    <value>Maximized</value>
+  </data>
+  <data name="StateMinimized" xml:space="preserve">
+    <value>Minimized</value>
+  </data>
+  <data name="SectionClose" xml:space="preserve">
+    <value>Closing and minimizing</value>
+  </data>
+  <data name="HintClose" xml:space="preserve">
+    <value>Once in the tray, click or double-click the tray icon to restore the window; Exit in the tray menu always really quits</value>
+  </data>
+  <data name="FieldCloseAction" xml:space="preserve">
+    <value>Close button</value>
+  </data>
+  <data name="AccessCloseAction" xml:space="preserve">
+    <value>Close button behaviour</value>
+  </data>
+  <data name="CloseActionExit" xml:space="preserve">
+    <value>Exit the program</value>
+  </data>
+  <data name="CloseActionHide" xml:space="preserve">
+    <value>Hide to the tray</value>
+  </data>
+  <data name="FieldMinimize" xml:space="preserve">
+    <value>Minimize button</value>
+  </data>
+  <data name="CheckMinimize" xml:space="preserve">
+    <value>Hide to the tray when minimized</value>
+  </data>
+  <data name="StatusStartupUnavailable" xml:space="preserve">
+    <value>The executable path is unavailable, so launch at login cannot be changed</value>
+  </data>
+  <data name="StatusStartupFailed" xml:space="preserve">
+    <value>Could not write the launch-at-login entry; security software or group policy may have blocked it</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>Window settings saved</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>Startup: {0}; close button: {1}</value>
+  </data>
+  <data name="SectionTray" xml:space="preserve">
+    <value>Tray</value>
+  </data>
+  <data name="FieldShowTrayIcon" xml:space="preserve">
+    <value>Tray icon</value>
+  </data>
+  <data name="CheckShowTrayIcon" xml:space="preserve">
+    <value>Show the icon in the notification area</value>
+  </data>
+  <data name="HintShowTrayIcon" xml:space="preserve">
+    <value>With it off nothing hides to the tray and the close button always exits; notifications raised while the window is in the background fall back to in-app toasts</value>
+  </data>
+  <data name="TrayRestore" xml:space="preserve">
+    <value>Show main window</value>
+  </data>
+  <data name="TrayHide" xml:space="preserve">
+    <value>Hide to tray</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="ExitTitle" xml:space="preserve">
+    <value>Confirm exit</value>
+  </data>
+  <data name="ExitMessage" xml:space="preserve">
+    <value>Closing the window quits the program and removes the tray icon.</value>
+  </data>
+  <data name="ExitBusyMessage" xml:space="preserve">
+    <value>{0} is still running. Exiting now loses this round of progress.</value>
+  </data>
+  <data name="ExitConfirm" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+</root>

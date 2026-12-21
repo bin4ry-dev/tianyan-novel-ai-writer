@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Prompts</value>
+  </data>
+  <data name="PageListing" xml:space="preserve">
+    <value>Prompt list</value>
+  </data>
+  <data name="PageEditor" xml:space="preserve">
+    <value>Prompt editor</value>
+  </data>
+  <data name="SectionList" xml:space="preserve">
+    <value>Prompt list</value>
+  </data>
+  <data name="SectionListSet" xml:space="preserve">
+    <value>Prompt list ({0})</value>
+  </data>
+  <data name="SectionEditor" xml:space="preserve">
+    <value>Editor</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="SectionView" xml:space="preserve">
+    <value>Prompt preview</value>
+  </data>
+  <data name="AccessList" xml:space="preserve">
+    <value>Prompt list</value>
+  </data>
+  <data name="AccessBody" xml:space="preserve">
+    <value>Prompt body</value>
+  </data>
+  <data name="FieldTitle" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="FieldScope" xml:space="preserve">
+    <value>Scope</value>
+  </data>
+  <data name="FieldBody" xml:space="preserve">
+    <value>Body</value>
+  </data>
+  <data name="HintList" xml:space="preserve">
+    <value>Built-in prompts ship with the app: they cannot be edited or deleted, only switched on and off, while the ones you write can be deleted. Toggling Enabled is stored right away, so this page has no save button.</value>
+  </data>
+  <data name="HintSwitch" xml:space="preserve">
+    <value>The list starts on the built-in set; one click switches to the prompts you wrote yourself. The two sets are shown separately, and deleting only applies to yours.</value>
+  </data>
+  <data name="HintView" xml:space="preserve">
+    <value>Pick a row in the list and its whole body shows up below, read-only, leaving the original untouched.</value>
+  </data>
+  <data name="HintEditor" xml:space="preserve">
+    <value>This page only creates: pick the scope, fill in the name and the body, save, and you have one more prompt of your own; then press "New prompt" to clear the form for the next one. Write variables with double braces, for example {{角色名}} — at run time the work side fills them in, here you only shape the wording.</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>The preview replaces every variable with sample text so you can read the whole prompt as one piece.</value>
+  </data>
+  <data name="LabelVariables" xml:space="preserve">
+    <value>Variables used in this body</value>
+  </data>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>New prompt</value>
+  </data>
+  <data name="ButtonSwitchTo" xml:space="preserve">
+    <value>Switch to {0}</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="LabelBuiltIn" xml:space="preserve">
+    <value>Built-in</value>
+  </data>
+  <data name="LabelUser" xml:space="preserve">
+    <value>Yours</value>
+  </data>
+  <data name="LabelOverridden" xml:space="preserve">
+    <value>Edited</value>
+  </data>
+  <data name="LabelEnabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Delete prompt</value>
+  </data>
+  <data name="DeleteMessage" xml:space="preserve">
+    <value>Once deleted the wording inside is gone. Delete it?</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="StatusDeleted" xml:space="preserve">
+    <value>Deleted</value>
+  </data>
+  <data name="StatusDeleteFailed" xml:space="preserve">
+    <value>Delete failed; another program may be holding the file</value>
+  </data>
+  <data name="StatusEmptyTitle" xml:space="preserve">
+    <value>The name cannot be empty</value>
+  </data>
+  <data name="ListNoneBuiltIn" xml:space="preserve">
+    <value>The built-in list is empty; the shipped table could not be read</value>
+  </data>
+  <data name="ListNoneUser" xml:space="preserve">
+    <value>No prompts of your own yet; write one on the prompt editor page</value>
+  </data>
+  <data name="ScopeAny" xml:space="preserve">
+    <value>Any</value>
+  </data>
+  <data name="ScopePolish" xml:space="preserve">
+    <value>Polishing</value>
+  </data>
+  <data name="ScopeGenerate" xml:space="preserve">
+    <value>Drafting</value>
+  </data>
+  <data name="ScopeCharacter" xml:space="preserve">
+    <value>Character</value>
+  </data>
+  <data name="ScopeWorld" xml:space="preserve">
+    <value>World</value>
+  </data>
+  <data name="ScopeOutline" xml:space="preserve">
+    <value>Outline</value>
+  </data>
+  <data name="ScopeChapter" xml:space="preserve">
+    <value>Chapter</value>
+  </data>
+  <data name="ScopeManuscript" xml:space="preserve">
+    <value>Manuscript</value>
+  </data>
+  <data name="FieldCategory" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="CategoryCreation" xml:space="preserve">
+    <value>Creation / Design</value>
+  </data>
+  <data name="CategoryManuscript" xml:space="preserve">
+    <value>Manuscript</value>
+  </data>
+  <data name="CategoryPolish" xml:space="preserve">
+    <value>Polish</value>
+  </data>
+  <data name="HintCategory" xml:space="preserve">
+    <value>The category selector at the top splits the list into Creation / Design, Manuscript and Polish: manuscript and polish each stand on their own, and every other domain counts as creation / design. Pick one and you see only that category's prompts; search and paging stay inside it, and both sets — built-in and your own — are split the same way.</value>
+  </data>
+  <data name="PreviewSample" xml:space="preserve">
+    <value>[sample content for {0}]</value>
+  </data>
+  <data name="SummaryVariables" xml:space="preserve">
+    <value>{0} variables</value>
+  </data>
+</root>

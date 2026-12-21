@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="GroupCharacterBasic" xml:space="preserve"><value>Basics</value></data>
+  <data name="GroupCharacterRelations" xml:space="preserve"><value>Relationships</value></data>
+  <data name="GroupCharacterArc" xml:space="preserve"><value>Character arc</value></data>
+  <data name="GroupCharacterAbilities" xml:space="preserve"><value>Abilities</value></data>
+  <data name="GroupCharacterPossessions" xml:space="preserve"><value>Belongings</value></data>
+  <data name="FieldCharacterGender" xml:space="preserve"><value>Gender</value></data>
+  <data name="FieldCharacterAge" xml:space="preserve"><value>Age</value></data>
+  <data name="FieldCharacterIdentity" xml:space="preserve"><value>Identity</value></data>
+  <data name="FieldCharacterOrigin" xml:space="preserve"><value>Origin</value></data>
+  <data name="FieldCharacterAppearance" xml:space="preserve"><value>Appearance</value></data>
+  <data name="FieldCharacterHairColor" xml:space="preserve"><value>Hair colour</value></data>
+  <data name="FieldCharacterEyeColor" xml:space="preserve"><value>Eye colour</value></data>
+  <data name="FieldCharacterPersonality" xml:space="preserve"><value>Personality</value></data>
+  <data name="FieldCharacterRelations" xml:space="preserve"><value>Relationships</value></data>
+  <data name="FieldCharacterRelationsTarget" xml:space="preserve"><value>Related character</value></data>
+  <data name="FieldCharacterRelationsType" xml:space="preserve"><value>Relationship type</value></data>
+  <data name="FieldCharacterRelationsEmotion" xml:space="preserve"><value>Feelings and dynamics</value></data>
+  <data name="FieldCharacterRelationsNote" xml:space="preserve"><value>Notes</value></data>
+  <data name="FieldCharacterWant" xml:space="preserve"><value>Want</value></data>
+  <data name="FieldCharacterNeed" xml:space="preserve"><value>Need</value></data>
+  <data name="FieldCharacterFlawBelief" xml:space="preserve"><value>Fatal flaw or false belief</value></data>
+  <data name="FieldCharacterGrowthPath" xml:space="preserve"><value>Growth path</value></data>
+  <data name="FieldCharacterAbilities" xml:space="preserve"><value>Abilities</value></data>
+  <data name="FieldCharacterAbilitiesName" xml:space="preserve"><value>Name</value></data>
+  <data name="FieldCharacterAbilitiesKind" xml:space="preserve"><value>Kind</value></data>
+  <data name="FieldCharacterAbilitiesLevel" xml:space="preserve"><value>Level</value></data>
+  <data name="FieldCharacterAbilitiesNote" xml:space="preserve"><value>Notes</value></data>
+  <data name="FieldCharacterPossessions" xml:space="preserve"><value>Belongings and assets</value></data>
+  <data name="FieldCharacterPossessionsName" xml:space="preserve"><value>Name</value></data>
+  <data name="FieldCharacterPossessionsKind" xml:space="preserve"><value>Kind</value></data>
+  <data name="FieldCharacterPossessionsNote" xml:space="preserve"><value>Notes</value></data>
+  <data name="GroupFactionBasic" xml:space="preserve"><value>Basics</value></data>
+  <data name="GroupFactionMembers" xml:space="preserve"><value>Core members</value></data>
+  <data name="GroupFactionRelations" xml:space="preserve"><value>External relations</value></data>
+  <data name="FieldFactionGoal" xml:space="preserve"><value>Creed and goal</value></data>
+  <data name="FieldFactionStrength" xml:space="preserve"><value>Strength</value></data>
+  <data name="FieldFactionReach" xml:space="preserve"><value>Reach</value></data>
+  <data name="FieldFactionLeader" xml:space="preserve"><value>Leader</value></data>
+  <data name="FieldFactionCoreMembers" xml:space="preserve"><value>Core members</value></data>
+  <data name="FieldFactionMemberTraits" xml:space="preserve"><value>Member traits</value></data>
+  <data name="FieldFactionAllies" xml:space="preserve"><value>Allied factions</value></data>
+  <data name="FieldFactionEnemies" xml:space="preserve"><value>Hostile factions</value></data>
+  <data name="FieldFactionCompetitors" xml:space="preserve"><value>Neutral or competing factions</value></data>
+  <data name="FieldFactionRelationNotes" xml:space="preserve"><value>Notes on external relations</value></data>
+  <data name="GroupPlaceBasic" xml:space="preserve"><value>Basics</value></data>
+  <data name="GroupPlaceEnvironment" xml:space="preserve"><value>Environment</value></data>
+  <data name="GroupPlaceStory" xml:space="preserve"><value>Story ties</value></data>
+  <data name="FieldPlaceScale" xml:space="preserve"><value>Scale and extent</value></data>
+  <data name="FieldPlaceDescription" xml:space="preserve"><value>Description</value></data>
+  <data name="FieldPlaceEnvironment" xml:space="preserve"><value>Environment</value></data>
+  <data name="FieldPlaceEnvironmentAspect" xml:space="preserve"><value>Aspect</value></data>
+  <data name="FieldPlaceEnvironmentNote" xml:space="preserve"><value>Notes</value></data>
+  <data name="FieldPlaceSignificance" xml:space="preserve"><value>Role in the story</value></data>
+  <data name="FieldPlaceFeatures" xml:space="preserve"><value>Landmarks and features</value></data>
+  <data name="FieldPlaceFeaturesName" xml:space="preserve"><value>Name</value></data>
+  <data name="FieldPlaceFeaturesKind" xml:space="preserve"><value>Kind</value></data>
+  <data name="FieldPlaceFeaturesNote" xml:space="preserve"><value>Notes</value></data>
+  <data name="FieldPlaceDangers" xml:space="preserve"><value>Dangers and taboos</value></data>
+  <data name="FieldPlaceDangersName" xml:space="preserve"><value>Name</value></data>
+  <data name="FieldPlaceDangersNote" xml:space="preserve"><value>Notes</value></data>
+  <data name="FieldPlaceFaction" xml:space="preserve"><value>Controlling faction</value></data>
+  <data name="FieldPlaceFactionNote" xml:space="preserve"><value>Notes on control and dealings</value></data>
+  <data name="GroupPlotOverview" xml:space="preserve"><value>Event overview</value></data>
+  <data name="GroupPlotParticipants" xml:space="preserve"><value>Participants</value></data>
+  <data name="GroupPlotSteps" xml:space="preserve"><value>Beat sheet</value></data>
+  <data name="GroupPlotImpact" xml:space="preserve"><value>Aftermath</value></data>
+  <data name="FieldPlotEventType" xml:space="preserve"><value>Event type</value></data>
+  <data name="FieldPlotStoryline" xml:space="preserve"><value>Storyline</value></data>
+  <data name="FieldPlotStoryTime" xml:space="preserve"><value>In-story time</value></data>
+  <data name="FieldPlotOneLineSummary" xml:space="preserve"><value>One-line summary</value></data>
+  <data name="FieldPlotTrigger" xml:space="preserve"><value>Trigger</value></data>
+  <data name="FieldPlotPrerequisites" xml:space="preserve"><value>Prerequisite events</value></data>
+  <data name="FieldPlotPovCharacter" xml:space="preserve"><value>Point-of-view character</value></data>
+  <data name="FieldPlotCharacters" xml:space="preserve"><value>Characters involved</value></data>
+  <data name="FieldPlotFactions" xml:space="preserve"><value>Factions involved</value></data>
+  <data name="FieldPlotPlace" xml:space="preserve"><value>Place</value></data>
+  <data name="FieldPlotTimeDuration" xml:space="preserve"><value>Duration</value></data>
+  <data name="FieldPlotWanted" xml:space="preserve"><value>Characters to create</value></data>
+  <data name="FieldPlotWantedName" xml:space="preserve"><value>Name</value></data>
+  <data name="FieldPlotWantedStanding" xml:space="preserve"><value>Standing</value></data>
+  <data name="FieldPlotWantedNote" xml:space="preserve"><value>Note</value></data>
+  <data name="FieldPlotSteps" xml:space="preserve"><value>Beat sheet</value></data>
+  <data name="FieldPlotStepsTitle" xml:space="preserve"><value>Beat title</value></data>
+  <data name="FieldPlotStepsGoal" xml:space="preserve"><value>Goal</value></data>
+  <data name="FieldPlotStepsConflict" xml:space="preserve"><value>Conflict</value></data>
+  <data name="FieldPlotStepsResult" xml:space="preserve"><value>Outcome</value></data>
+  <data name="FieldPlotStepsEmotionCurve" xml:space="preserve"><value>Emotional curve</value></data>
+  <data name="FieldPlotMainPlotPush" xml:space="preserve"><value>Push on the main plot</value></data>
+  <data name="FieldPlotCharacterGrowth" xml:space="preserve"><value>Effect on character growth</value></data>
+  <data name="FieldPlotWorldReveal" xml:space="preserve"><value>World information revealed</value></data>
+  <data name="FieldPlotGains" xml:space="preserve"><value>What the event yields</value></data>
+  <data name="EventTypeVolumeMain" xml:space="preserve"><value>Volume spine</value></data>
+  <data name="EventTypeMainPlot" xml:space="preserve"><value>Main plot</value></data>
+  <data name="EventTypeSidePlot" xml:space="preserve"><value>Side plot</value></data>
+  <data name="EventTypeTransition" xml:space="preserve"><value>Transition</value></data>
+  <data name="EventTypeForeshadowSetup" xml:space="preserve"><value>Foreshadowing setup</value></data>
+  <data name="EventTypeForeshadowReveal" xml:space="preserve"><value>Foreshadowing reveal</value></data>
+  <data name="GroupWorldCore" xml:space="preserve"><value>Core setting</value></data>
+  <data name="GroupWorldRules" xml:space="preserve"><value>Rules</value></data>
+  <data name="GroupWorldHistory" xml:space="preserve"><value>History and timeline</value></data>
+  <data name="FieldWorldOneLineSummary" xml:space="preserve"><value>One-line summary</value></data>
+  <data name="FieldWorldSystems" xml:space="preserve"><value>Systems</value></data>
+  <data name="FieldWorldSystemsName" xml:space="preserve"><value>System name</value></data>
+  <data name="FieldWorldSystemsKind" xml:space="preserve"><value>Kind</value></data>
+  <data name="FieldWorldSystemsRules" xml:space="preserve"><value>How it works</value></data>
+  <data name="FieldWorldSystemsLevels" xml:space="preserve"><value>Tiers or branches</value></data>
+  <data name="SystemKindWorldStructure" xml:space="preserve"><value>World structure</value></data>
+  <data name="SystemKindPowerSystem" xml:space="preserve"><value>Power system</value></data>
+  <data name="SystemKindConservationLaw" xml:space="preserve"><value>Conservation law</value></data>
+  <data name="SystemKindSenseLaw" xml:space="preserve"><value>Sensory law</value></data>
+  <data name="SystemKindCognitionLaw" xml:space="preserve"><value>Cognition law</value></data>
+  <data name="SystemKindTimeSpaceLaw" xml:space="preserve"><value>Time and space law</value></data>
+  <data name="SystemKindLifeDeathLaw" xml:space="preserve"><value>Life and death law</value></data>
+  <data name="FieldWorldHardRules" xml:space="preserve"><value>Hard rules</value></data>
+  <data name="FieldWorldHardRulesRule" xml:space="preserve"><value>Rule</value></data>
+  <data name="FieldWorldHardRulesReason" xml:space="preserve"><value>Reason</value></data>
+  <data name="FieldWorldSoftRules" xml:space="preserve"><value>Soft rules</value></data>
+  <data name="FieldWorldSoftRulesRule" xml:space="preserve"><value>Rule</value></data>
+  <data name="FieldWorldSoftRulesCondition" xml:space="preserve"><value>Condition for breaking it</value></data>
+  <data name="FieldWorldOrigins" xml:space="preserve"><value>Origins</value></data>
+  <data name="FieldWorldKeyEvents" xml:space="preserve"><value>Key historical events</value></data>
+  <data name="FieldWorldKeyEventsEra" xml:space="preserve"><value>Era</value></data>
+  <data name="FieldWorldKeyEventsEvent" xml:space="preserve"><value>Event</value></data>
+  <data name="FieldWorldKeyEventsImpact" xml:space="preserve"><value>Impact</value></data>
+  <data name="FieldWorldRecentPast" xml:space="preserve"><value>Recent past</value></data>
+  <data name="FieldWorldStatusQuo" xml:space="preserve"><value>Status quo before the story</value></data>
+  <data name="GroupAnalysisSource" xml:space="preserve"><value>Source book</value></data>
+  <data name="GroupAnalysisWorld" xml:space="preserve"><value>World-building analysis</value></data>
+  <data name="GroupAnalysisCharacter" xml:space="preserve"><value>Character analysis</value></data>
+  <data name="GroupAnalysisPlot" xml:space="preserve"><value>Plot analysis</value></data>
+  <data name="FieldAnalysisAuthor" xml:space="preserve"><value>Source author</value></data>
+  <data name="FieldAnalysisGenre" xml:space="preserve"><value>Genre and subject</value></data>
+  <data name="FieldAnalysisKeywords" xml:space="preserve"><value>Genre tags</value></data>
+  <data name="FieldAnalysisSourceScope" xml:space="preserve"><value>Scope analysed</value></data>
+  <data name="FieldAnalysisWorldBuildingMethod" xml:space="preserve"><value>World-building technique</value></data>
+  <data name="FieldAnalysisSystemDesign" xml:space="preserve"><value>System design technique</value></data>
+  <data name="FieldAnalysisEnvironmentDescription" xml:space="preserve"><value>Setting description technique</value></data>
+  <data name="FieldAnalysisFactionDesign" xml:space="preserve"><value>Faction design technique</value></data>
+  <data name="FieldAnalysisWorldviewHighlights" xml:space="preserve"><value>World-building highlights</value></data>
+  <data name="FieldAnalysisProtagonistDesign" xml:space="preserve"><value>Protagonist technique</value></data>
+  <data name="FieldAnalysisSupportingRoles" xml:space="preserve"><value>Supporting cast technique</value></data>
+  <data name="FieldAnalysisCharacterRelations" xml:space="preserve"><value>Relationship design</value></data>
+  <data name="FieldAnalysisProtagonistAdvantage" xml:space="preserve"><value>Protagonist edge design</value></data>
+  <data name="FieldAnalysisCharacterHighlights" xml:space="preserve"><value>Characterisation highlights</value></data>
+  <data name="FieldAnalysisPlotStructure" xml:space="preserve"><value>Plot structure technique</value></data>
+  <data name="FieldAnalysisConflictDesign" xml:space="preserve"><value>Conflict design technique</value></data>
+  <data name="FieldAnalysisClimaxArrangement" xml:space="preserve"><value>Climax placement technique</value></data>
+  <data name="FieldAnalysisForeshadowingTechnique" xml:space="preserve"><value>Foreshadowing technique</value></data>
+  <data name="FieldAnalysisPlotHighlights" xml:space="preserve"><value>Plot design highlights</value></data>
+  <data name="GroupMaterialOverview" xml:space="preserve"><value>Overview</value></data>
+  <data name="GroupMaterialWorld" xml:space="preserve"><value>World-building material</value></data>
+  <data name="GroupMaterialCharacter" xml:space="preserve"><value>Character material</value></data>
+  <data name="GroupMaterialPlot" xml:space="preserve"><value>Plot material</value></data>
+  <data name="FieldMaterialSourceBook" xml:space="preserve"><value>Source analysis</value></data>
+  <data name="FieldMaterialGenre" xml:space="preserve"><value>Genre</value></data>
+  <data name="GenreManuscript" xml:space="preserve"><value>Draft</value></data>
+  <data name="GenreXianxia" xml:space="preserve"><value>Xianxia</value></data>
+  <data name="GenreTiyu" xml:space="preserve"><value>Sports</value></data>
+  <data name="GenreJunshi" xml:space="preserve"><value>Military</value></data>
+  <data name="GenreLishi" xml:space="preserve"><value>History</value></data>
+  <data name="GenreGuyan" xml:space="preserve"><value>Ancient romance</value></data>
+  <data name="GenreTongren" xml:space="preserve"><value>Fan fiction</value></data>
+  <data name="GenreQihuan" xml:space="preserve"><value>Fantasy</value></data>
+  <data name="GenreKongbu" xml:space="preserve"><value>Horror</value></data>
+  <data name="GenreXuanyi" xml:space="preserve"><value>Suspense</value></data>
+  <data name="GenreWuxianliu" xml:space="preserve"><value>Infinite flow</value></data>
+  <data name="GenreMori" xml:space="preserve"><value>Apocalypse</value></data>
+  <data name="GenreWuxia" xml:space="preserve"><value>Wuxia</value></data>
+  <data name="GenreYouxi" xml:space="preserve"><value>Gaming</value></data>
+  <data name="GenreLingyi" xml:space="preserve"><value>Supernatural</value></data>
+  <data name="GenreXuanhuan" xml:space="preserve"><value>Xuanhuan</value></data>
+  <data name="GenreXianshi" xml:space="preserve"><value>Realism</value></data>
+  <data name="GenreDuanpianshuangwen" xml:space="preserve"><value>Short power fantasy</value></data>
+  <data name="GenreZhongtian" xml:space="preserve"><value>Farming</value></data>
+  <data name="GenreKehuan" xml:space="preserve"><value>Science fiction</value></data>
+  <data name="GenreChuanyuechongsheng" xml:space="preserve"><value>Transmigration and rebirth</value></data>
+  <data name="GenreXitong" xml:space="preserve"><value>System</value></data>
+  <data name="GenreDanmei" xml:space="preserve"><value>Danmei</value></data>
+  <data name="GenreYanqing" xml:space="preserve"><value>Romance</value></data>
+  <data name="GenreQingxiaoshuo" xml:space="preserve"><value>Light novel</value></data>
+  <data name="GenreDushi" xml:space="preserve"><value>Urban</value></data>
+  <data name="FieldMaterialSynopsis" xml:space="preserve"><value>Synopsis</value></data>
+  <data name="FieldMaterialOverallIdea" xml:space="preserve"><value>Overall idea</value></data>
+  <data name="FieldMaterialWorldBuildingMethod" xml:space="preserve"><value>World-building approach</value></data>
+  <data name="FieldMaterialSystemDesign" xml:space="preserve"><value>System design</value></data>
+  <data name="FieldMaterialEnvironmentDescription" xml:space="preserve"><value>Setting description</value></data>
+  <data name="FieldMaterialFactionDesign" xml:space="preserve"><value>Faction design</value></data>
+  <data name="FieldMaterialWorldviewHighlights" xml:space="preserve"><value>World-building highlights</value></data>
+  <data name="FieldMaterialProtagonistDesign" xml:space="preserve"><value>Protagonist design</value></data>
+  <data name="FieldMaterialSupportingRoles" xml:space="preserve"><value>Supporting cast design</value></data>
+  <data name="FieldMaterialCharacterRelations" xml:space="preserve"><value>Relationships</value></data>
+  <data name="FieldMaterialProtagonistAdvantage" xml:space="preserve"><value>Protagonist edge</value></data>
+  <data name="FieldMaterialCharacterHighlights" xml:space="preserve"><value>Character highlights</value></data>
+  <data name="FieldMaterialPlotStructure" xml:space="preserve"><value>Plot structure</value></data>
+  <data name="FieldMaterialConflictDesign" xml:space="preserve"><value>Conflict design</value></data>
+  <data name="FieldMaterialClimaxArrangement" xml:space="preserve"><value>Climax placement</value></data>
+  <data name="FieldMaterialForeshadowingTechnique" xml:space="preserve"><value>Foreshadowing design</value></data>
+  <data name="FieldMaterialPlotHighlights" xml:space="preserve"><value>Plot highlights</value></data>
+  <data name="GroupOutlinePremise" xml:space="preserve"><value>Premise</value></data>
+  <data name="GroupOutlineStructure" xml:space="preserve"><value>Structure</value></data>
+  <data name="FieldOutlineOneLineOutline" xml:space="preserve"><value>One-line outline</value></data>
+  <data name="FieldOutlineTheme" xml:space="preserve"><value>Theme</value></data>
+  <data name="FieldOutlineCoreConflict" xml:space="preserve"><value>Core conflict</value></data>
+  <data name="FieldOutlineCoreDebate" xml:space="preserve"><value>Core debate</value></data>
+  <data name="FieldOutlineEndingState" xml:space="preserve"><value>Ending and target state</value></data>
+  <data name="FieldOutlineProtagonist" xml:space="preserve"><value>Protagonist</value></data>
+  <data name="FieldOutlineAntagonist" xml:space="preserve"><value>Antagonist</value></data>
+  <data name="FieldOutlineTotalVolumeCount" xml:space="preserve"><value>Total volumes</value></data>
+  <data name="FieldOutlineTotalChapterCount" xml:space="preserve"><value>Total chapters</value></data>
+  <data name="FieldOutlineVolumeAllocation" xml:space="preserve"><value>Volume allocation</value></data>
+  <data name="FieldOutlineVolumeAllocationNumber" xml:space="preserve"><value>Volume number</value></data>
+  <data name="FieldOutlineVolumeAllocationStartChapter" xml:space="preserve"><value>First chapter</value></data>
+  <data name="FieldOutlineVolumeAllocationEndChapter" xml:space="preserve"><value>Last chapter</value></data>
+  <data name="FieldOutlineVolumeAllocationPlots" xml:space="preserve"><value>Events carried</value></data>
+  <data name="FieldOutlineVolumeAllocationChapterQuota" xml:space="preserve"><value>Chapters per event</value></data>
+  <data name="FieldOutlineOverview" xml:space="preserve"><value>Outline overview</value></data>
+  <data name="GroupVolumePosition" xml:space="preserve"><value>Volume position</value></data>
+  <data name="GroupVolumeMilestones" xml:space="preserve"><value>Milestones</value></data>
+  <data name="GroupVolumeHints" xml:space="preserve"><value>Generation hints</value></data>
+  <data name="FieldVolumeTheme" xml:space="preserve"><value>Volume theme</value></data>
+  <data name="FieldVolumeStageGoal" xml:space="preserve"><value>Stage goal</value></data>
+  <data name="FieldVolumeMainConflict" xml:space="preserve"><value>Volume conflict</value></data>
+  <data name="FieldVolumePressureSource" xml:space="preserve"><value>Opposition and pressure</value></data>
+  <data name="FieldVolumeKeyEvents" xml:space="preserve"><value>Key turns and set pieces</value></data>
+  <data name="FieldVolumeOpeningState" xml:space="preserve"><value>Opening state</value></data>
+  <data name="FieldVolumeEndingState" xml:space="preserve"><value>Closing state</value></data>
+  <data name="FieldVolumeGenerationHints" xml:space="preserve"><value>Hints for chapter generation</value></data>
+  <data name="GroupChapterGoals" xml:space="preserve"><value>Chapter goals</value></data>
+  <data name="GroupChapterDeliverables" xml:space="preserve"><value>Deliverables</value></data>
+  <data name="GroupChapterCast" xml:space="preserve"><value>On-stage entities</value></data>
+  <data name="FieldChapterChapterNumber" xml:space="preserve"><value>Chapter number</value></data>
+  <data name="FieldChapterTheme" xml:space="preserve"><value>Chapter theme</value></data>
+  <data name="FieldChapterMainGoal" xml:space="preserve"><value>Main goal</value></data>
+  <data name="FieldChapterStoryTime" xml:space="preserve"><value>In-story time</value></data>
+  <data name="FieldChapterCharacterChanges" xml:space="preserve"><value>Character state changes</value></data>
+  <data name="FieldChapterCharacterChangesCharacter" xml:space="preserve"><value>Character</value></data>
+  <data name="FieldChapterCharacterChangesChange" xml:space="preserve"><value>Change</value></data>
+  <data name="FieldChapterCharacterChangesAfter" xml:space="preserve"><value>State afterwards</value></data>
+  <data name="FieldChapterMainPlotProgress" xml:space="preserve"><value>Main plot progress</value></data>
+  <data name="FieldChapterForeshadowing" xml:space="preserve"><value>Foreshadowing planted and paid off</value></data>
+  <data name="FieldChapterCharacters" xml:space="preserve"><value>Characters on stage</value></data>
+  <data name="FieldChapterFactions" xml:space="preserve"><value>Factions involved</value></data>
+  <data name="FieldChapterPlaces" xml:space="preserve"><value>Places involved</value></data>
+  <data name="GroupBlueprintOverview" xml:space="preserve"><value>Blueprint overview</value></data>
+  <data name="GroupBlueprintBeats" xml:space="preserve"><value>Four-act beats</value></data>
+  <data name="GroupBlueprintElements" xml:space="preserve"><value>Elements</value></data>
+  <data name="FieldBlueprintChapter" xml:space="preserve"><value>Chapter</value></data>
+  <data name="FieldBlueprintOneLineStructure" xml:space="preserve"><value>Structure in one line</value></data>
+  <data name="FieldBlueprintPacingCurve" xml:space="preserve"><value>Pacing and intensity curve</value></data>
+  <data name="FieldBlueprintPov" xml:space="preserve"><value>Point-of-view character</value></data>
+  <data name="FieldBlueprintResistanceSource" xml:space="preserve"><value>Source of resistance</value></data>
+  <data name="FieldBlueprintOpening" xml:space="preserve"><value>Setup</value></data>
+  <data name="FieldBlueprintDevelopment" xml:space="preserve"><value>Development</value></data>
+  <data name="FieldBlueprintTurning" xml:space="preserve"><value>Turn</value></data>
+  <data name="FieldBlueprintResolution" xml:space="preserve"><value>Resolution</value></data>
+  <data name="FieldBlueprintInfoDrop" xml:space="preserve"><value>Information dropped</value></data>
+  <data name="FieldBlueprintItemsClues" xml:space="preserve"><value>Key props and clues</value></data>
+  <data name="FieldChapterOwningPlot" xml:space="preserve"><value>Owning plot</value></data>
+</root>

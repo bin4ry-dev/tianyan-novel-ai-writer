@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="SectionStartup" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="FieldLaunchAtLogin" xml:space="preserve">
+    <value>开机自启</value>
+  </data>
+  <data name="CheckLaunchAtLogin" xml:space="preserve">
+    <value>登录 Windows 后自动启动</value>
+  </data>
+  <data name="HintLaunchAtLogin" xml:space="preserve">
+    <value>自启项写在当前用户名下，不需要管理员权限；程序换了位置会在下次启动时自动更正</value>
+  </data>
+  <data name="FieldStartupState" xml:space="preserve">
+    <value>启动时窗口</value>
+  </data>
+  <data name="HintStartupState" xml:space="preserve">
+    <value>「记住上次」沿用上次关闭时的位置与尺寸；选「最小化」并开启下面的「最小化时隐藏到托盘」，启动后直接收进托盘</value>
+  </data>
+  <data name="AccessStartupState" xml:space="preserve">
+    <value>启动时窗口状态选择</value>
+  </data>
+  <data name="FieldRememberPlacement" xml:space="preserve">
+    <value>窗口位置</value>
+  </data>
+  <data name="CheckRememberPlacement" xml:space="preserve">
+    <value>记住上次关闭时的位置与尺寸</value>
+  </data>
+  <data name="HintRememberPlacement" xml:space="preserve">
+    <value>关掉后每次都在屏幕中央用默认尺寸打开；显示器拔掉或窗口只露一角时，无论开关都会回退居中</value>
+  </data>
+  <data name="StateRemember" xml:space="preserve">
+    <value>记住上次</value>
+  </data>
+  <data name="StateNormal" xml:space="preserve">
+    <value>普通窗口</value>
+  </data>
+  <data name="StateMaximized" xml:space="preserve">
+    <value>最大化</value>
+  </data>
+  <data name="StateMinimized" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+  <data name="SectionClose" xml:space="preserve">
+    <value>关闭与最小化</value>
+  </data>
+  <data name="HintClose" xml:space="preserve">
+    <value>收进托盘后，单击或双击托盘图标还原；托盘菜单里的「退出」始终真正退出</value>
+  </data>
+  <data name="FieldCloseAction" xml:space="preserve">
+    <value>关闭按钮</value>
+  </data>
+  <data name="AccessCloseAction" xml:space="preserve">
+    <value>关闭按钮行为选择</value>
+  </data>
+  <data name="CloseActionExit" xml:space="preserve">
+    <value>退出程序</value>
+  </data>
+  <data name="CloseActionHide" xml:space="preserve">
+    <value>隐藏到托盘</value>
+  </data>
+  <data name="FieldMinimize" xml:space="preserve">
+    <value>最小化按钮</value>
+  </data>
+  <data name="CheckMinimize" xml:space="preserve">
+    <value>最小化时隐藏到托盘</value>
+  </data>
+  <data name="StatusStartupUnavailable" xml:space="preserve">
+    <value>取不到可执行文件路径，开机自启不可用</value>
+  </data>
+  <data name="StatusStartupFailed" xml:space="preserve">
+    <value>没能写入开机自启项，可能被安全软件或组策略挡下</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>窗口设置已保存</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>启动时{0}，关闭按钮{1}</value>
+  </data>
+  <data name="SectionTray" xml:space="preserve">
+    <value>托盘</value>
+  </data>
+  <data name="FieldShowTrayIcon" xml:space="preserve">
+    <value>托盘图标</value>
+  </data>
+  <data name="CheckShowTrayIcon" xml:space="preserve">
+    <value>在通知区域显示图标</value>
+  </data>
+  <data name="HintShowTrayIcon" xml:space="preserve">
+    <value>关掉后不再隐藏到托盘，关闭按钮一律退出；窗口不在前台时的通知改用应用内提示</value>
+  </data>
+  <data name="TrayRestore" xml:space="preserve">
+    <value>显示主窗口</value>
+  </data>
+  <data name="TrayHide" xml:space="preserve">
+    <value>隐藏到托盘</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="ExitTitle" xml:space="preserve">
+    <value>确认退出</value>
+  </data>
+  <data name="ExitMessage" xml:space="preserve">
+    <value>关闭窗口后天衍会退出，托盘图标也一并消失。</value>
+  </data>
+  <data name="ExitBusyMessage" xml:space="preserve">
+    <value>{0} 还在跑，现在退出会丢掉这一轮的进度。</value>
+  </data>
+  <data name="ExitConfirm" xml:space="preserve">
+    <value>退出</value>
+  </data>
+</root>

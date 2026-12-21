@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="SectionAppearance" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="FieldPalette" xml:space="preserve">
+    <value>Palette</value>
+  </data>
+  <data name="AccessPalette" xml:space="preserve">
+    <value>Palette selector</value>
+  </data>
+  <data name="FieldPreview" xml:space="preserve">
+    <value>Palette preview</value>
+  </data>
+  <data name="AccessPreview" xml:space="preserve">
+    <value>Palette preview</value>
+  </data>
+  <data name="SectionCustom" xml:space="preserve">
+    <value>Custom palettes</value>
+  </data>
+  <data name="FieldBase" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="FieldAccent" xml:space="preserve">
+    <value>Accent color</value>
+  </data>
+  <data name="AccessName" xml:space="preserve">
+    <value>Palette name</value>
+  </data>
+  <data name="AccessBase" xml:space="preserve">
+    <value>Base palette</value>
+  </data>
+  <data name="AccessAccent" xml:space="preserve">
+    <value>Accent color</value>
+  </data>
+  <data name="ButtonAdd" xml:space="preserve">
+    <value>Add palette</value>
+  </data>
+  <data name="AccessList" xml:space="preserve">
+    <value>Custom palette list</value>
+  </data>
+  <data name="ButtonRemove" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="AccessRemove" xml:space="preserve">
+    <value>Delete palette</value>
+  </data>
+  <data name="ValidationNameEmpty" xml:space="preserve">
+    <value>Palette name cannot be empty</value>
+  </data>
+  <data name="ValidationAccent" xml:space="preserve">
+    <value>Accent color must be #RRGGBB or #AARRGGBB</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>Theme saved</value>
+  </data>
+  <data name="NotifyAddedTitle" xml:space="preserve">
+    <value>Palette added</value>
+  </data>
+  <data name="NotifyRemovedTitle" xml:space="preserve">
+    <value>Palette deleted</value>
+  </data>
+  <data name="SwatchAccent" xml:space="preserve">
+    <value>Accent</value>
+  </data>
+  <data name="SwatchContent" xml:space="preserve">
+    <value>Content</value>
+  </data>
+  <data name="SwatchChrome" xml:space="preserve">
+    <value>Chrome</value>
+  </data>
+  <data name="SwatchForeground" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="SwatchWarn" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="SwatchOk" xml:space="preserve">
+    <value>Success</value>
+  </data>
+  <data name="PaletteLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="PaletteDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="PaletteSepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+  <data name="PaletteViolet" xml:space="preserve">
+    <value>Violet</value>
+  </data>
+  <data name="PaletteWarmOrange" xml:space="preserve">
+    <value>Warm orange</value>
+  </data>
+  <data name="EffectiveDescription" xml:space="preserve">
+    <value>Currently {0}</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>"{0}" will be used from the next start</value>
+  </data>
+  <data name="StatusAdded" xml:space="preserve">
+    <value>Palette "{0}" added and applied</value>
+  </data>
+  <data name="NotifyAddedMessage" xml:space="preserve">
+    <value>"{0}" applied right away</value>
+  </data>
+  <data name="StatusRemoved" xml:space="preserve">
+    <value>Palette "{0}" deleted</value>
+  </data>
+  <data name="NotifyRemovedMessage" xml:space="preserve">
+    <value>"{0}" removed. This cannot be undone.</value>
+  </data>
+</root>

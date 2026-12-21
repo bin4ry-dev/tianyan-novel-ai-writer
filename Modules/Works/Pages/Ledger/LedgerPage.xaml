@@ -1,0 +1,188 @@
+<UserControl x:Class="TY.Modules.Works.LedgerPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:collections="clr-namespace:TY.Framework.UI.Collections"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:text="clr-namespace:TY.Framework.UI.Text"
+             xmlns:works="clr-namespace:TY.Modules.Works">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibility" />
+    </UserControl.Resources>
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static works:WorksLedgerText.SectionLedgerEntities}"
+                        IconKey="{x:Static icons:IconKeys.Library}"
+                        Count="{Binding Entities.Count}"
+                        Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBox Margin="0,10,0,0"
+                         Text="{Binding Search, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                         ui:PlaceholderHelper.Placeholder="{x:Static collections:CollectionsText.Search}"
+                         AutomationProperties.Name="{x:Static collections:CollectionsText.Search}" />
+
+                <ListBox Margin="0,10,0,0" ItemsSource="{Binding Entities}"
+                         SelectedItem="{Binding SelectedEntity, Mode=TwoWay}"
+                         Style="{DynamicResource FormListStyle}"
+                         MaxHeight="320"
+                         AutomationProperties.Name="{x:Static works:WorksLedgerText.AccessLedgerEntities}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Margin="0,0,0,4">
+                                <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
+                                <TextBlock FontSize="{DynamicResource AppFontSizeSmall}"
+                                           Foreground="{DynamicResource ShellMutedBrush}">
+                                    <Run Text="{Binding Id, Mode=OneWay}" />
+                                    <Run Text="{Binding Kind, Mode=OneWay}" />
+                                    <Run Text="{Binding Origin, Mode=OneWay}" />
+                                </TextBlock>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+                <TextBlock Text="{x:Static works:WorksLedgerText.NoneLedgerEntities}"
+                           Margin="0,10,0,0"
+                           TextWrapping="Wrap"
+                           Foreground="{DynamicResource ShellMutedBrush}"
+                           Visibility="{Binding IsRegistryEmpty, Converter={StaticResource BooleanToVisibility}}" />
+
+                <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                    <Button Content="{x:Static works:WorksLedgerText.ButtonLedgerMerge}"
+                            Command="{Binding MergeCommand}"
+                            Padding="14,6" />
+                    <Button Content="{x:Static works:WorksLedgerText.ButtonLedgerPromote}"
+                            Command="{Binding PromoteCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                    <Button Content="{x:Static works:WorksLedgerText.ButtonLedgerRename}"
+                            Command="{Binding RenameCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                    <Button Content="{x:Static works:WorksLedgerText.ButtonLedgerCreate}"
+                            Command="{Binding CreateCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                    <Button Content="{x:Static works:WorksLedgerText.ButtonLedgerRemove}"
+                            Command="{Binding RemoveCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                </StackPanel>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static works:WorksLedgerText.SectionLedgerRecords}"
+                        IconKey="{x:Static icons:IconKeys.Grid}"
+                        Count="{Binding Partitions.Count}">
+            <StackPanel>
+                <ItemsControl ItemsSource="{Binding Partitions}"
+                              Style="{DynamicResource FormRowsStyle}"
+                              AutomationProperties.Name="{x:Static works:WorksLedgerText.AccessLedgerPartitions}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <ui:FormField Header="{Binding Name}" IsArticle="True" Margin="0">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Elided}"
+                                               Margin="0,0,0,10"
+                                               Style="{DynamicResource ReadingNoteTextStyle}"
+                                               Visibility="{Binding HasElided, Converter={StaticResource BooleanToVisibility}}" />
+
+                                    <ItemsControl ItemsSource="{Binding Records}"
+                                                  Style="{DynamicResource FormRowsStyle}"
+                                                  AutomationProperties.Name="{Binding Name}">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <StackPanel>
+                                                    <TextBlock Text="{Binding Summary}"
+                                                               Style="{DynamicResource ReadingArticleTextStyle}" />
+                                                    <TextBlock Text="{Binding Chapter}"
+                                                               Style="{DynamicResource ReadingNoteTextStyle}" />
+                                                </StackPanel>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </StackPanel>
+                            </ui:FormField>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <TextBlock Text="{x:Static works:WorksLedgerText.NoneLedgerRecords}"
+                           TextWrapping="Wrap"
+                           Foreground="{DynamicResource ShellMutedBrush}"
+                           Visibility="{Binding IsLedgerEmpty, Converter={StaticResource BooleanToVisibility}}" />
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static works:WorksLedgerText.SectionLedgerFaults}"
+                        IconKey="{x:Static icons:IconKeys.Branch}"
+                        Count="{Binding Faults.Count}"
+                        Status="{Binding Progress}">
+            <StackPanel>
+                <ItemsControl ItemsSource="{Binding Faults}"
+                              Style="{DynamicResource FormRowsStyle}"
+                              AutomationProperties.Name="{x:Static works:WorksLedgerText.AccessLedgerFaults}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="Auto,Auto,*,Auto,Auto">
+                                <TextBlock Grid.Column="0"
+                                           Text="{Binding Title}"
+                                           MinWidth="120"
+                                           VerticalAlignment="Center" />
+                                <Border Grid.Column="1"
+                                        Margin="10,0,0,0"
+                                        MinWidth="24"
+                                        Height="17"
+                                        CornerRadius="8.5"
+                                        VerticalAlignment="Center"
+                                        Background="{DynamicResource IconWarnBrush}">
+                                    <TextBlock Text="{Binding Count}"
+                                               Margin="7,0"
+                                               FontSize="{DynamicResource AppFontSizeSmall}"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               Foreground="{DynamicResource ShellContentBrush}" />
+                                </Border>
+                                <TextBlock Grid.Column="2"
+                                           Text="{Binding Detail}"
+                                           Margin="10,0"
+                                           VerticalAlignment="Center"
+                                           TextTrimming="CharacterEllipsis"
+                                           ToolTip="{Binding Detail}"
+                                           FontSize="{DynamicResource AppFontSizeSmall}"
+                                           Foreground="{DynamicResource ShellMutedBrush}" />
+                                <Button Grid.Column="3"
+                                        Content="{Binding Action}"
+                                        Command="{Binding DataContext.MendOneCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding Kind}"
+                                        Padding="14,6">
+                                    <Button.Style>
+                                        <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding Action}" Value="">
+                                                    <Setter Property="Visibility" Value="Collapsed" />
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Button.Style>
+                                </Button>
+                                <Button Grid.Column="4"
+                                        Content="{x:Static text:FormText.Cancel}"
+                                        Command="{Binding DataContext.MendOneCancelCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                        Visibility="{Binding Stoppable, Converter={StaticResource BooleanToVisibility}}"
+                                        Margin="10,0,0,0"
+                                        Padding="14,6" />
+                            </Grid>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <TextBlock Text="{x:Static works:WorksLedgerText.NoneLedgerFaults}"
+                           TextWrapping="Wrap"
+                           Foreground="{DynamicResource ShellOkBrush}"
+                           Visibility="{Binding IsFaultless, Converter={StaticResource BooleanToVisibility}}" />
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

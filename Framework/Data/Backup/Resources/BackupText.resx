@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>备份与还原</value>
+  </data>
+  <data name="SectionBackup" xml:space="preserve">
+    <value>备份</value>
+  </data>
+  <data name="HintBackup" xml:space="preserve">
+    <value>只备份你的作品内容，界面设置、日志、缓存都不在里面。与作品关联的对话会在作品业务落地后一起进来，备份格式已经预留了位置。</value>
+  </data>
+  <data name="FieldSources" xml:space="preserve">
+    <value>备份内容</value>
+  </data>
+  <data name="AccessSources" xml:space="preserve">
+    <value>备份内容列表</value>
+  </data>
+  <data name="ButtonBackup" xml:space="preserve">
+    <value>立即备份</value>
+  </data>
+  <data name="SourceProjects" xml:space="preserve">
+    <value>作品</value>
+  </data>
+  <data name="SectionPoints" xml:space="preserve">
+    <value>还原点</value>
+  </data>
+  <data name="HintPoints" xml:space="preserve">
+    <value>选中一个还原点再按还原。还原不会删除现在多出来的文件，只把备份里的那些写回去，并且开始前先自动备份一次当前内容。</value>
+  </data>
+  <data name="PointNone" xml:space="preserve">
+    <value>还没有还原点，按上面的“立即备份”建第一个。</value>
+  </data>
+  <data name="PointUnreadable" xml:space="preserve">
+    <value>这个文件读不出备份信息，可能不是天衍生成的</value>
+  </data>
+  <data name="AccessPoints" xml:space="preserve">
+    <value>还原点列表</value>
+  </data>
+  <data name="ButtonRestore" xml:space="preserve">
+    <value>还原选中</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>删除选中</value>
+  </data>
+  <data name="ButtonOpenDirectory" xml:space="preserve">
+    <value>打开备份目录</value>
+  </data>
+  <data name="ButtonRefresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="SectionRetention" xml:space="preserve">
+    <value>保留</value>
+  </data>
+  <data name="FieldRetainedCount" xml:space="preserve">
+    <value>保留份数</value>
+  </data>
+  <data name="HintRetainedCount" xml:space="preserve">
+    <value>备份完成后超出份数的最旧还原点会被删除。正在还原的那一份永远不删。</value>
+  </data>
+  <data name="AccessRetainedCount" xml:space="preserve">
+    <value>保留份数</value>
+  </data>
+  <data name="RestoreTitle" xml:space="preserve">
+    <value>还原作品内容</value>
+  </data>
+  <data name="RestoreMessage" xml:space="preserve">
+    <value>备份里的文件会覆盖同名的现有文件。开始前会先把当前内容自动备份一份，所以还原之后仍然回得来。</value>
+  </data>
+  <data name="RestoreConfirm" xml:space="preserve">
+    <value>开始还原</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>删除还原点</value>
+  </data>
+  <data name="DeleteMessage" xml:space="preserve">
+    <value>删掉之后这个还原点里的内容就找不回来了，作品目录里的现有文件不受影响。</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="StatusDeleted" xml:space="preserve">
+    <value>还原点已删除</value>
+  </data>
+  <data name="StatusDeleteFailed" xml:space="preserve">
+    <value>删除失败，文件可能正被别的程序占用</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>操作失败，详情见日志</value>
+  </data>
+  <data name="StatusNothingSelected" xml:space="preserve">
+    <value>先在列表里选一个还原点</value>
+  </data>
+  <data name="StatusUnreadable" xml:space="preserve">
+    <value>这个还原点的备份信息读不出来，不能用来还原</value>
+  </data>
+  <data name="StatusTooNew" xml:space="preserve">
+    <value>这个备份由更新版本的天衍创建，当前版本读不了</value>
+  </data>
+  <data name="StatusOpenDirectoryFailed" xml:space="preserve">
+    <value>打开备份目录失败</value>
+  </data>
+  <data name="NotifyBackedUpTitle" xml:space="preserve">
+    <value>备份完成</value>
+  </data>
+  <data name="NotifyRestoredTitle" xml:space="preserve">
+    <value>还原完成</value>
+  </data>
+  <data name="RetentionCount" xml:space="preserve">
+    <value>{0} 份</value>
+  </data>
+  <data name="SizeKilobytes" xml:space="preserve">
+    <value>{0:F1} KB</value>
+  </data>
+  <data name="SizeMegabytes" xml:space="preserve">
+    <value>{0:F1} MB</value>
+  </data>
+  <data name="PointSummary" xml:space="preserve">
+    <value>{0} 个文件，压缩包 {1}</value>
+  </data>
+  <data name="PointSummaryWithSkips" xml:space="preserve">
+    <value>{0} 个文件，压缩包 {1}，跳过 {2} 个</value>
+  </data>
+  <data name="StatusBackingUp" xml:space="preserve">
+    <value>正在备份 {0}%</value>
+  </data>
+  <data name="StatusRestoring" xml:space="preserve">
+    <value>正在还原 {0}%</value>
+  </data>
+  <data name="StatusBackedUp" xml:space="preserve">
+    <value>备份完成，收进 {0} 个文件</value>
+  </data>
+  <data name="StatusRestored" xml:space="preserve">
+    <value>还原完成，写回 {0} 个文件</value>
+  </data>
+  <data name="StatusRestoredWithSkips" xml:space="preserve">
+    <value>还原完成，写回 {0} 个文件，跳过 {1} 个认不出归属的条目</value>
+  </data>
+  <data name="NotifyBackedUpMessage" xml:space="preserve">
+    <value>已把 {0} 个文件收进新的还原点</value>
+  </data>
+  <data name="NotifyRestoredMessage" xml:space="preserve">
+    <value>已写回 {0} 个文件</value>
+  </data>
+</root>

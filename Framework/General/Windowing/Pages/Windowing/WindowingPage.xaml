@@ -1,0 +1,106 @@
+<UserControl x:Class="TY.Framework.General.Windowing.WindowingPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:text="clr-namespace:TY.Framework.UI.Text"
+             xmlns:windowing="clr-namespace:TY.Framework.General.Windowing">
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static windowing:WindowingText.SectionStartup}"
+                        IconKey="{x:Static icons:IconKeys.Window}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static windowing:WindowingText.FieldLaunchAtLogin}">
+                    <CheckBox IsChecked="{Binding LaunchAtLogin, Mode=TwoWay}"
+                              IsEnabled="{Binding CanChangeLaunchAtLogin}"
+                              Content="{x:Static windowing:WindowingText.CheckLaunchAtLogin}" />
+                </ui:FormField>
+
+                <TextBlock Text="{Binding LaunchAtLoginHint}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <ui:FormField Header="{x:Static windowing:WindowingText.FieldStartupState}">
+                    <ComboBox ItemsSource="{Binding AvailableStartupStates}"
+                              DisplayMemberPath="Name"
+                              SelectedValuePath="Value"
+                              SelectedValue="{Binding StartupState, Mode=TwoWay}"
+                              MinWidth="220"
+                              HorizontalAlignment="Left"
+                              AutomationProperties.Name="{x:Static windowing:WindowingText.AccessStartupState}" />
+                </ui:FormField>
+
+                <ui:FormField Header="{x:Static windowing:WindowingText.FieldRememberPlacement}">
+                    <CheckBox IsChecked="{Binding RememberPlacement, Mode=TwoWay}"
+                              Content="{x:Static windowing:WindowingText.CheckRememberPlacement}" />
+                </ui:FormField>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static windowing:WindowingText.SectionTray}"
+                        IconKey="{x:Static icons:IconKeys.Window}">
+            <ui:FormField Header="{x:Static windowing:WindowingText.FieldShowTrayIcon}" Margin="0">
+                <CheckBox IsChecked="{Binding ShowTrayIcon, Mode=TwoWay}"
+                          Content="{x:Static windowing:WindowingText.CheckShowTrayIcon}" />
+            </ui:FormField>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static windowing:WindowingText.SectionClose}"
+                        IconKey="{x:Static icons:IconKeys.Window}"
+                        Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static windowing:WindowingText.FieldCloseAction}">
+                    <ComboBox ItemsSource="{Binding AvailableCloseActions}"
+                              DisplayMemberPath="Name"
+                              SelectedValuePath="Value"
+                              SelectedValue="{Binding CloseAction, Mode=TwoWay}"
+                              IsEnabled="{Binding ShowTrayIcon}"
+                              MinWidth="220"
+                              HorizontalAlignment="Left"
+                              AutomationProperties.Name="{x:Static windowing:WindowingText.AccessCloseAction}" />
+                </ui:FormField>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0" Header="{x:Static windowing:WindowingText.FieldMinimize}">
+                        <CheckBox IsChecked="{Binding HideOnMinimize, Mode=TwoWay}"
+                                  IsEnabled="{Binding ShowTrayIcon}"
+                                  Content="{x:Static windowing:WindowingText.CheckMinimize}" />
+                    </ui:FormField>
+
+                    <StackPanel Grid.Column="1"
+                                Orientation="Horizontal"
+                                Margin="10,10,0,0"
+                                VerticalAlignment="Bottom"
+                                HorizontalAlignment="Right">
+                        <Button Content="{x:Static text:FormText.Save}"
+                                Command="{Binding SaveCommand}"
+                                Padding="18,6" />
+                        <Button Content="{x:Static text:FormText.Reset}"
+                                Command="{Binding ResetCommand}"
+                                Margin="10,0,0,0"
+                                Padding="18,6" />
+                    </StackPanel>
+                </Grid>
+
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static text:FormText.ConfigFile}" IconKey="{x:Static icons:IconKeys.Config}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBlock Text="{Binding OptionsFilePath}"
+                           FontFamily="{DynamicResource AppFontFamilyMono}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+                <Button Content="{x:Static text:FormText.OpenConfigDirectory}"
+                        Command="{Binding OpenConfigDirectoryCommand}"
+                        Margin="0,10,0,0"
+                        Padding="14,6"
+                        HorizontalAlignment="Right" />
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

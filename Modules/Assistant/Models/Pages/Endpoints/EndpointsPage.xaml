@@ -1,0 +1,379 @@
+<UserControl x:Class="TY.Modules.Assistant.Models.EndpointsPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:collections="clr-namespace:TY.Framework.UI.Collections"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:text="clr-namespace:TY.Framework.UI.Text"
+             xmlns:models="clr-namespace:TY.Modules.Assistant.Models">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibility" />
+    </UserControl.Resources>
+
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static models:ModelsText.SectionEndpoint}"
+                        IconKey="{x:Static icons:IconKeys.Assistant}"
+                        Count="{Binding Session.Configured.Count}"
+                        Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldEndpointKind}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Kinds}"
+                                  SelectedItem="{Binding SelectedKind, Mode=TwoWay}"
+                                  DisplayMemberPath="Title"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldEndpointKind}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldProtocol}"
+                                  HorizontalContentAlignment="Stretch"
+                                  IsEnabled="{Binding HasProvider}">
+                        <ComboBox ItemsSource="{Binding SelectedProvider.Protocols}"
+                                  SelectedItem="{Binding SelectedProvider.Protocol, Mode=TwoWay}"
+                                  DisplayMemberPath="Title"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldProtocol}" />
+                    </ui:FormField>
+                </Grid>
+
+                <Grid IsEnabled="{Binding HasProvider}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldBaseUrl}"
+                                  HorizontalContentAlignment="Stretch"
+                                  Visibility="{Binding IsOfficial, Converter={StaticResource BooleanToVisibility}}">
+                        <ComboBox ItemsSource="{Binding Session.Officials}"
+                                  SelectedItem="{Binding SelectedOfficial, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.AccessEndpoints}">
+                            <ComboBox.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+
+                                        <Image Grid.Column="0"
+                                               Width="18"
+                                               Height="18"
+                                               Margin="0,0,6,0"
+                                               VerticalAlignment="Center"
+                                               Stretch="Uniform"
+                                               RenderOptions.BitmapScalingMode="HighQuality"
+                                               Source="{Binding Logo}"
+                                               Visibility="{Binding HasLogo, Converter={StaticResource BooleanToVisibility}}" />
+
+                                        <TextBlock Grid.Column="1"
+                                                   Text="{Binding Title}"
+                                                   VerticalAlignment="Center" />
+
+                                        <TextBlock Grid.Column="2"
+                                                   Text="{Binding EffectiveUrl}"
+                                                   Margin="12,0,0,0"
+                                                   VerticalAlignment="Center"
+                                                   FontSize="{DynamicResource AppFontSizeSmall}"
+                                                   Foreground="{DynamicResource ShellMutedBrush}"
+                                                   TextTrimming="CharacterEllipsis"
+                                                   FontFamily="{DynamicResource AppFontFamilyMono}" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ComboBox.ItemTemplate>
+                        </ComboBox>
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldBaseUrl}"
+                                  HorizontalContentAlignment="Stretch"
+                                  Visibility="{Binding IsManual, Converter={StaticResource BooleanToVisibility}}">
+                        <TextBox Text="{Binding SelectedProvider.BaseUrl, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 FontFamily="{DynamicResource AppFontFamilyMono}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldBaseUrl}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="2"
+                                  Header="{x:Static models:ModelsText.FieldKey}"
+                                  HorizontalContentAlignment="Stretch">
+                        <PasswordBox ui:PasswordBoxHelper.BoundPassword="{Binding Password, Mode=TwoWay}"
+                                     AutomationProperties.Name="{x:Static models:ModelsText.FieldKey}" />
+                    </ui:FormField>
+                </Grid>
+
+                <Grid Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{Binding SelectedProvider.SummaryEndpointNameHeader}"
+                                  Margin="0"
+                                  HorizontalContentAlignment="Stretch"
+                                  IsEnabled="{Binding IsManual}">
+                        <TextBox Text="{Binding SelectedProvider.Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 ui:PlaceholderHelper.Placeholder="{Binding EndpointNamePlaceholder}"
+                                 AutomationProperties.Name="{x:Static models:ModelsText.FieldEndpointName}" />
+                    </ui:FormField>
+
+                    <Button Grid.Column="1"
+                            Content="{x:Static models:ModelsText.ButtonTest}"
+                            Command="{Binding TestCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6"
+                            VerticalAlignment="Bottom" />
+                    <Button Grid.Column="2"
+                            Content="{Binding FetchAction}"
+                            Command="{Binding FetchCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6"
+                            VerticalAlignment="Bottom" />
+                    <Button Grid.Column="3"
+                            Content="{x:Static text:FormText.Cancel}"
+                            Command="{Binding StopCommand}"
+                            Visibility="{Binding IsCancellable, Converter={StaticResource BooleanToVisibility}}"
+                            Margin="10,0,0,0"
+                            Padding="14,6"
+                            VerticalAlignment="Bottom" />
+                    <Button Grid.Column="4"
+                            Content="{x:Static models:ModelsText.ButtonNewEndpoint}"
+                            Command="{Binding NewEndpointCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6"
+                            VerticalAlignment="Bottom" />
+                </Grid>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static models:ModelsText.SectionModels}"
+                        IconKey="{x:Static icons:IconKeys.Config}"
+                        Count="{Binding Listing.Catalog.Total}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBlock Text="{Binding Session.CatalogSummary}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="5" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static models:ModelsText.FieldEndpoint}"
+                                  HorizontalContentAlignment="Stretch"
+                                  IsEnabled="{Binding Listing.IsHere}">
+                        <ComboBox ItemsSource="{Binding Session.Configured}"
+                                  SelectedItem="{Binding Session.CurrentEndpoint, Mode=TwoWay}"
+                                  DisplayMemberPath="Caption"
+                                  AutomationProperties.Name="{x:Static models:ModelsText.FieldEndpoint}" />
+                    </ui:FormField>
+
+                    <Grid Grid.Column="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <ui:FormField Grid.Column="0"
+                                      Header="{x:Static collections:CollectionsText.Search}"
+                                      HorizontalContentAlignment="Stretch">
+                            <TextBox Text="{Binding Listing.Catalog.Filter, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                     ui:PlaceholderHelper.Placeholder="{x:Static collections:CollectionsText.Search}"
+                                     AutomationProperties.Name="{x:Static collections:CollectionsText.Search}" />
+                        </ui:FormField>
+
+                        <Button Grid.Column="1"
+                                Content="{x:Static models:ModelsText.ButtonAddModel}"
+                                Command="{Binding AddModelCommand}"
+                                Visibility="{Binding Listing.IsHere, Converter={StaticResource BooleanToVisibility}}"
+                                VerticalAlignment="Bottom"
+                                Margin="10,0,0,0"
+                                Padding="18,6" />
+                    </Grid>
+                </Grid>
+
+                <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                    <Button Content="{Binding Listing.ScopeAction}"
+                            Command="{Binding ToggleScopeCommand}"
+                            Padding="18,6" />
+                    <Button Content="{Binding Listing.EnabledAction}"
+                            Command="{Binding ToggleEnabledOnlyCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                    <Button Content="{Binding Listing.EnableAllAction}"
+                            Command="{Binding EnableAllCommand}"
+                            Visibility="{Binding Listing.ShowsEnableAll, Converter={StaticResource BooleanToVisibility}}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                    <Button Content="{Binding Listing.DisableAllAction}"
+                            Command="{Binding DisableAllCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                    <Button Content="{Binding Listing.RemoveAction}"
+                            Command="{Binding RemoveEndpointCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                </StackPanel>
+
+                <collections:Pager View="{Binding Listing.Catalog}"
+                                       ListName="{x:Static models:ModelsText.AccessModels}">
+                    <collections:Pager.ItemTemplate>
+                        <DataTemplate>
+                            <Grid HorizontalAlignment="Stretch">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <StackPanel Grid.Row="0"
+                                            Grid.Column="0"
+                                            Orientation="Horizontal">
+                                    <TextBlock Text="{Binding Owner}"
+                                               Margin="0,0,10,0"
+                                               VerticalAlignment="Center"
+                                               FontSize="{DynamicResource AppFontSizeSmall}"
+                                               Foreground="{DynamicResource ShellMutedBrush}"
+                                               Visibility="{Binding DataContext.Listing.ShowsOwner, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibility}}" />
+
+                                    <TextBlock Text="{Binding Id}"
+                                               FontFamily="{DynamicResource AppFontFamilyMono}"
+                                               Style="{DynamicResource PagerPrimaryTextStyle}" />
+
+                                    <TextBlock Text="{Binding Protocol}"
+                                               Margin="10,0,0,0"
+                                               VerticalAlignment="Center"
+                                               FontSize="{DynamicResource AppFontSizeSmall}"
+                                               Foreground="{DynamicResource ShellMutedBrush}" />
+                                </StackPanel>
+
+                                <CheckBox Grid.Row="0"
+                                          Grid.Column="1"
+                                          Content="{x:Static models:ModelsText.LabelEnabled}"
+                                          IsChecked="{Binding IsEnabled, Mode=TwoWay}"
+                                          Command="{Binding DataContext.ToggleModelCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                          CommandParameter="{Binding}" />
+
+                                <Grid Grid.Row="1"
+                                      Grid.Column="0"
+                                      Grid.ColumnSpan="2"
+                                      Margin="0,3,0,0"
+                                      HorizontalAlignment="Left">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="6" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <Button Grid.Column="0"
+                                            Content="{x:Static models:ModelsText.ButtonTestModel}"
+                                            Command="{Binding DataContext.TestModelCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                            CommandParameter="{Binding}"
+                                            Style="{DynamicResource PagerActionButtonStyle}" />
+
+                                    <Button Grid.Column="2"
+                                            Content="{x:Static models:ModelsText.ButtonRemoveModel}"
+                                            Command="{Binding DataContext.RemoveModelCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                            CommandParameter="{Binding}"
+                                            Style="{DynamicResource PagerActionButtonStyle}" />
+                                </Grid>
+                            </Grid>
+                        </DataTemplate>
+                    </collections:Pager.ItemTemplate>
+                </collections:Pager>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static models:ModelsText.SectionAssignments}"
+                        IconKey="{x:Static icons:IconKeys.File}"
+                        Count="{Binding Session.Assignments.Count}">
+            <StackPanel>
+                <ItemsControl ItemsSource="{Binding Session.Assignments}"
+                              IsEnabled="{Binding CanEditAssignments}"
+                              Style="{DynamicResource FormRowsStyle}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <ui:FormField Header="{Binding Header}"
+                                          HorizontalContentAlignment="Stretch"
+                                          Margin="0">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="10" />
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0"
+                                               Text="{x:Static models:ModelsText.LabelPrimary}"
+                                               Margin="0,0,6,0"
+                                               VerticalAlignment="Center"
+                                               Foreground="{DynamicResource ShellMutedBrush}" />
+
+                                    <ComboBox Grid.Column="1"
+                                              ItemsSource="{Binding Choices}"
+                                              SelectedItem="{Binding Primary, Mode=TwoWay}"
+                                              DisplayMemberPath="Title"
+                                              MaxDropDownHeight="320"
+                                              ui:SelectionCommand.Command="{Binding DataContext.ApplyAssignmentCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                              ui:SelectionCommand.Parameter="{Binding}"
+                                              AutomationProperties.Name="{x:Static models:ModelsText.LabelPrimary}">
+                                        <ComboBox.ItemsPanel>
+                                            <ItemsPanelTemplate>
+                                                <VirtualizingStackPanel VirtualizationMode="Recycling" />
+                                            </ItemsPanelTemplate>
+                                        </ComboBox.ItemsPanel>
+                                    </ComboBox>
+
+                                    <TextBlock Grid.Column="3"
+                                               Text="{x:Static models:ModelsText.LabelFallback}"
+                                               Margin="0,0,6,0"
+                                               VerticalAlignment="Center"
+                                               IsEnabled="{Binding UsesFallback}"
+                                               Foreground="{DynamicResource ShellMutedBrush}" />
+
+                                    <ComboBox Grid.Column="4"
+                                              ItemsSource="{Binding Choices}"
+                                              SelectedItem="{Binding Fallback, Mode=TwoWay}"
+                                              DisplayMemberPath="Title"
+                                              MaxDropDownHeight="320"
+                                              IsEnabled="{Binding UsesFallback}"
+                                              ui:SelectionCommand.Command="{Binding DataContext.ApplyAssignmentCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                              ui:SelectionCommand.Parameter="{Binding}"
+                                              AutomationProperties.Name="{x:Static models:ModelsText.LabelFallback}">
+                                        <ComboBox.ItemsPanel>
+                                            <ItemsPanelTemplate>
+                                                <VirtualizingStackPanel VirtualizationMode="Recycling" />
+                                            </ItemsPanelTemplate>
+                                        </ComboBox.ItemsPanel>
+                                    </ComboBox>
+                                </Grid>
+                            </ui:FormField>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

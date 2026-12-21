@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="GroupAppearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="GroupGeneral" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="GroupData" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="GroupPlatform" xml:space="preserve">
+    <value>系统</value>
+  </data>
+  <data name="GroupAssistant" xml:space="preserve">
+    <value>助手</value>
+  </data>
+  <data name="SettingsEntry" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="AssistantEntry" xml:space="preserve">
+    <value>助手</value>
+  </data>
+  <data name="AccessTree" xml:space="preserve">
+    <value>业务目录树</value>
+  </data>
+</root>

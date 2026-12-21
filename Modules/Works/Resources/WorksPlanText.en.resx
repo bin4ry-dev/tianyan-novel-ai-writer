@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DirectiveRecap" xml:space="preserve"><value>Report the result of this plan to the author based on what the previous continuous-build call returned. Use the language of the author's latest message, not the language of this instruction: say in a sentence or two how much each step produced, explain any step that fell short or stopped and why, and ask directly about anything the author needs to decide. Do not call any tool that writes this turn.</value></data>
+  <data name="PlanCount" xml:space="preserve"><value>{0} ×{1}</value></data>
+  <data name="PlanRange" xml:space="preserve"><value>{0} chapters {1}–{2}</value></data>
+  <data name="PlanPreview" xml:space="preserve"><value>Runs in order: {0}</value></data>
+  <data name="PlanProgress" xml:space="preserve"><value>{0} {1}/{2}</value></data>
+  <data name="ReportHeader" xml:space="preserve"><value>Results of the continuous build, step by step:</value></data>
+  <data name="ReportDone" xml:space="preserve"><value>Step {0} {1}: done, {2} new.</value></data>
+  <data name="ReportPartial" xml:space="preserve"><value>Step {0} {1}: asked for {2}, {3} new, short of the goal.</value></data>
+  <data name="ReportStopped" xml:space="preserve"><value>Step {0} {1}: stopped here, {2} new in this step.</value></data>
+  <data name="ReportSkipped" xml:space="preserve"><value>Step {0} {1}: not run.</value></data>
+  <data name="ReportPassed" xml:space="preserve"><value> {0} chapters in the range were already written and were skipped.</value></data>
+  <data name="ReportReason" xml:space="preserve"><value> Reason: {0}</value></data>
+  <data name="ReportFinished" xml:space="preserve"><value>The whole plan has run. Tell the author in a sentence or two how much each step produced instead of repeating the cards one by one; for any step that fell short, explain it using the reason above.</value></data>
+  <data name="ReportHalted" xml:space="preserve"><value>The plan was blocked at the step where it stopped, and the later steps did not run. Relay the reason to the author in their language, ask directly about anything they need to decide, and end the turn; do not call any tool that writes before the author replies.</value></data>
+  <data name="ReportCancelled" xml:space="preserve"><value>The author stopped this plan midway. What already finished is saved, so do not redo it.</value></data>
+  <data name="SummaryPlanStep" xml:space="preserve"><value>Step {0} / {1} · {2}</value></data>
+  <data name="SummaryPlanProgress" xml:space="preserve"><value>Step {0} / {1}</value></data>
+  <data name="SummaryPlanHalted" xml:space="preserve"><value>Stopped at step {0} / {1}</value></data>
+  <data name="SummaryPlanFinished" xml:space="preserve"><value>All {0} steps done</value></data>
+  <data name="SummaryPlanShort" xml:space="preserve"><value>{0} done, {1} short of the goal</value></data>
+  <data name="MenuStopStep" xml:space="preserve"><value>Stop at this step</value></data>
+  <data name="AccessPlanCard" xml:space="preserve"><value>Plan progress</value></data>
+  <data name="SummaryPlanChip" xml:space="preserve"><value>Plan</value></data>
+  <data name="SummaryPlanCount" xml:space="preserve"><value>{0}/{1}</value></data>
+  <data name="SummaryPlanCaption" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="MenuLocatePlan" xml:space="preserve"><value>Go to the progress card</value></data>
+  <data name="ScaleTitle" xml:space="preserve"><value>Whole-book scale</value></data>
+  <data name="ScaleGenre" xml:space="preserve"><value>Genre</value></data>
+  <data name="ScaleChapters" xml:space="preserve"><value>Total chapters</value></data>
+  <data name="ScaleConfirmPlan" xml:space="preserve"><value>Confirm and generate by plan</value></data>
+  <data name="ScaleConfirmStep" xml:space="preserve"><value>Confirm and generate one by one</value></data>
+  <data name="ScaleGroupFrame" xml:space="preserve"><value>Frame</value></data>
+  <data name="ScaleGroupEntities" xml:space="preserve"><value>Entities</value></data>
+  <data name="ScaleGroupDerived" xml:space="preserve"><value>Outline and chapters</value></data>
+  <data name="ScaleAction" xml:space="preserve"><value>Whole-book plan</value></data>
+  <data name="ScaleActionPick" xml:space="preserve"><value>Plan the scale of the whole book</value></data>
+  <data name="MenuScale" xml:space="preserve"><value>Plan the scale</value></data>
+  <data name="SummaryScaleRange" xml:space="preserve"><value>(suggested {0}, suggested range {1}-{2})</value></data>
+  <data name="ScaleStageTotal" xml:space="preserve"><value>Plot budget for this stage</value></data>
+  <data name="SummaryScaleStage" xml:space="preserve"><value>({0} assigned, {1} chapters in this stage)</value></data>
+  <data name="NoticeScaleInfeasible" xml:space="preserve"><value>These numbers do not fit: {0} shortfalls, {1} short in total. Adjust the counts above before confirming.</value></data>
+  <data name="NoticeScaleVeryLong" xml:space="preserve"><value>{0} chapters is very long and harder to land well. Think it over before confirming.</value></data>
+  <data name="NoticeScaleGenreMissing" xml:space="preserve"><value>Select a genre before confirming the book scale.</value></data>
+  <data name="NoticeScaleChaptersMissing" xml:space="preserve"><value>There is no total chapter count yet. Fill it in before confirming.</value></data>
+  <data name="NoticeScaleChaptersRange" xml:space="preserve"><value>Total chapters must be between {0} and {1}.</value></data>
+  <data name="RequestScaleGeneration" xml:space="preserve"><value>Continue using the book scale and generation mode I just confirmed. Keep existing content and fill only what is missing. Chapters and blueprints must match one to one. Ask me for any missing required creative information instead of inventing parameters.</value></data>
+  <data name="DirectiveScalePlanned" xml:space="preserve"><value> The author chose to generate by plan, and the conversation is now in plan mode: lay out what the author asked for as one plan and hand it to the continuous-build tool in a single call. The system derives volume, chapter and blueprint plan counts from the confirmed scale and existing content; count cannot override their totals.</value></data>
+  <data name="DirectiveScaleStepped" xml:space="preserve"><value> The author chose to generate one by one, and the conversation is now in single-step mode: call only one business domain per turn, report the result to the author after each step, and wait for the author to name the next one.</value></data>
+  <data name="SummaryScaleSettled" xml:space="preserve"><value>Scale settled: {0}, {1} chapters across {2} volumes. Every later step reads this table instead of asking again.</value></data>
+  <data name="NoticeScaleShortfall" xml:space="preserve"><value>{0} has {1} entries; the scale table suggests {2}-{3}. A reminder only, nothing is blocked.</value></data>
+  <data name="NoticeScaleRemindTitle" xml:space="preserve"><value>Add entities now if you need to</value></data>
+  <data name="NoticeScaleRemind" xml:space="preserve"><value>Plots come next, designed around the world, characters, factions and places you have now, so adding them now costs least. You can still add them later, but a new entity can only be edited into an existing plot and will not get its own share of chapters. If a plot needs someone who has no entry, fill the characters-to-create cell on that plot and let the system build the entry and link it back, rather than adding it by hand. This card never blocks a running task; dismiss it whenever you like.</value></data>  <data name="StatusScaleCancelled" xml:space="preserve"><value>The author did not confirm the scale plan. Continue in single-step mode and do not retry this tool; ask the author when a count is needed.</value></data>
+  <data name="ReportCarried" xml:space="preserve"><value> {0} of them were finished before the earlier stop.</value></data>
+  <data name="ReportShort" xml:space="preserve"><value> This step is still {0} short.</value></data>
+  <data name="ReportResumable" xml:space="preserve"><value>Where this plan stopped has been saved. When the author asks you to carry on, call the continuous build with resume set to true and no steps; the system picks up at the step where it stopped with only the remaining count, and nothing already finished is redone. When it stopped because a count, the book's chapter total or a chapter range was missing, ask the author and then still set resume to true, giving in steps only the stopped step with only the fields being filled in its arguments. Do not hand the original steps in again as they were: that counts from the original numbers and generates what is already done a second time. Only when the author wants something else instead, hand in the new steps with replace set to true, leaving out the steps that already finished and giving only the counts still missing.</value></data>
+  <data name="NoticePlanHeld" xml:space="preserve"><value>A prerequisite was not met, so this step did not call the model.</value></data>
+  <data name="DirectivePlanNothing" xml:space="preserve"><value>There is no stopped plan to carry on with: the earlier plan has either finished or been replaced. Lay out a fresh plan from the author's message and hand it in.</value></data>
+  <data name="DirectivePlanPending" xml:space="preserve"><value>A plan is still stopped at step {0}, with this left to do: {1}. The new plan was not taken. Ask the author first whether to finish that plan (call the continuous build with resume set to true; when the author is only supplying the count or range the stopped step was missing, give in steps only that step with only the fields being filled) or to replace it (hand in the new steps with replace set to true). Do not pick either one yourself before the author says.</value></data>
+  <data name="DirectivePartlyFaulted" xml:space="preserve"><value>{0} did not finish this step: {2} were asked for, {1} are already done and saved, and the next batch failed midway with: {3}. Do not redo what is already saved. Pass the reason on to the author honestly and suggest the next step it points to (switch models, add a fallback, check the network, or retry later); when the author asks you to carry on, make up only the missing ones, and do not retry on your own right away.</value></data>
+  <data name="StatusScaleConflict" xml:space="preserve"><value>Scale was not saved: it conflicts with existing volumes or chapters, is infeasible, or could not be written. Existing numbers and prose are unchanged.</value></data>
+  <data name="SummaryVolumesAutomatic" xml:space="preserve"><value> · Automatically calculated: {0} volumes</value></data>
+  <data name="SummaryVolumesSpecified" xml:space="preserve"><value> · Specified: {0} volumes</value></data>
+  <data name="HintScaleNumbering" xml:space="preserve"><value>The book scale owns total chapters and volume ranges, and only the author fills it in; the model never fills it on the author's behalf. Chapters and blueprints always equal total chapters: changing total chapters, chapters or blueprints changes the other two, and packing needs exactly one blueprint for every chapter. Chapters per volume is only a suggestion; the total and the volume count the author enters are saved as given. Enter 0 volumes for automatic calculation or a positive number for a fixed count; this choice and any other counts you changed are kept when you reopen. Resizing preserves existing chapter numbers and volume ownership; the unused, unallocated tail of the last volume may shrink. Changes that conflict with existing content or confirmed plot allocation are refused. Manual and AI creation share free positions. Volumes, chapters and blueprints follow official numbers without manual reordering. Existing data is never renumbered automatically.</value></data>
+  <data name="NoticePlotBudgetConflict" xml:space="preserve"><value>Plot stages, type counts or chapter quotas conflict with the confirmed scale, or the current plot budget has not been confirmed. Review the plots and confirm the scale again. Existing entries and prose are unchanged.</value></data>
+  <data name="StatusPlotsFull" xml:space="preserve"><value>The selected plot allowance is full. Nothing was added. Adjust the whole-book scale before adding more.</value></data>
+  <data name="NoticeScaleBudget" xml:space="preserve"><value>{0} has a fixed budget of {1} plots; its types currently total {2}. Redistribute within this stage before confirming.</value></data>
+</root>

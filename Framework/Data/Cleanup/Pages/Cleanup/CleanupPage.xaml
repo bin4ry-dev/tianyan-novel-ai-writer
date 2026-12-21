@@ -1,0 +1,80 @@
+<UserControl x:Class="TY.Framework.Data.Cleanup.CleanupPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:text="clr-namespace:TY.Framework.UI.Text"
+             xmlns:cleanup="clr-namespace:TY.Framework.Data.Cleanup">
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static cleanup:CleanupText.SectionUsage}" IconKey="{x:Static icons:IconKeys.Cleanup}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static cleanup:CleanupText.FieldUsage}">
+                    <TextBlock Text="{Binding UsageText}"
+                               TextWrapping="Wrap"
+                               FontFamily="{DynamicResource AppFontFamilyMono}" />
+                </ui:FormField>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static cleanup:CleanupText.ButtonMeasure}"
+                            Command="{Binding MeasureCommand}"
+                            Padding="18,6" />
+                    <Button Content="{x:Static text:FormText.Cancel}"
+                            Command="{Binding MeasureCancelCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                </StackPanel>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static cleanup:CleanupText.SectionDirectories}"
+                        IconKey="{x:Static icons:IconKeys.File}"
+                        Count="{Binding Folders.Count}"
+                        Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBlock Text="{Binding FoldersHint}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <ListBox ItemsSource="{Binding Folders}"
+                         SelectedItem="{Binding SelectedFolder, Mode=TwoWay}"
+                         Style="{DynamicResource FormListStyle}"
+                         Margin="0,10,0,0"
+                         AutomationProperties.Name="{x:Static cleanup:CleanupText.AccessDirectories}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Margin="0,0,0,4">
+                                <TextBlock Text="{Binding Path}"
+                                           TextTrimming="CharacterEllipsis"
+                                           ToolTip="{Binding Path}"
+                                           FontFamily="{DynamicResource AppFontFamilyMono}" />
+                                <TextBlock Text="{Binding Summary}"
+                                           FontSize="{DynamicResource AppFontSizeSmall}"
+                                           Foreground="{DynamicResource ShellMutedBrush}" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static cleanup:CleanupText.ButtonClean}"
+                            Command="{Binding CleanCommand}"
+                            Padding="18,6" />
+                    <Button Content="{x:Static text:FormText.Cancel}"
+                            Command="{Binding CleanCancelCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                    <Button Content="{x:Static cleanup:CleanupText.ButtonOpenDirectory}"
+                            Command="{Binding OpenFolderCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                </StackPanel>
+
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

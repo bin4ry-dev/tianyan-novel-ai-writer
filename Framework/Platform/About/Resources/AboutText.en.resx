@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="SectionMachine" xml:space="preserve">
+    <value>This computer</value>
+  </data>
+  <data name="AccessEntries" xml:space="preserve">
+    <value>System information list</value>
+  </data>
+  <data name="ButtonCopyDiagnostics" xml:space="preserve">
+    <value>Copy diagnostics</value>
+  </data>
+  <data name="ButtonOpenDataDirectory" xml:space="preserve">
+    <value>Open data folder</value>
+  </data>
+  <data name="ButtonOpenLogDirectory" xml:space="preserve">
+    <value>Open log folder</value>
+  </data>
+  <data name="SectionPackages" xml:space="preserve">
+    <value>Third-party components</value>
+  </data>
+  <data name="HintPackages" xml:space="preserve">
+    <value>The components below ship with this program; their licenses require keeping the copyright notices.</value>
+  </data>
+  <data name="AccessPackages" xml:space="preserve">
+    <value>Third-party component list</value>
+  </data>
+  <data name="LabelVersion" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="LabelBuildTime" xml:space="preserve">
+    <value>Build time</value>
+  </data>
+  <data name="LabelMode" xml:space="preserve">
+    <value>Run mode</value>
+  </data>
+  <data name="LabelDataRoot" xml:space="preserve">
+    <value>Data folder</value>
+  </data>
+  <data name="LabelLogRoot" xml:space="preserve">
+    <value>Log folder</value>
+  </data>
+  <data name="LabelRuntime" xml:space="preserve">
+    <value>Runtime</value>
+  </data>
+  <data name="LabelOperatingSystem" xml:space="preserve">
+    <value>Operating system</value>
+  </data>
+  <data name="LabelArchitecture" xml:space="preserve">
+    <value>Processor architecture</value>
+  </data>
+  <data name="ModePortable" xml:space="preserve">
+    <value>Portable</value>
+  </data>
+  <data name="ModeInstalled" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="UnknownBuildTime" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="StatusCopied" xml:space="preserve">
+    <value>Diagnostics copied to the clipboard</value>
+  </data>
+  <data name="StatusCopyFailed" xml:space="preserve">
+    <value>Copy failed. Another program may be holding the clipboard.</value>
+  </data>
+  <data name="PurposeDependencyInjection" xml:space="preserve">
+    <value>Dependency injection container</value>
+  </data>
+  <data name="PurposeLoggingAbstractions" xml:space="preserve">
+    <value>Logging abstractions</value>
+  </data>
+  <data name="PurposeMvvm" xml:space="preserve">
+    <value>MVVM source generation</value>
+  </data>
+  <data name="PurposeToast" xml:space="preserve">
+    <value>In-app notifications</value>
+  </data>
+  <data name="PurposeTray" xml:space="preserve">
+    <value>System tray and balloons</value>
+  </data>
+  <data name="PurposeDragDrop" xml:space="preserve">
+    <value>Tree drag and drop</value>
+  </data>
+  <data name="PurposeSerilog" xml:space="preserve">
+    <value>Logging implementation</value>
+  </data>
+  <data name="PurposeSerilogBridge" xml:space="preserve">
+    <value>Logging abstraction bridge</value>
+  </data>
+  <data name="PurposeSerilogFile" xml:space="preserve">
+    <value>Log file sink</value>
+  </data>
+  <data name="PurposeSerilogAsync" xml:space="preserve">
+    <value>Background asynchronous log writing</value>
+  </data>
+  <data name="PurposeSerilogConsole" xml:space="preserve">
+    <value>Console output while debugging</value>
+  </data>
+  <data name="PurposeAiMiddleware" xml:space="preserve">
+    <value>AI client middleware: function calling, logging, concurrency</value>
+  </data>
+  <data name="PurposeAiOpenAI" xml:space="preserve">
+    <value>Bridge between the OpenAI protocol and the official abstractions</value>
+  </data>
+  <data name="PurposeOpenAI" xml:space="preserve">
+    <value>Official OpenAI SDK, only used inside contract implementations</value>
+  </data>
+  <data name="PurposeAnthropic" xml:space="preserve">
+    <value>Official Anthropic SDK, only used inside contract implementations</value>
+  </data>
+  <data name="PurposeGemini" xml:space="preserve">
+    <value>Official Google SDK, only used inside contract implementations</value>
+  </data>
+  <data name="PurposeAgents" xml:space="preserve">
+    <value>Agent assembly: main agent and sub agents</value>
+  </data>
+  <data name="PurposeWorkflows" xml:space="preserve">
+    <value>Agent graph orchestration and human-in-the-loop</value>
+  </data>
+  <data name="PurposeRateLimiting" xml:space="preserve">
+    <value>Concurrency cap so provider rate limits are not hit</value>
+  </data>
+  <data name="PurposeSqlite" xml:space="preserve">
+    <value>Database for call statistics, stored only in the Data zone</value>
+  </data>
+  <data name="PurposeOnnxRuntime" xml:space="preserve">
+    <value>Runs the bundled embedding model locally, with no network access</value>
+  </data>
+  <data name="PurposeTokenizers" xml:space="preserve">
+    <value>Tokeniser for the embedding model</value>
+  </data>
+  <data name="PurposeHtmlParsing" xml:space="preserve">
+    <value>Parses web page HTML when fetching source for analysis</value>
+  </data>
+  <data name="PurposeReadability" xml:space="preserve">
+    <value>Extracts main article text (Readability) when web_fetch fetches a page</value>
+  </data>
+  <data name="HintData" xml:space="preserve">
+    <value>Bundled model capability data comes from models.dev (MIT). It is fetched at generation time, shipped with the app, and never fetched at runtime.</value>
+  </data>
+  <data name="StatusOpenDataDirectoryFailed" xml:space="preserve">
+    <value>Cannot open the data folder {0}</value>
+  </data>
+  <data name="StatusOpenLogDirectoryFailed" xml:space="preserve">
+    <value>Cannot open the log folder {0}</value>
+  </data>
+  <data name="PurposeMarkdown" xml:space="preserve">
+    <value>Markdown rendering</value>
+  </data>
+  <data name="PurposeVirtualText" xml:space="preserve">
+    <value>Viewport-based rendering for long text</value>
+  </data>
+</root>

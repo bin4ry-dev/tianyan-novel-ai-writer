@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>Logs</value>
+  </data>
+  <data name="SectionRetention" xml:space="preserve">
+    <value>Recording and retention</value>
+  </data>
+  <data name="FieldLevel" xml:space="preserve">
+    <value>Log level</value>
+  </data>
+  <data name="AccessLevel" xml:space="preserve">
+    <value>Log level selector</value>
+  </data>
+  <data name="FieldRetainedDays" xml:space="preserve">
+    <value>Days to keep</value>
+  </data>
+  <data name="FieldFileLimit" xml:space="preserve">
+    <value>Per-file limit (MB)</value>
+  </data>
+  <data name="AccessFileLimit" xml:space="preserve">
+    <value>Per-file limit</value>
+  </data>
+  <data name="FieldTotalLimit" xml:space="preserve">
+    <value>Total limit (MB)</value>
+  </data>
+  <data name="AccessTotalLimit" xml:space="preserve">
+    <value>Total limit</value>
+  </data>
+  <data name="ButtonVerbose" xml:space="preserve">
+    <value>Verbose for now</value>
+  </data>
+  <data name="SectionModules" xml:space="preserve">
+    <value>Per-module levels</value>
+  </data>
+  <data name="HintRecording" xml:space="preserve">
+    <value>Every level omits dynamic text, addresses, keys, accounts, manuscript content and exception messages. Only fixed events, controlled states, measurements and stacks without file paths are retained. The asynchronous queue holds at most 512 events. Routine, warning and error events are limited to 20, 10 and 10 per second; excess events are dropped and summarized without blocking operations. Each log event is limited to 3000 characters. Retention can be set from 1 to 30 days, with at most 20 MB per file and 200 MB in total; the oldest logs are removed when any limit is reached. Each crash report is at most 16 KB, and at most 20 reports are kept. Buffers flush about every 2 seconds and drain on normal shutdown. Forced termination or power loss may lose the final records.</value>
+  </data>
+  <data name="HintModules" xml:space="preserve">
+    <value>Set a level for a namespace prefix. Anything not listed uses the global level. Takes effect after saving and restarting.</value>
+  </data>
+  <data name="FieldPrefix" xml:space="preserve">
+    <value>Namespace prefix</value>
+  </data>
+  <data name="FieldModuleLevel" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="AccessModuleLevel" xml:space="preserve">
+    <value>Module level</value>
+  </data>
+  <data name="ButtonAddModule" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="AccessAddModule" xml:space="preserve">
+    <value>Add a module level</value>
+  </data>
+  <data name="AccessModuleList" xml:space="preserve">
+    <value>Module level list</value>
+  </data>
+  <data name="ButtonRemoveModule" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="AccessRemoveModule" xml:space="preserve">
+    <value>Remove this module level</value>
+  </data>
+  <data name="SectionFiles" xml:space="preserve">
+    <value>Log files</value>
+  </data>
+  <data name="ButtonOpenDirectory" xml:space="preserve">
+    <value>Open log folder</value>
+  </data>
+  <data name="ButtonRefresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="ButtonClearFiles" xml:space="preserve">
+    <value>Clean up logs</value>
+  </data>
+  <data name="ButtonCancelClear" xml:space="preserve">
+    <value>Cancel cleanup</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>Recent log</value>
+  </data>
+  <data name="SectionCrash" xml:space="preserve">
+    <value>Crash prompt</value>
+  </data>
+  <data name="CheckCrashPrompt" xml:space="preserve">
+    <value>Show a prompt when the app crashes</value>
+  </data>
+  <data name="HintCrash" xml:space="preserve">
+    <value>Crash reports are always written to the folder below; this option only decides whether a dialog appears. At most 20 reports are kept, and the oldest are removed after that.</value>
+  </data>
+  <data name="ButtonOpenCrashDirectory" xml:space="preserve">
+    <value>Open crash report folder</value>
+  </data>
+  <data name="ButtonClearCrashes" xml:space="preserve">
+    <value>Clear crash reports</value>
+  </data>
+  <data name="ButtonCopyLatestCrash" xml:space="preserve">
+    <value>Copy the latest one</value>
+  </data>
+  <data name="AccessCrashList" xml:space="preserve">
+    <value>Crash report list</value>
+  </data>
+  <data name="NoCrashes" xml:space="preserve">
+    <value>No crash reports yet</value>
+  </data>
+  <data name="CrashPending" xml:space="preserve">
+    <value>Counting crash reports…</value>
+  </data>
+  <data name="CrashOriginDispatcher" xml:space="preserve">
+    <value>UI thread</value>
+  </data>
+  <data name="CrashOriginBackground" xml:space="preserve">
+    <value>Background thread</value>
+  </data>
+  <data name="CrashPromptTitle" xml:space="preserve">
+    <value>The app hit a problem it cannot continue from</value>
+  </data>
+  <data name="CrashPromptConfirm" xml:space="preserve">
+    <value>Copy details and open folder</value>
+  </data>
+  <data name="StatusCrashCopied" xml:space="preserve">
+    <value>Latest crash report copied</value>
+  </data>
+  <data name="StatusCrashCopyFailed" xml:space="preserve">
+    <value>Copy failed. Open the crash report folder manually.</value>
+  </data>
+  <data name="StatusOpenCrashDirectoryFailed" xml:space="preserve">
+    <value>Cannot open the crash report folder. Open the path above manually.</value>
+  </data>
+  <data name="AccessPreview" xml:space="preserve">
+    <value>Recent log contents</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>Shows the tail of the newest log file, readable even while it is being written</value>
+  </data>
+  <data name="PendingSummary" xml:space="preserve">
+    <value>Counting log files…</value>
+  </data>
+  <data name="NoFiles" xml:space="preserve">
+    <value>No log files yet</value>
+  </data>
+  <data name="LevelVerbose" xml:space="preserve">
+    <value>Verbose</value>
+  </data>
+  <data name="LevelDebug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="LevelInformation" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="LevelWarning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="LevelError" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="LevelFatal" xml:space="preserve">
+    <value>Fatal</value>
+  </data>
+  <data name="ValidationRetainedDays" xml:space="preserve">
+    <value>Days to keep must be between 1 and 30</value>
+  </data>
+  <data name="ValidationFileLimit" xml:space="preserve">
+    <value>Per-file limit must be between 1 and 20 MB</value>
+  </data>
+  <data name="ValidationTotalLimit" xml:space="preserve">
+    <value>Total limit must cover the per-file limit and cannot exceed 200 MB</value>
+  </data>
+  <data name="StatusLevelApplied" xml:space="preserve">
+    <value>Level applied right away</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>Saved. The level applies right away; retention and module levels apply after a restart.</value>
+  </data>
+  <data name="StatusVerboseOn" xml:space="preserve"><value>Verbose logging is on for now. It increases log volume and may slow streaming. It is not saved and reverts on restart or when the level changes.</value></data>
+  <data name="StatusVerboseOff" xml:space="preserve">
+    <value>Back to the selected level</value>
+  </data>
+  <data name="StatusModuleAdded" xml:space="preserve">
+    <value>Module level added. Save and restart to apply.</value>
+  </data>
+  <data name="StatusModuleRemoved" xml:space="preserve">
+    <value>Module level removed. Save and restart to apply.</value>
+  </data>
+  <data name="StatusRefreshed" xml:space="preserve">
+    <value>Refreshed</value>
+  </data>
+  <data name="StatusOpenDirectoryFailed" xml:space="preserve">
+    <value>Cannot open the log folder. Please open the path above manually.</value>
+  </data>
+  <data name="StatusNothingCleared" xml:space="preserve">
+    <value>Nothing to delete. The file being written is always skipped.</value>
+  </data>
+  <data name="StatusClearCanceled" xml:space="preserve">
+    <value>Cleanup canceled. Files deleted before cancelling are not restored.</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>Log settings saved</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>The level applies right away, retention after a restart</value>
+  </data>
+  <data name="NotifyClearedTitle" xml:space="preserve">
+    <value>Log cleanup finished</value>
+  </data>
+  <data name="NotifyNothingCleared" xml:space="preserve">
+    <value>Nothing to delete</value>
+  </data>
+  <data name="NotifyCanceledTitle" xml:space="preserve">
+    <value>Cleanup canceled</value>
+  </data>
+  <data name="NotifyCanceledMessage" xml:space="preserve">
+    <value>Files deleted before cancelling are not restored</value>
+  </data>
+  <data name="FileSummary" xml:space="preserve">
+    <value>{0} files, {1:F2} MB in total</value>
+  </data>
+  <data name="StatusCleared" xml:space="preserve">
+    <value>Deleted {0} log files, the file being written was skipped</value>
+  </data>
+  <data name="NotifyClearedMessage" xml:space="preserve">
+    <value>Deleted {0} files. Click here to open the log folder.</value>
+  </data>
+  <data name="CrashSummary" xml:space="preserve">
+    <value>{0} crash reports</value>
+  </data>
+  <data name="CrashEntry" xml:space="preserve">
+    <value>{0}　{1}</value>
+  </data>
+  <data name="CrashPromptMessage" xml:space="preserve">
+    <value>Crash details were written to:
+{0}
+
+Choosing “Copy details and open folder” copies this report to the clipboard and opens the folder holding it.</value>
+  </data>
+  <data name="CrashReportHeader" xml:space="preserve">
+    <value>{0} crash report
+Time: {1}
+Version: {2}
+Origin: {3}
+Runtime: {4}
+System: {5}</value>
+  </data>
+  <data name="StatusCrashesCleared" xml:space="preserve">
+    <value>Deleted {0} crash reports</value>
+  </data>
+</root>

@@ -1,0 +1,16 @@
+{
+  "ModelKey": "Dmeta-embedding-zh-small-int8",
+  "Dimension": 768,
+  "Stored": 0,
+  "MaxTokens": 1024,
+  "Pooling": "Cls",
+  "Normalize": true,
+  "LowerCase": false,
+  "QueryPrefix": "",
+  "PassagePrefix": "",
+  "Model": "model.onnx",
+  "Vocabulary": "vocab.txt",
+  "Batch": 8,
+  "Threads": 6,
+  "IdleMinutes": 10
+}

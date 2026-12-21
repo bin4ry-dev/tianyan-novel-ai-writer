@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>重置与清理</value>
+  </data>
+  <data name="SectionReset" xml:space="preserve">
+    <value>重置范围</value>
+  </data>
+  <data name="SectionCleanup" xml:space="preserve">
+    <value>清理范围</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="CheckSelected" xml:space="preserve">
+    <value>选中</value>
+  </data>
+  <data name="FieldBulk" xml:space="preserve">
+    <value>批量</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>路径</value>
+  </data>
+  <data name="FieldDetail" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="FieldChildren" xml:space="preserve">
+    <value>包含内容</value>
+  </data>
+  <data name="AccessScopes" xml:space="preserve">
+    <value>范围列表</value>
+  </data>
+  <data name="ButtonSelectAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="ButtonSelectNone" xml:space="preserve">
+    <value>全不选</value>
+  </data>
+  <data name="ButtonReset" xml:space="preserve">
+    <value>重置所选</value>
+  </data>
+  <data name="ButtonClean" xml:space="preserve">
+    <value>清理所选</value>
+  </data>
+  <data name="ButtonToCleanup" xml:space="preserve">
+    <value>切换到清理</value>
+  </data>
+  <data name="ButtonToReset" xml:space="preserve">
+    <value>切换到重置</value>
+  </data>
+  <data name="ButtonRestart" xml:space="preserve">
+    <value>立即重启</value>
+  </data>
+  <data name="StatusEmptyPreview" xml:space="preserve">
+    <value>选择上方的条目查看路径与说明</value>
+  </data>
+  <data name="HintScopes" xml:space="preserve">
+    <value>重置范围里勾选要恢复出厂的业务设置，重置即写盘并立即生效，与各页面上那个「恢复默认」按钮同一套默认值。作品、备份还原点、日志、崩溃报告一律不动。这一步不能撤销。</value>
+  </data>
+  <data name="HintCleanup" xml:space="preserve">
+    <value>可清理通用层数据、业务数据、服务实现数据和日志。所选区域的设置、自建内容与历史记录会被永久删除。作品、章节和对话不在清理范围内。要删除作品，请在作品管理中操作。</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>点击上方任意一条，下方会显示它对应的磁盘路径与清理说明；清理范围还会列出该区域当前包含的子目录与文件，便于确认要删的是什么。</value>
+  </data>
+  <data name="HintRestart" xml:space="preserve">
+    <value>清理整片数据后建议立即重启，让各业务从干净状态重新加载；语言与区域格式重启后才完全生效，其余各项立即生效。</value>
+  </data>
+  <data name="ConfirmTitle" xml:space="preserve">
+    <value>确认重置</value>
+  </data>
+  <data name="ConfirmButton" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="PurgeTitle" xml:space="preserve">
+    <value>确认彻底清理</value>
+  </data>
+  <data name="PurgeButton" xml:space="preserve">
+    <value>彻底清理</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>已取消，取消前处理的项不会退回</value>
+  </data>
+  <data name="StatusRestartFailed" xml:space="preserve">
+    <value>重启不可用，请手动关掉再打开</value>
+  </data>
+  <data name="NotifyTitle" xml:space="preserve">
+    <value>设置已重置</value>
+  </data>
+  <data name="PurgeNotifyTitle" xml:space="preserve">
+    <value>数据已清理</value>
+  </data>
+  <data name="AreaFramework" xml:space="preserve">
+    <value>通用层数据</value>
+  </data>
+  <data name="AreaModules" xml:space="preserve">
+    <value>业务数据</value>
+  </data>
+  <data name="AreaServices" xml:space="preserve">
+    <value>服务实现数据</value>
+  </data>
+  <data name="AreaLog" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="DetailReset" xml:space="preserve">
+    <value>把该业务的设置恢复为默认值，写盘即生效。作品、备份还原点与日志不受影响，这一步不能撤销。</value>
+  </data>
+  <data name="DetailFramework" xml:space="preserve">
+    <value>外观、常规、数据、平台等通用层各业务在 Storage\Framework 下的设置、数据与缓存，清理后这些业务回到首次运行的状态。</value>
+  </data>
+  <data name="DetailModules" xml:space="preserve">
+    <value>模型、提示词、技能包、作品等业务在 Storage\Modules 下的设置、用量与历史，清理后这些业务的自建内容一并删除。</value>
+  </data>
+  <data name="DetailServices" xml:space="preserve">
+    <value>Storage\Services 下由服务实现落下的运行时数据，清理后下次运行会自动重建。</value>
+  </data>
+  <data name="DetailLog" xml:space="preserve">
+    <value>Storage\Log 下的运行日志文件，删除不影响功能；当前正在写入的当天日志可能删不掉，会自动跳过。</value>
+  </data>
+  <data name="ConfirmMessage" xml:space="preserve">
+    <value>将把所选的 {0} 项设置重置为默认值并立即生效。
+
+作品内容、备份还原点、日志与崩溃报告不受影响，但这一步不能撤销。</value>
+  </data>
+  <data name="PurgeMessage" xml:space="preserve">
+    <value>将永久删除所选 {0} 个区域下的全部数据。作品、章节和对话会保留。确定要继续吗？</value>
+  </data>
+  <data name="StatusReset" xml:space="preserve">
+    <value>已重置 {0} 项设置</value>
+  </data>
+  <data name="StatusResetWithFailures" xml:space="preserve">
+    <value>已重置 {0} 项，{1} 项失败，失败原因见日志</value>
+  </data>
+  <data name="NotifyMessage" xml:space="preserve">
+    <value>{0} 项设置已回到默认值</value>
+  </data>
+  <data name="StatusPurging" xml:space="preserve">
+    <value>正在清理…{0}%</value>
+  </data>
+  <data name="StatusPurged" xml:space="preserve">
+    <value>已清空 {0} 个区域</value>
+  </data>
+  <data name="StatusPurgedWithSkips" xml:space="preserve">
+    <value>已清空 {0} 个区域，{1} 个条目被占用已跳过</value>
+  </data>
+  <data name="PurgeNotifyMessage" xml:space="preserve">
+    <value>{0} 个区域的数据已清空</value>
+  </data>
+</root>

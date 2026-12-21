@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="SectionAppearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="FieldPalette" xml:space="preserve">
+    <value>色板</value>
+  </data>
+  <data name="AccessPalette" xml:space="preserve">
+    <value>外观选择</value>
+  </data>
+  <data name="FieldPreview" xml:space="preserve">
+    <value>色板预览</value>
+  </data>
+  <data name="AccessPreview" xml:space="preserve">
+    <value>色板预览</value>
+  </data>
+  <data name="SectionCustom" xml:space="preserve">
+    <value>自定义色板</value>
+  </data>
+  <data name="FieldBase" xml:space="preserve">
+    <value>基底</value>
+  </data>
+  <data name="FieldAccent" xml:space="preserve">
+    <value>强调色</value>
+  </data>
+  <data name="AccessName" xml:space="preserve">
+    <value>色板名称</value>
+  </data>
+  <data name="AccessBase" xml:space="preserve">
+    <value>基底色板</value>
+  </data>
+  <data name="AccessAccent" xml:space="preserve">
+    <value>强调色</value>
+  </data>
+  <data name="ButtonAdd" xml:space="preserve">
+    <value>新增色板</value>
+  </data>
+  <data name="AccessList" xml:space="preserve">
+    <value>自定义色板列表</value>
+  </data>
+  <data name="ButtonRemove" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="AccessRemove" xml:space="preserve">
+    <value>删除色板</value>
+  </data>
+  <data name="ValidationNameEmpty" xml:space="preserve">
+    <value>色板名称不能为空</value>
+  </data>
+  <data name="ValidationAccent" xml:space="preserve">
+    <value>强调色需要是 #RRGGBB 或 #AARRGGBB</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>主题已保存</value>
+  </data>
+  <data name="NotifyAddedTitle" xml:space="preserve">
+    <value>已新增色板</value>
+  </data>
+  <data name="NotifyRemovedTitle" xml:space="preserve">
+    <value>已删除色板</value>
+  </data>
+  <data name="SwatchAccent" xml:space="preserve">
+    <value>强调</value>
+  </data>
+  <data name="SwatchContent" xml:space="preserve">
+    <value>内容区</value>
+  </data>
+  <data name="SwatchChrome" xml:space="preserve">
+    <value>外壳</value>
+  </data>
+  <data name="SwatchForeground" xml:space="preserve">
+    <value>正文</value>
+  </data>
+  <data name="SwatchWarn" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="SwatchOk" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="PaletteLight" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="PaletteDark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="PaletteSepia" xml:space="preserve">
+    <value>护眼</value>
+  </data>
+  <data name="PaletteViolet" xml:space="preserve">
+    <value>紫罗兰</value>
+  </data>
+  <data name="PaletteWarmOrange" xml:space="preserve">
+    <value>暖阳橙</value>
+  </data>
+  <data name="EffectiveDescription" xml:space="preserve">
+    <value>当前实际为{0}</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>下次启动沿用「{0}」</value>
+  </data>
+  <data name="StatusAdded" xml:space="preserve">
+    <value>已新增色板「{0}」并立即应用</value>
+  </data>
+  <data name="NotifyAddedMessage" xml:space="preserve">
+    <value>「{0}」已立即应用</value>
+  </data>
+  <data name="StatusRemoved" xml:space="preserve">
+    <value>已删除色板「{0}」</value>
+  </data>
+  <data name="NotifyRemovedMessage" xml:space="preserve">
+    <value>「{0}」已移除，无法撤销</value>
+  </data>
+</root>

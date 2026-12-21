@@ -1,0 +1,80 @@
+<UserControl x:Class="TY.Framework.Platform.About.AboutPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:about="clr-namespace:TY.Framework.Platform.About">
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static about:AboutText.SectionMachine}" IconKey="{x:Static icons:IconKeys.About}" Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ListBox Margin="0,10,0,0" ItemsSource="{Binding Entries}"
+                         Style="{DynamicResource FormListStyle}"
+                         AutomationProperties.Name="{x:Static about:AboutText.AccessEntries}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="150,*">
+                                <TextBlock Grid.Column="0"
+                                           Text="{Binding Label}"
+                                           Foreground="{DynamicResource ShellMutedBrush}" />
+                                <TextBlock Grid.Column="1"
+                                           Text="{Binding Value}"
+                                           TextTrimming="CharacterEllipsis"
+                                           ToolTip="{Binding Value}"
+                                           FontFamily="{DynamicResource AppFontFamilyMono}" />
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static about:AboutText.ButtonCopyDiagnostics}"
+                            Command="{Binding CopyDiagnosticsCommand}"
+                            Padding="18,6" />
+                    <Button Content="{x:Static about:AboutText.ButtonOpenDataDirectory}"
+                            Command="{Binding OpenDataDirectoryCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                    <Button Content="{x:Static about:AboutText.ButtonOpenLogDirectory}"
+                            Command="{Binding OpenLogDirectoryCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                </StackPanel>
+
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static about:AboutText.SectionPackages}" IconKey="{x:Static icons:IconKeys.Config}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ListBox Margin="0,10,0,0" ItemsSource="{Binding Packages}"
+                         Style="{DynamicResource FormListStyle}"
+                         AutomationProperties.Name="{x:Static about:AboutText.AccessPackages}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="*,70,100">
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="{Binding Name}" FontFamily="{DynamicResource AppFontFamilyMono}" />
+                                    <TextBlock Text="{Binding Purpose}"
+                                               FontSize="{DynamicResource AppFontSizeSmall}"
+                                               Foreground="{DynamicResource ShellMutedBrush}" />
+                                </StackPanel>
+                                <TextBlock Grid.Column="1"
+                                           Text="{Binding Version}"
+                                           VerticalAlignment="Center"
+                                           Foreground="{DynamicResource ShellMutedBrush}" />
+                                <TextBlock Grid.Column="2"
+                                           Text="{Binding License}"
+                                           VerticalAlignment="Center"
+                                           Foreground="{DynamicResource ShellMutedBrush}" />
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

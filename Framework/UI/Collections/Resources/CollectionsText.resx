@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="SearchClose" xml:space="preserve">
+    <value>关闭搜索</value>
+  </data>
+  <data name="PageSize" xml:space="preserve">
+    <value>每页</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>上一页</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>下一页</value>
+  </data>
+  <data name="ToggleLayout" xml:space="preserve">
+    <value>切换布局</value>
+  </data>
+  <data name="NoMatch" xml:space="preserve">
+    <value>没有匹配的条目</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>第 {0} / {1} 页，共 {2} 条</value>
+  </data>
+</root>

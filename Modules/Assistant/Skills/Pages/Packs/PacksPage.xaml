@@ -1,0 +1,135 @@
+<UserControl x:Class="TY.Modules.Assistant.Skills.PacksPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:collections="clr-namespace:TY.Framework.UI.Collections"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:skills="clr-namespace:TY.Modules.Assistant.Skills">
+    <ui:PageBody Fill="True">
+
+        <ui:FormSection Header="{Binding Packs.Title}"
+                        IconKey="{x:Static icons:IconKeys.Library}"
+                        Count="{Binding Packs.View.Total}"
+                        Status="{Binding Status}">
+            <Grid Style="{DynamicResource FormFieldsStyle}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="150" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static skills:SkillsText.FieldCategory}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding Packs.Categories}"
+                                  SelectedItem="{Binding Packs.SelectedCategory, Mode=TwoWay}"
+                                  DisplayMemberPath="Name"
+                                  AutomationProperties.Name="{x:Static skills:SkillsText.FieldCategory}" />
+                    </ui:FormField>
+
+                    <Button Grid.Column="1"
+                            Content="{Binding Packs.SwitchAction}"
+                            Command="{Binding SwitchCommand}"
+                            VerticalAlignment="Bottom"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+
+                    <ui:FormField Grid.Column="2"
+                                  Header="{x:Static collections:CollectionsText.Search}"
+                                  HorizontalContentAlignment="Stretch"
+                                  Margin="10,10,0,0">
+                        <TextBox Text="{Binding Packs.View.Filter, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 ui:PlaceholderHelper.Placeholder="{x:Static collections:CollectionsText.Search}"
+                                 AutomationProperties.Name="{x:Static collections:CollectionsText.Search}" />
+                    </ui:FormField>
+
+                    <Button Grid.Column="3"
+                            Content="{x:Static skills:SkillsText.ButtonDelete}"
+                            Command="{Binding DeleteCommand}"
+                            VerticalAlignment="Bottom"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                </Grid>
+
+                <collections:Pager Grid.Row="1"
+                                       Fill="True"
+                                       View="{Binding Packs.View}"
+                                       SelectedItem="{Binding Selected, Mode=TwoWay}"
+                                       ListName="{x:Static skills:SkillsText.AccessList}">
+                    <collections:Pager.ItemTemplate>
+                        <DataTemplate>
+                            <Grid HorizontalAlignment="Stretch">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <TextBlock Grid.Row="0"
+                                           Grid.Column="0"
+                                           Text="{Binding Title}"
+                                           Style="{DynamicResource PagerPrimaryTextStyle}" />
+
+                                <CheckBox Grid.Row="0"
+                                          Grid.Column="1"
+                                          Content="{x:Static skills:SkillsText.LabelEnabled}"
+                                          IsChecked="{Binding IsEnabled, Mode=TwoWay}"
+                                          IsEnabled="{Binding IsBuiltIn}"
+                                          Command="{Binding DataContext.ToggleCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                          CommandParameter="{Binding}" />
+
+                                <TextBlock Grid.Row="1"
+                                           Grid.Column="0"
+                                           Grid.ColumnSpan="2"
+                                           Text="{Binding Badges}">
+                                    <TextBlock.Style>
+                                        <Style TargetType="TextBlock">
+                                            <Setter Property="Margin" Value="0,3,0,0" />
+                                            <Setter Property="FontSize" Value="{DynamicResource AppFontSizeSmall}" />
+                                            <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+                                            <Setter Property="VerticalAlignment" Value="Center" />
+                                            <Setter Property="Foreground" Value="{DynamicResource ShellOkBrush}" />
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding IsBuiltIn}" Value="True">
+                                                    <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </TextBlock.Style>
+                                </TextBlock>
+                            </Grid>
+                        </DataTemplate>
+                    </collections:Pager.ItemTemplate>
+                </collections:Pager>
+
+                <TextBlock Grid.Row="1"
+                           Text="{Binding Packs.Hint}"
+                           Style="{DynamicResource PageHintTextStyle}"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center" />
+            </Grid>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static skills:SkillsText.SectionView}"
+                        IconKey="{x:Static icons:IconKeys.File}">
+            <TextBox Text="{Binding Preview, Mode=OneWay}"
+                     IsReadOnly="True"
+                     AcceptsReturn="True"
+                     TextWrapping="Wrap"
+                     VerticalScrollBarVisibility="Auto"
+                     FontFamily="{DynamicResource AppFontFamilyMono}"
+                     AutomationProperties.Name="{x:Static skills:SkillsText.SectionView}" />
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

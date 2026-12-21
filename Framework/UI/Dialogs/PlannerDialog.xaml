@@ -1,0 +1,164 @@
+﻿<Window x:Class="TY.Framework.UI.Dialogs.PlannerDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:text="clr-namespace:TY.Framework.UI.Text"
+        Width="460"
+        MaxHeight="600"
+        SizeToContent="Height"
+        ResizeMode="NoResize"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        Background="Transparent"
+        PreviewKeyDown="OnConfirmKey"
+        FontFamily="{DynamicResource AppFontFamily}"
+        FontSize="{DynamicResource AppFontSize}"
+        FontWeight="{DynamicResource AppFontWeight}">
+    <Border Background="{DynamicResource ShellPopupBrush}"
+            BorderBrush="{DynamicResource ShellGlassBorderBrush}"
+            BorderThickness="1"
+            CornerRadius="8"
+            SnapsToDevicePixels="True">
+        <Border.LayoutTransform>
+            <ScaleTransform ScaleX="{DynamicResource AppScale}" ScaleY="{DynamicResource AppScale}" />
+        </Border.LayoutTransform>
+
+        <Border Background="{DynamicResource ShellBackgroundGradientBrush}" CornerRadius="7">
+            <Grid RowDefinitions="Auto,*">
+                <Border Grid.Row="0"
+                        Background="Transparent"
+                        BorderBrush="{DynamicResource ShellChromeBorderBrush}"
+                        BorderThickness="0,0,0,1"
+                        Padding="16,6"
+                        MouseLeftButtonDown="OnDragArea">
+                    <TextBlock Text="{Binding Title}"
+                               FontSize="{DynamicResource AppFontSize}"
+                               FontWeight="SemiBold"
+                               TextWrapping="Wrap"
+                               Foreground="{DynamicResource ShellForegroundBrush}" />
+                </Border>
+
+                <Border Grid.Row="1"
+                        Background="{DynamicResource ShellContentGlassBrush}"
+                        CornerRadius="0,0,7,7">
+                    <Grid RowDefinitions="Auto,*,Auto">
+                        <Border Grid.Row="0" Padding="16,12,16,8">
+                            <Grid ColumnDefinitions="*,8,*">
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="{Binding ChoiceLabel}"
+                                               Foreground="{DynamicResource ShellForegroundBrush}" />
+                                    <ComboBox x:Name="ChoiceBox"
+                                              Margin="0,4,0,0"
+                                              MinHeight="28"
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="Key"
+                                              ItemsSource="{Binding Choices}"
+                                              SelectedValue="{Binding ChoiceKey}"
+                                              SelectionChanged="OnChoiceChanged" />
+                                </StackPanel>
+
+                                <StackPanel Grid.Column="2">
+                                    <TextBlock Text="{Binding Label}"
+                                               Foreground="{DynamicResource ShellForegroundBrush}" />
+                                    <TextBox x:Name="ValueBox"
+                                             Margin="0,4,0,0"
+                                             MinHeight="28"
+                                             MaxLength="8"
+                                             Text="{Binding Value, Mode=OneTime}"
+                                             TextChanged="OnValueChanged" />
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+
+                        <ScrollViewer Grid.Row="1"
+                                      Padding="16,0,16,0"
+                                      VerticalScrollBarVisibility="Auto">
+                            <ItemsControl x:Name="GroupList">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <StackPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Margin="0,0,0,8">
+                                            <TextBlock Text="{Binding Name}"
+                                                       FontWeight="SemiBold"
+                                                       Margin="0,0,0,4"
+                                                       Foreground="{DynamicResource ShellForegroundBrush}" />
+
+                                            <ItemsControl ItemsSource="{Binding Rows}">
+                                                <ItemsControl.ItemsPanel>
+                                                    <ItemsPanelTemplate>
+                                                        <StackPanel />
+                                                    </ItemsPanelTemplate>
+                                                </ItemsControl.ItemsPanel>
+
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate>
+                                                        <Grid Margin="0,0,0,4" ColumnDefinitions="*,8,72">
+                                                            <TextBlock Grid.Column="0"
+                                                                       VerticalAlignment="Center"
+                                                                       TextWrapping="Wrap"
+                                                                       Foreground="{DynamicResource ShellForegroundBrush}">
+                                                                <Run Text="{Binding Name}" />
+                                                                <Run Foreground="{DynamicResource ShellAccentBrush}"
+                                                                     Text="{Binding Summary, Mode=OneWay}" />
+                                                            </TextBlock>
+
+                                                            <TextBox Grid.Column="2"
+                                                                     MinHeight="28"
+                                                                     MaxLength="8"
+                                                                     Tag="{Binding}"
+                                                                     Text="{Binding Value, Mode=OneWay}"
+                                                                     IsEnabled="{Binding Editable}"
+                                                                     LostFocus="OnRowChanged" />
+                                                        </Grid>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+
+                        <Border Grid.Row="2" Padding="16,8,16,12">
+                            <StackPanel>
+                                <TextBlock x:Name="WarningText"
+                                           Margin="0,0,0,6"
+                                           TextWrapping="Wrap"
+                                           Foreground="{DynamicResource IconWarnBrush}" />
+
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                    <Button Content="{x:Static text:FormText.Cancel}"
+                                            IsCancel="True"
+                                            MinWidth="72"
+                                            Padding="12,4" />
+
+                                    <Button x:Name="StepButton"
+                                            Content="{Binding StepText}"
+                                            MinWidth="100"
+                                            Margin="8,0,0,0"
+                                            Padding="12,4"
+                                            Click="OnStep" />
+
+                                    <Button x:Name="PlanButton"
+                                            Content="{Binding PlanText}"
+                                            Style="{DynamicResource PrimaryButtonStyle}"
+                                            IsDefault="True"
+                                            MinWidth="100"
+                                            Margin="8,0,0,0"
+                                            Padding="12,4"
+                                            Click="OnPlan" />
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+    </Border>
+</Window>

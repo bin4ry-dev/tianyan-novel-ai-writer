@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>缓存清理</value>
+  </data>
+  <data name="SectionUsage" xml:space="preserve">
+    <value>可回收</value>
+  </data>
+  <data name="FieldUsage" xml:space="preserve">
+    <value>可回收空间</value>
+  </data>
+  <data name="HintUsage" xml:space="preserve">
+    <value>缓存是各处自己能重新生成的中间结果，清掉只会让下一次重新算一遍。设置、日志和作品都不在里面。</value>
+  </data>
+  <data name="ButtonMeasure" xml:space="preserve">
+    <value>重新统计</value>
+  </data>
+  <data name="UsageUnknown" xml:space="preserve">
+    <value>尚未统计</value>
+  </data>
+  <data name="UsageNone" xml:space="preserve">
+    <value>没有可回收的缓存</value>
+  </data>
+  <data name="SectionDirectories" xml:space="preserve">
+    <value>缓存目录</value>
+  </data>
+  <data name="AccessDirectories" xml:space="preserve">
+    <value>缓存目录列表</value>
+  </data>
+  <data name="HintDirectories" xml:space="preserve">
+    <value>下面这些目录里的内容会被清空，目录本身保留。</value>
+  </data>
+  <data name="HintSafety" xml:space="preserve">
+    <value>清理只认名为 Cache 的目录，不看文件名、扩展名和修改时间，作品目录不在范围内。</value>
+  </data>
+  <data name="DirectoryNone" xml:space="preserve">
+    <value>还没有任何缓存目录。等到有功能开始写缓存，它们会出现在这里。</value>
+  </data>
+  <data name="ButtonClean" xml:space="preserve">
+    <value>清理缓存</value>
+  </data>
+  <data name="ButtonOpenDirectory" xml:space="preserve">
+    <value>打开选中目录</value>
+  </data>
+  <data name="CleanTitle" xml:space="preserve">
+    <value>清理缓存？</value>
+  </data>
+  <data name="CleanMessage" xml:space="preserve">
+    <value>清掉之后各处会在下次需要时重新生成，设置、日志和作品都不受影响。</value>
+  </data>
+  <data name="CleanConfirm" xml:space="preserve">
+    <value>清理</value>
+  </data>
+  <data name="StatusMeasuring" xml:space="preserve">
+    <value>正在统计可回收空间…</value>
+  </data>
+  <data name="StatusMeasured" xml:space="preserve">
+    <value>统计完成</value>
+  </data>
+  <data name="StatusCleaning" xml:space="preserve">
+    <value>正在清理 {0}%</value>
+  </data>
+  <data name="StatusOpenDirectoryFailed" xml:space="preserve">
+    <value>打不开这个目录，请手动打开上面的路径</value>
+  </data>
+  <data name="FolderSummary" xml:space="preserve">
+    <value>{0}，{1} 个文件</value>
+  </data>
+  <data name="StatusNothingToClean" xml:space="preserve">
+    <value>没有可回收的缓存，不用清理</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>没能完成，原因见日志</value>
+  </data>
+  <data name="NotifyCleanedTitle" xml:space="preserve">
+    <value>缓存已清理</value>
+  </data>
+  <data name="SizeKilobytes" xml:space="preserve">
+    <value>{0:F1} KB</value>
+  </data>
+  <data name="SizeMegabytes" xml:space="preserve">
+    <value>{0:F1} MB</value>
+  </data>
+  <data name="UsageSummary" xml:space="preserve">
+    <value>{0}，共 {1} 个文件</value>
+  </data>
+  <data name="UsageSummaryWithSkips" xml:space="preserve">
+    <value>{0}，共 {1} 个文件；另有 {2} 个条目读不到，没算进去</value>
+  </data>
+  <data name="StatusCleaned" xml:space="preserve">
+    <value>已清理 {0} 个文件，释放 {1}</value>
+  </data>
+  <data name="StatusCleanedWithSkips" xml:space="preserve">
+    <value>已清理 {0} 个文件，释放 {1}；{2} 个条目被占用或没有权限，已跳过，稍后可以再清一次</value>
+  </data>
+  <data name="NotifyCleanedMessage" xml:space="preserve">
+    <value>释放了 {0}</value>
+  </data>
+</root>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DirectiveRecap" xml:space="preserve"><value>根据上一轮连续构建工具返回的执行结果，向作者汇报这一次计划的结果。用作者最近一句话所用的语言（不是这条说明的语言）：一两句话说清每一步做完多少；没做满或中途停下的说明原因；需要作者定的事直接问。这一轮不要再调用会落盘的工具。</value></data>
+  <data name="PlanCount" xml:space="preserve"><value>{0} ×{1}</value></data>
+  <data name="PlanRange" xml:space="preserve"><value>{0} 第 {1}–{2} 章</value></data>
+  <data name="PlanPreview" xml:space="preserve"><value>按顺序执行：{0}</value></data>
+  <data name="PlanProgress" xml:space="preserve"><value>{0} {1}/{2}</value></data>
+  <data name="ReportHeader" xml:space="preserve"><value>连续构建按计划执行的结果：</value></data>
+  <data name="ReportDone" xml:space="preserve"><value>第 {0} 步 {1}：完成，新产出 {2} 条。</value></data>
+  <data name="ReportPartial" xml:space="preserve"><value>第 {0} 步 {1}：要 {2} 条，新产出 {3} 条，没做满。</value></data>
+  <data name="ReportStopped" xml:space="preserve"><value>第 {0} 步 {1}：停在这一步，这一步新产出 {2} 条。</value></data>
+  <data name="ReportSkipped" xml:space="preserve"><value>第 {0} 步 {1}：没有执行。</value></data>
+  <data name="ReportPassed" xml:space="preserve"><value>范围里原本已写好的 {0} 章跳过了。</value></data>
+  <data name="ReportReason" xml:space="preserve"><value>原因：{0}</value></data>
+  <data name="ReportFinished" xml:space="preserve"><value>计划已全部执行完。用一两句话告诉作者每一步各产出了多少，不要逐条复述卡片；没做满的那一步按上面的原因说清楚。</value></data>
+  <data name="ReportHalted" xml:space="preserve"><value>计划在停下的那一步被拦住，后面的步骤没有执行。用作者的语言把原因转述给作者，需要作者定的直接问，然后收住这一轮；作者回话之前不要再调用会落盘的工具。</value></data>
+  <data name="ReportCancelled" xml:space="preserve"><value>作者中途停下了这份计划。已经做完的已经落盘，不要重做。</value></data>
+  <data name="SummaryPlanStep" xml:space="preserve"><value>第 {0} / {1} 步 · {2}</value></data>
+  <data name="SummaryPlanProgress" xml:space="preserve"><value>第 {0} / {1} 步</value></data>
+  <data name="SummaryPlanHalted" xml:space="preserve"><value>停在第 {0} / {1} 步</value></data>
+  <data name="SummaryPlanFinished" xml:space="preserve"><value>{0} 步全部做完</value></data>
+  <data name="SummaryPlanShort" xml:space="preserve"><value>{0} 步做完，{1} 步没做满</value></data>
+  <data name="MenuStopStep" xml:space="preserve"><value>停在这一步</value></data>
+  <data name="AccessPlanCard" xml:space="preserve"><value>计划进度</value></data>
+  <data name="SummaryPlanChip" xml:space="preserve"><value>计划</value></data>
+  <data name="SummaryPlanCount" xml:space="preserve"><value>{0}/{1}</value></data>
+  <data name="SummaryPlanCaption" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="MenuLocatePlan" xml:space="preserve"><value>定位到进度卡</value></data>
+  <data name="ScaleTitle" xml:space="preserve"><value>全书规模规划</value></data>
+  <data name="ScaleGenre" xml:space="preserve"><value>题材</value></data>
+  <data name="ScaleChapters" xml:space="preserve"><value>全书总章数</value></data>
+  <data name="ScaleConfirmPlan" xml:space="preserve"><value>确认并按计划生成</value></data>
+  <data name="ScaleConfirmStep" xml:space="preserve"><value>确认并逐个生成</value></data>
+  <data name="ScaleGroupFrame" xml:space="preserve"><value>框架</value></data>
+  <data name="ScaleGroupEntities" xml:space="preserve"><value>实体</value></data>
+  <data name="ScaleGroupDerived" xml:space="preserve"><value>大纲与卷章</value></data>
+  <data name="ScaleAction" xml:space="preserve"><value>全书规划</value></data>
+  <data name="ScaleActionPick" xml:space="preserve"><value>点击规划（用于规划全书规模）</value></data>
+  <data name="MenuScale" xml:space="preserve"><value>规模规划</value></data>
+  <data name="SummaryScaleRange" xml:space="preserve"><value>（推荐 {0}，建议范围 {1}～{2}）</value></data>
+  <data name="ScaleStageTotal" xml:space="preserve"><value>本阶段剧情总额</value></data>
+  <data name="SummaryScaleStage" xml:space="preserve"><value>（已分配 {0}，本阶段 {1} 章）</value></data>
+  <data name="NoticeScaleInfeasible" xml:space="preserve"><value>现在这组数装不下：{0} 处不够，合计差 {1}。调一下上面的条数再确认。</value></data>
+  <data name="NoticeScaleVeryLong" xml:space="preserve"><value>{0} 章属于超长篇，越往后越难收尾，确认前再想一下。</value></data>
+  <data name="NoticeScaleGenreMissing" xml:space="preserve"><value>请选择题材后再确认全书规模。</value></data>
+  <data name="NoticeScaleChaptersMissing" xml:space="preserve"><value>还没有全书总章数，请填写后再确认。</value></data>
+  <data name="NoticeScaleChaptersRange" xml:space="preserve"><value>全书总章数需要在 {0}～{1} 章之间。</value></data>
+  <data name="RequestScaleGeneration" xml:space="preserve"><value>请按我刚确认的全书规模和生成方式继续创作，已有内容保留，只补缺少的部分。章节和蓝图须一一对应。还缺必填创作信息时先问我，不要替我编参数。</value></data>
+  <data name="DirectiveScalePlanned" xml:space="preserve"><value>作者选了按计划生成，对话已经切到计划模式：把作者要的事排成一份计划一次交给连续构建工具。分卷、章节、蓝图的计划数量由系统读取已确认规模和已有内容，不能通过 count 另设总量。</value></data>
+  <data name="DirectiveScaleStepped" xml:space="preserve"><value>作者选了逐个生成，对话已经切到单步模式：每轮只调一个业务域，做完一步把结果告诉作者，再等作者说下一步。</value></data>
+  <data name="SummaryScaleSettled" xml:space="preserve"><value>规模已定：{0}，共 {1} 章 {2} 卷。后面各域要数量时都读这份规模表，不再逐次问你。</value></data>
+  <data name="NoticeScaleShortfall" xml:space="preserve"><value>{0} 现有 {1} 条，规模表建议 {2}～{3} 条。只是提醒，不拦着往下做。</value></data>
+  <data name="NoticeScaleRemindTitle" xml:space="preserve"><value>要补实体趁现在</value></data>
+  <data name="NoticeScaleRemind" xml:space="preserve"><value>接下来要生成剧情，剧情会按现在的世界观、角色、势力、地点来设计，现在补这些最省事。剧情生成之后仍然能补，但新实体只能被事后编进已有剧情，拿不到应有的篇幅。写剧情时发现缺人，填剧情的「待建角色」那一格，由系统建条目并连回参与方，不要手动回头加。这张卡不影响正在跑的任务，看完点掉就行。</value></data>  <data name="StatusScaleCancelled" xml:space="preserve"><value>作者没有确认规模规划，这一本按单步模式继续，不要再重试这个工具。要数量时照常问作者。</value></data>
+  <data name="ReportCarried" xml:space="preserve"><value>其中 {0} 条是上一次停下之前就做好的。</value></data>
+  <data name="ReportShort" xml:space="preserve"><value>这一步还差 {0} 条。</value></data>
+  <data name="ReportResumable" xml:space="preserve"><value>这份计划停下的位置已经记下：作者让你接着做时，调用连续构建并把 resume 填 true，不用再给 steps，系统会从停下的那一步按还差的条数接着做，已经做好的不会重做。停下是因为缺数量、全书章数或章号范围时，问清作者后照样把 resume 填 true，并在 steps 里只给停下的那一步、arguments 里只给补上的字段。不要把原来的 steps 原样再交一遍，那样会按原来的数量从头算，已经做好的会重复生成。作者要换一件别的事时，才把新的 steps 交出来并把 replace 填 true，已经做完的步骤不要再列，数量只填还差的。</value></data>
+  <data name="NoticePlanHeld" xml:space="preserve"><value>前置条件没满足，这一步没有调模型。</value></data>
+  <data name="DirectivePlanNothing" xml:space="preserve"><value>没有停在半路的计划可以接着做，之前的计划要么已经做完，要么已经换掉了。按作者这一句话重新排一份计划交出来。</value></data>
+  <data name="DirectivePlanPending" xml:space="preserve"><value>还有一份计划停在第 {0} 步没做完，剩下的是：{1}。这一次的新计划没有接。先问作者：是接着把这份做完（调用连续构建并把 resume 填 true；作者只是补上停下那一步缺的数量或范围时，steps 里只给那一步、arguments 里只给补上的字段），还是换成新的（把新的 steps 交出来并把 replace 填 true）。作者没说清之前不要自己选。</value></data>
+  <data name="DirectivePartlyFaulted" xml:space="preserve"><value>{0}这一步没有做完：要 {2} 条，已经做好并保存了 {1} 条，后面那一批调用中途出错：{3}。已经保存的不要重做；请把原因如实转告作者，按原因给出下一步（换模型、补备选、检查网络或稍后重试），作者让接着做时只补还差的那几条，不要自己马上重试。</value></data>
+  <data name="StatusScaleConflict" xml:space="preserve"><value>规模未保存：新总数与已有卷章冲突、规模不可行或写入失败。已有编号和稿件保持不变。</value></data>
+  <data name="SummaryVolumesAutomatic" xml:space="preserve"><value> · 自动推导 {0} 卷</value></data>
+  <data name="SummaryVolumesSpecified" xml:space="preserve"><value> · 已指定 {0} 卷</value></data>
+  <data name="HintScaleNumbering" xml:space="preserve"><value>总章数与各卷区间由全书规模统一保存，全书规模只由作者填写，模型不代填。章节数与蓝图数始终等于总章数：改总章数、章节或蓝图任意一格，另外两格一起变；打包时每一章都要恰好有一份蓝图。每卷章数只是推荐值，作者填的总章数和卷数按原样保存。卷数填 0 时自动推导，填正整数时采用指定卷数，重新打开仍保留选择和其它手改过的条数。修改规模保留已有章号和所属卷，末卷未分配剧情且未占用的尾部允许缩减；新规模容纳不了已有内容或已确认剧情分配时拒绝保存。手工和 AI 共用空位，卷章蓝图按正式编号排序，不支持手工改序。旧数据不会自动改号，发现冲突需先核对。</value></data>
+  <data name="NoticePlotBudgetConflict" xml:space="preserve"><value>剧情阶段、类型数量或章节配额与已确认规模不符，或这份规模尚未确认新版剧情预算。请核对剧情并重新确认规模；已有条目和稿件保持不变。</value></data>
+  <data name="StatusPlotsFull" xml:space="preserve"><value>所选剧情额度已用完，本次没有新增。需要增加时请先调整全书规模。</value></data>
+  <data name="NoticeScaleBudget" xml:space="preserve"><value>{0}固定为 {1} 条，当前子类型合计 {2} 条。请在本阶段内调配，合计一致后才能确认。</value></data>
+</root>

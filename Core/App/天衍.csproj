@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NeutralLanguage>zh-Hans</NeutralLanguage>
+    <AssemblyName>天衍</AssemblyName>
+    <RootNamespace>TY</RootNamespace>
+    <BaseOutputPath>..\..\产物\</BaseOutputPath>
+    <Version>1.0.8</Version>
+    <Company>天衍</Company>
+    <CetCompat>false</CetCompat>
+    <ApplicationIcon>..\..\Framework\UI\Controls\Icons\App\app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <Import Project="..\Build\Build.props" />
+  <Import Project="..\Build\Dependencies.props" />
+  <Import Project="..\Build\Framework.props" />
+  <Import Project="..\Build\Services.props" />
+  <Import Project="..\Build\Modules.props" />
+
+  <ItemGroup>
+    <Compile Include="..\Bootstrap\**\*.cs"
+             Link="Core\Bootstrap\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\Properties\**\*.cs"
+             Link="Core\Properties\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="obj\**" />
+    <Compile Remove="bin\**" />
+    <None Remove="obj\**" />
+    <None Remove="bin\**" />
+  </ItemGroup>
+
+</Project>

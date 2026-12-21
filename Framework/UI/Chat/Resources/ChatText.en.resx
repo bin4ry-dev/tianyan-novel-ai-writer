@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Send" xml:space="preserve"><value>Send</value></data>
+  <data name="Conversations" xml:space="preserve"><value>Conversations</value></data>
+  <data name="Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Mode" xml:space="preserve"><value>Mode</value></data>
+  <data name="Model" xml:space="preserve"><value>Model</value></data>
+  <data name="ModelAuto" xml:space="preserve"><value>Auto</value></data>
+  <data name="ModelNone" xml:space="preserve"><value>No model enabled</value></data>
+  <data name="NoticeModelAuto" xml:space="preserve"><value>Automatically uses the first enabled model</value></data>
+  <data name="Approve" xml:space="preserve"><value>Approve</value></data>
+  <data name="Reject" xml:space="preserve"><value>Reject</value></data>
+  <data name="ApproveMore" xml:space="preserve"><value>More approval options</value></data>
+  <data name="ApproveCurrent" xml:space="preserve"><value>Approve this chat</value></data>
+  <data name="ApproveGlobal" xml:space="preserve"><value>Approve everything</value></data>
+  <data name="ApprovePermanent" xml:space="preserve"><value>Approve permanently</value></data>
+  <data name="Usage" xml:space="preserve"><value>Usage</value></data>
+  <data name="Quick" xml:space="preserve"><value>Quick settings</value></data>
+  <data name="QuickShared" xml:space="preserve"><value>Assign by purpose</value></data>
+  <data name="QuickModel" xml:space="preserve"><value>Model parameters</value></data>
+  <data name="Gates" xml:space="preserve"><value>Generation parameters</value></data>
+  <data name="Attach" xml:space="preserve"><value>Upload attachment</value></data>
+  <data name="AttachPick" xml:space="preserve"><value>Click to upload (a novel to split)</value></data>
+  <data name="GateProse" xml:space="preserve"><value>Prose gate</value></data>
+  <data name="GatePolish" xml:space="preserve"><value>Polish gate</value></data>
+  <data name="GateFloor" xml:space="preserve"><value>Floor %</value></data>
+  <data name="GateCeiling" xml:space="preserve"><value>Ceiling %</value></data>
+  <data name="GateWords" xml:space="preserve"><value>Word count check</value></data>
+  <data name="NoneGateTarget" xml:space="preserve"><value>Genre names no target</value></data>
+  <data name="SummaryGateProse" xml:space="preserve"><value>{0} → {1}~{2}</value></data>
+  <data name="SummaryGatePolish" xml:space="preserve"><value>Source {0}%~{1}%</value></data>
+  <data name="ValidationGateRange" xml:space="preserve"><value>Floor and ceiling take whole numbers from {0} to {1}</value></data>
+  <data name="ValidationGateOrder" xml:space="preserve"><value>The floor cannot exceed the ceiling</value></data>
+  <data name="StatusGateSaveFailed" xml:space="preserve"><value>Generation parameters could not be saved; the word count check keeps the last saved values</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="Primary" xml:space="preserve"><value>Primary</value></data>
+  <data name="Fallback" xml:space="preserve"><value>Fallback</value></data>
+  <data name="PurposeChat" xml:space="preserve"><value>Chat</value></data>
+  <data name="PurposeStructured" xml:space="preserve"><value>Structured</value></data>
+  <data name="PurposePolish" xml:space="preserve"><value>Polish</value></data>
+  <data name="RoleChatPrimary" xml:space="preserve"><value>Chat (primary)</value></data>
+  <data name="RoleChatFallback" xml:space="preserve"><value>Chat (fallback)</value></data>
+  <data name="RoleStructuredPrimary" xml:space="preserve"><value>Structured (primary)</value></data>
+  <data name="RoleStructuredFallback" xml:space="preserve"><value>Structured (fallback)</value></data>
+  <data name="RolePolishPrimary" xml:space="preserve"><value>Polish (primary)</value></data>
+  <data name="RolePolishFallback" xml:space="preserve"><value>Polish (fallback)</value></data>
+  <data name="Thinking" xml:space="preserve"><value>Thinking</value></data>
+  <data name="Effort" xml:space="preserve"><value>Reasoning effort</value></data>
+  <data name="Tier" xml:space="preserve"><value>Context tier</value></data>
+  <data name="Fast" xml:space="preserve"><value>Fast</value></data>
+  <data name="Default" xml:space="preserve"><value>Default</value></data>
+  <data name="SwitchOn" xml:space="preserve"><value>On</value></data>
+  <data name="SwitchOff" xml:space="preserve"><value>Off</value></data>
+  <data name="Unset" xml:space="preserve"><value>Not set</value></data>
+  <data name="FollowChat" xml:space="preserve"><value>Follow chat</value></data>
+  <data name="NoticeTuningRole" xml:space="preserve"><value>（editing '{0}'）</value></data>
+  <data name="SummaryModelTuned" xml:space="preserve"><value>Editing {0}</value></data>
+  <data name="SummaryModelNoThinking" xml:space="preserve"><value>{0} has no thinking control</value></data>
+  <data name="SummaryModelThinksAlways" xml:space="preserve"><value>{0} always thinks; it cannot be turned off</value></data>
+  <data name="ModeStep" xml:space="preserve"><value>Single step</value></data>
+  <data name="ModePlan" xml:space="preserve"><value>Plan</value></data>
+  <data name="Reasoning" xml:space="preserve"><value>Reasoning</value></data>
+  <data name="Me" xml:space="preserve"><value>Me</value></data>
+  <data name="Aide" xml:space="preserve"><value>天衍</value></data>
+  <data name="AccessMessages" xml:space="preserve"><value>Message list</value></data>
+  <data name="AccessPlanSteps" xml:space="preserve"><value>Plan steps</value></data>
+  <data name="StatusTodoPending" xml:space="preserve"><value>Not started</value></data>
+  <data name="StatusTodoRunning" xml:space="preserve"><value>In progress</value></data>
+  <data name="StatusTodoDone" xml:space="preserve"><value>Done</value></data>
+  <data name="StatusTodoPartial" xml:space="preserve"><value>Short of the goal</value></data>
+  <data name="StatusTodoStopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="StatusTodoSkipped" xml:space="preserve"><value>Not run</value></data>
+  <data name="AccessComposer" xml:space="preserve"><value>Message box</value></data>
+  <data name="AccessExpand" xml:space="preserve"><value>Expand or collapse</value></data>
+  <data name="AccessExpanded" xml:space="preserve"><value>Expanded, click to collapse</value></data>
+  <data name="AccessCollapsed" xml:space="preserve"><value>Collapsed, click to expand</value></data>
+  <data name="OpenEntry" xml:space="preserve"><value>Open in editor</value></data>
+  <data name="AccessCopy" xml:space="preserve"><value>Copy this message</value></data>
+  <data name="AccessDelete" xml:space="preserve"><value>Delete this message</value></data>
+  <data name="AccessReference" xml:space="preserve"><value>Reference entries</value></data>
+  <data name="AccessRemoveReference" xml:space="preserve"><value>Remove reference</value></data>
+  <data name="AccessRemoveAttachment" xml:space="preserve"><value>Remove attachment</value></data>
+  <data name="AccessResize" xml:space="preserve"><value>Drag to resize the message box</value></data>
+  <data name="Placeholder" xml:space="preserve"><value>Say something, or paste a passage</value></data>
+  <data name="NoticeApproval" xml:space="preserve"><value>Allow it to call &quot;{0}&quot;</value></data>
+  <data name="NoticeApproveCurrent" xml:space="preserve"><value>For this chat, it won't ask again before each tool call (except work handed to sub-agents). Switching chats or restarting restores per-call confirmation.</value></data>
+  <data name="NoticeApproveGlobal" xml:space="preserve"><value>For this chat, it won't ask before any tool call. Switching chats or restarting restores per-call confirmation.</value></data>
+  <data name="NoticeApprovePermanent" xml:space="preserve"><value>From now on, tool calls in every project are allowed without asking, and this stays in effect after a restart. To restore per-call confirmation, clear it under Data › Reset and cleanup.</value></data>
+  <data name="NoticeReferenceLimit" xml:space="preserve"><value>Up to {0} references at a time</value></data>
+  <data name="StatusEmpty" xml:space="preserve"><value>No messages yet. Say something to start.</value></data>
+  <data name="StatusCancelled" xml:space="preserve"><value>Stopped</value></data>
+  <data name="StatusRunning" xml:space="preserve"><value>Generating</value></data>
+  <data name="StatusThinking" xml:space="preserve"><value>Thinking…</value></data>
+  <data name="StatusFailed" xml:space="preserve"><value>Generation failed or timed out. Please try again.</value></data>
+  <data name="StatusRetrying" xml:space="preserve"><value>The service didn't respond; retrying automatically…</value></data>
+  <data name="StatusApproved" xml:space="preserve"><value>Approved, running now</value></data>
+  <data name="StatusRejected" xml:space="preserve"><value>Refused, nothing was written</value></data>
+  <data name="StatusCopyFailed" xml:space="preserve"><value>The clipboard was busy; this message was not copied</value></data>
+  <data name="SummaryCompacted" xml:space="preserve"><value>Earlier turns have been compacted</value></data>
+  <data name="SummaryTool" xml:space="preserve"><value>Called {0}</value></data>
+  <data name="Searched" xml:space="preserve"><value>Web search</value></data>
+  <data name="Thought" xml:space="preserve"><value>Thinking</value></data>
+  <data name="SummaryTimes" xml:space="preserve"><value>{0}x</value></data>
+  <data name="SummarySeconds" xml:space="preserve"><value>{0}s</value></data>
+  <data name="SummaryReasoned" xml:space="preserve"><value>Thought for {0}s</value></data>
+  <data name="SummaryWaited" xml:space="preserve"><value>Waited {0}s</value></data>
+  <data name="SummaryNotThought" xml:space="preserve"><value>No reasoning returned</value></data>
+  <data name="NoticeThoughtWithheld" xml:space="preserve"><value>This model reasons internally, but no reasoning came back this turn. On a simple request the model may not have spelled its reasoning out, or the endpoint may not pass it through; if this keeps happening, try another endpoint or adjust the thinking level in model settings.</value></data>
+  <data name="NoticeThoughtAbsent" xml:space="preserve"><value>This model has no thinking tier, so there is no reasoning for this turn.</value></data>
+  <data name="SummaryActed" xml:space="preserve"><value>{0} tool calls</value></data>
+  <data name="SummaryUsage" xml:space="preserve"><value>{0} used</value></data>
+  <data name="PreviousGroup" xml:space="preserve"><value>Previous group</value></data>
+  <data name="NextGroup" xml:space="preserve"><value>Next group</value></data>
+  <data name="SummaryEntryGroup" xml:space="preserve"><value>Group {0} of {1}</value></data>
+  <data name="AccessCopySelection" xml:space="preserve">
+    <value>Copy selected text</value>
+  </data>
+  <data name="AccessSelectAll" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+</root>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Backup and Restore</value>
+  </data>
+  <data name="SectionBackup" xml:space="preserve">
+    <value>Backup</value>
+  </data>
+  <data name="HintBackup" xml:space="preserve">
+    <value>Only your writing is backed up. Interface settings, logs and caches are left out. Conversations tied to a work will join once the works feature lands; the archive format already reserves room for them.</value>
+  </data>
+  <data name="FieldSources" xml:space="preserve">
+    <value>What is included</value>
+  </data>
+  <data name="AccessSources" xml:space="preserve">
+    <value>Backup content list</value>
+  </data>
+  <data name="ButtonBackup" xml:space="preserve">
+    <value>Back Up Now</value>
+  </data>
+  <data name="SourceProjects" xml:space="preserve">
+    <value>Works</value>
+  </data>
+  <data name="SectionPoints" xml:space="preserve">
+    <value>Restore Points</value>
+  </data>
+  <data name="HintPoints" xml:space="preserve">
+    <value>Pick a restore point before restoring. Restoring writes back the files held in the archive and leaves extra files alone; the current content is backed up automatically first.</value>
+  </data>
+  <data name="PointNone" xml:space="preserve">
+    <value>No restore points yet. Use Back Up Now above to create the first one.</value>
+  </data>
+  <data name="PointUnreadable" xml:space="preserve">
+    <value>No backup details in this file; it may not come from TianYan</value>
+  </data>
+  <data name="AccessPoints" xml:space="preserve">
+    <value>Restore point list</value>
+  </data>
+  <data name="ButtonRestore" xml:space="preserve">
+    <value>Restore Selected</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>Delete Selected</value>
+  </data>
+  <data name="ButtonOpenDirectory" xml:space="preserve">
+    <value>Open Backup Folder</value>
+  </data>
+  <data name="ButtonRefresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="SectionRetention" xml:space="preserve">
+    <value>Retention</value>
+  </data>
+  <data name="FieldRetainedCount" xml:space="preserve">
+    <value>Copies kept</value>
+  </data>
+  <data name="HintRetainedCount" xml:space="preserve">
+    <value>Once a backup finishes, restore points beyond this count are deleted oldest first. The one being restored is never deleted.</value>
+  </data>
+  <data name="AccessRetainedCount" xml:space="preserve">
+    <value>Copies kept</value>
+  </data>
+  <data name="RestoreTitle" xml:space="preserve">
+    <value>Restore your writing</value>
+  </data>
+  <data name="RestoreMessage" xml:space="preserve">
+    <value>Files in the archive overwrite existing files with the same name. The current content is backed up first, so this stays reversible.</value>
+  </data>
+  <data name="RestoreConfirm" xml:space="preserve">
+    <value>Start Restore</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Delete restore point</value>
+  </data>
+  <data name="DeleteMessage" xml:space="preserve">
+    <value>Whatever this restore point holds is gone for good. Files in your works folder are not touched.</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="StatusDeleted" xml:space="preserve">
+    <value>Restore point deleted</value>
+  </data>
+  <data name="StatusDeleteFailed" xml:space="preserve">
+    <value>Delete failed; another program may be holding the file</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>Canceled</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>The operation failed; see the log for details</value>
+  </data>
+  <data name="StatusNothingSelected" xml:space="preserve">
+    <value>Pick a restore point from the list first</value>
+  </data>
+  <data name="StatusUnreadable" xml:space="preserve">
+    <value>The backup details of this restore point cannot be read, so it cannot be restored</value>
+  </data>
+  <data name="StatusTooNew" xml:space="preserve">
+    <value>This archive was written by a newer version of TianYan and cannot be read here</value>
+  </data>
+  <data name="StatusOpenDirectoryFailed" xml:space="preserve">
+    <value>Could not open the backup folder</value>
+  </data>
+  <data name="NotifyBackedUpTitle" xml:space="preserve">
+    <value>Backup finished</value>
+  </data>
+  <data name="NotifyRestoredTitle" xml:space="preserve">
+    <value>Restore finished</value>
+  </data>
+  <data name="RetentionCount" xml:space="preserve">
+    <value>{0} copies</value>
+  </data>
+  <data name="SizeKilobytes" xml:space="preserve">
+    <value>{0:F1} KB</value>
+  </data>
+  <data name="SizeMegabytes" xml:space="preserve">
+    <value>{0:F1} MB</value>
+  </data>
+  <data name="PointSummary" xml:space="preserve">
+    <value>{0} files, archive {1}</value>
+  </data>
+  <data name="PointSummaryWithSkips" xml:space="preserve">
+    <value>{0} files, archive {1}, {2} skipped</value>
+  </data>
+  <data name="StatusBackingUp" xml:space="preserve">
+    <value>Backing up {0}%</value>
+  </data>
+  <data name="StatusRestoring" xml:space="preserve">
+    <value>Restoring {0}%</value>
+  </data>
+  <data name="StatusBackedUp" xml:space="preserve">
+    <value>Backup finished with {0} files</value>
+  </data>
+  <data name="StatusRestored" xml:space="preserve">
+    <value>Restore finished, {0} files written back</value>
+  </data>
+  <data name="StatusRestoredWithSkips" xml:space="preserve">
+    <value>Restore finished, {0} files written back, {1} entries skipped because they belong nowhere here</value>
+  </data>
+  <data name="NotifyBackedUpMessage" xml:space="preserve">
+    <value>{0} files went into a new restore point</value>
+  </data>
+  <data name="NotifyRestoredMessage" xml:space="preserve">
+    <value>{0} files written back</value>
+  </data>
+</root>

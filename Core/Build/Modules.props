@@ -1,0 +1,30 @@
+<Project>
+
+  <ItemGroup>
+    <Page Include="..\..\Modules\Works\**\*.xaml"
+          Link="Modules\Works\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Modules\Works\**\*.cs"
+             Link="Modules\Works\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\..\Modules\Assistant\**\*.xaml"
+          Link="Modules\Assistant\%(RecursiveDir)%(Filename)%(Extension)">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\..\Modules\Assistant\**\*.cs"
+             Link="Modules\Assistant\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\Modules\**\Resources\*.resx"
+                      Link="Modules\%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\Modules\**\Resources\**\*.json"
+                      Link="Modules\%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\Modules\**\Resources\**\*.txt"
+                      Link="Modules\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

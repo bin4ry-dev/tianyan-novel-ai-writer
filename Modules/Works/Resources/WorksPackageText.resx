@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionPackageDomains" xml:space="preserve"><value>参与编译的域</value></data>
+  <data name="SectionPreviewPick" xml:space="preserve"><value>选卷与选章</value></data>
+  <data name="SectionPreviewBudget" xml:space="preserve"><value>组装结果</value></data>
+  <data name="SectionPreviewInjection" xml:space="preserve"><value>注入内容</value></data>
+  <data name="SectionPreviewConstraints" xml:space="preserve"><value>约束</value></data>
+  <data name="SectionPreviewPlan" xml:space="preserve"><value>本章计划</value></data>
+  <data name="SectionPreviewSkeleton" xml:space="preserve"><value>变化骨架</value></data>
+  <data name="SectionPreviewReferences" xml:space="preserve"><value>引用清单</value></data>
+  <data name="SectionPreviewBackground" xml:space="preserve"><value>背景设定</value></data>
+  <data name="SectionPreviewMemory" xml:space="preserve"><value>前情</value></data>
+  <data name="SectionPreviewTask" xml:space="preserve"><value>本章任务</value></data>
+  <data name="SectionPreviewSystem" xml:space="preserve"><value>系统提示</value></data>
+  <data name="FieldPreviewVolume" xml:space="preserve"><value>卷</value></data>
+  <data name="FieldPreviewChapter" xml:space="preserve"><value>章</value></data>
+  <data name="FieldPreviewTier" xml:space="preserve"><value>落在哪一档</value></data>
+  <data name="FieldPreviewFitted" xml:space="preserve"><value>本章注入 / 这一次可用</value></data>
+  <data name="FieldPreviewChain" xml:space="preserve"><value>预算是怎么算出来的</value></data>
+  <data name="FieldPreviewRaw" xml:space="preserve"><value>看发给模型的原文</value></data>
+  <data name="NonePreviewGroup" xml:space="preserve"><value>这一段是空的</value></data>
+  <data name="NonePreviewChapter" xml:space="preserve"><value>先选一章</value></data>
+  <data name="SummaryPackageEntries" xml:space="preserve"><value>{0}条</value></data>
+  <data name="SummaryPreviewScale" xml:space="preserve"><value>产物里有 {0} 卷、{1} 章</value></data>
+  <data name="SummaryPreviewFitted" xml:space="preserve"><value>{0} / {1} token</value></data>
+  <data name="SummaryPreviewSection" xml:space="preserve"><value>{0} token</value></data>
+  <data name="SummaryPreviewDropped" xml:space="preserve"><value>未注入，原本 {0} token</value></data>
+  <data name="SummaryPreviewTrimmed" xml:space="preserve"><value>{0} token，裁前 {1}</value></data>
+  <data name="SummaryPreviewChain" xml:space="preserve"><value>上下文 {0} − 输出预留 {1} − 对话历史 {2}（最近 {3} 章） − 系统提示与请求 {4} − 安全余量 {5} = {6}</value></data>
+  <data name="SummaryPreviewShortChain" xml:space="preserve"><value>输入额度 {0} − 对话历史 {1}（最近 {2} 章） − 系统提示与请求 {3} − 安全余量 {4} = {5}</value></data>
+  <data name="SummaryPreviewUnknown" xml:space="preserve"><value>没有可用模型，预算不设限</value></data>
+  <data name="StatusPreviewFailed" xml:space="preserve"><value>组装没成功，这一章的内容取不出来，详情在日志里</value></data>
+  <data name="StatusPreviewReady" xml:space="preserve"><value>可以直接写</value></data>
+  <data name="StatusPreviewAsks" xml:space="preserve"><value>生成时会先问你一句</value></data>
+  <data name="StatusPreviewBlocked" xml:space="preserve"><value>这一章拦下不发</value></data>
+  <data name="StatusPreviewComposing" xml:space="preserve"><value>正在按生成时的算法组装…</value></data>
+  <data name="TierPreviewFull" xml:space="preserve"><value>完整</value></data>
+  <data name="TierPreviewLeanMemory" xml:space="preserve"><value>前情精简</value></data>
+  <data name="TierPreviewDigestMemory" xml:space="preserve"><value>前情只留章节摘要</value></data>
+  <data name="TierPreviewNoMemory" xml:space="preserve"><value>去掉前情</value></data>
+  <data name="TierPreviewLeanDesign" xml:space="preserve"><value>设定精简</value></data>
+  <data name="TierPreviewTrimmedDesign" xml:space="preserve"><value>设定减半</value></data>
+  <data name="TierPreviewBlocked" xml:space="preserve"><value>超预算拦下</value></data>
+  <data name="NoticePreviewDebt" xml:space="preserve"><value>写这一章之前会先补调一次模型，把 {0} 的变化重新申报一遍。</value></data>
+  <data name="HintPackage" xml:space="preserve"><value>打包把设计侧那几个域的条目编译成一份产物：角色外貌、世界观硬规则、地点特征三份全书共用的基准，加按卷分片、按章切片的内容层与章节蓝图。正文 agent 每写一章只读产物，不直接读条目，所以改完设定必须重新打一次包。</value></data>
+  <data name="HintPackageState" xml:space="preserve"><value>状态分三档：从没打过包时必须先打一次才能生成正文；已过期是说某个域的条目比产物新，产物还能用但可能不准；最新是说每个域都不比产物新。打过包之后这一行后面跟着那一次打包的时刻。状态下面那一行只在压根打不出产物时出现，分两种：整部书一条内容都没有，和设计域有内容但一章都还没铺。那不是某一类检查没过，是没有可编译的对象，所以它写在这里而不是进打包检查。生成正文之前系统会自己核一次，缺这一章直接拦住，只是过期会先问你一句。</value></data>
+  <data name="HintPackageDomains" xml:space="preserve"><value>这里只列内容真正进产物的那几个域。拆书是给你和 AI 看的手法笔记，不是这一本的设定，所以不编译进产物，不在这张清单上，改它也不会让产物过期。每张卡片给的是这个域现有多少条目、以及它现在相对产物是什么状态。</value></data>
+  <data name="HintPackageCheck" xml:space="preserve"><value>打包检查不用手动点：打开这一页时跑一遍，每次点打包时打包自己也先跑一遍，每张卡片是一类检查。查的是分卷、章节、蓝图三层的引用是否都指向真实条目，章挂在卷下、蓝图挂在章下是否成立，章号有没有重复、有没有落到分配给那一卷的范围之外，蓝图的视点角色在不在所属章节声明的出场角色里，三项要素全空的章节，埋了没收的伏笔，没有任何章节提到的冲突，以及卷章分配算出来的问题。某一类要查的域还一条都没有时，那张卡片说没有内容可查，不说通过。产物核对只在真正打包时跑，核对编进产物的每个标识在设定里还在不在。错误会拦住打包并弹窗告诉你，提醒不拦。</value></data>
+  <data name="HintPackageClear" xml:space="preserve"><value>清除打包只删产物那一棵目录，追踪账本、正文、设定条目一个字都不动。产物随时能从设定重新编译出来，所以它算缓存；清完之后生成正文会被拦住，直到重新打一次包。</value></data>
+  <data name="HintPreview" xml:space="preserve"><value>预览是只读的。选一章，这一页就按正文域生成时的同一套代码把上下文组装一遍，显示的就是那一次模型真正收到的内容——不是打包产物的原样，也不是设定条目。组装会读账本、读前情、跑召回，所以换章时要等一下；同一章看过一次之后结果留在内存里，再选回来不重算；对话里写回一章、换了模型或从别的标签切回这一页，会重新组装，选中的卷和章不变。产物没打过或被清掉时这里是空的。预览只组装不发送，也不会改动任何东西。</value></data>
+  <data name="HintPreviewBudget" xml:space="preserve"><value>模型的上下文窗口不能整个拿来装这一章。先扣掉输出预留，剩下的是输入额度；再扣掉留给对话历史的那几章全文、系统提示与请求本身、以及一截安全余量，剩下的才是这一次可以用来装上下文的预算。推导那一行把五层减法逐项列出来。注入量超过这个预算不是「效果差一些」，是这一次根本不调模型，所以它是闸门不是建议。</value></data>
+  <data name="HintPreviewTier" xml:space="preserve"><value>预算装不下时代码会逐档降级，不是按比例砍：先把前情换成精简版，再把前情收到只剩章节摘要，再整段去掉前情，再把没在本章出场的势力砍成几个关键字段、只给名字的条目清单只留本章用得上的，再把每类设定的条数减半并丢掉素材。六档都塞不进去就拦下不发，提醒你减少本章出场角色或换一个上下文更大的模型。前情里每一段本来就各有字数上限，超出时留离本章最近的那部分，所以书再长前情也不会把预算吃光。这一行显示最终落在哪一档，所以看到「设定精简」就是说前情已经整段没了。</value></data>
+  <data name="HintPreviewInjection" xml:space="preserve"><value>各段按真正发给模型的顺序排，标题右边是它在提示词里的标签名和占用的 token。系统提示每章相同，单独列在最前面。背景设定里的人物、地点、素材只给名字与标识，完整字段留给模型用读条目工具按需取，所以那一段比条目页短很多。这一轮你在对话里说的话只在生成时随请求发出，预览和预算那一行都没算它，真正发送时可用的预算还要再少这几句话的 token。</value></data>
+  <data name="HintPreviewSection" xml:space="preserve"><value>某一段标成未注入，是说这一档预算下它整段没发出去，底下显示的是它原本的内容与大小，方便你判断砍掉了什么。标成已裁是说内容发了但被削过。切到原文能看到那一段在提示词里的逐字样子，连标签一起，与模型收到的完全一致。</value></data>
+  <data name="HintAudit" xml:space="preserve"><value>巡检是把生成时那套校验对全书重跑一遍：逐章全文、零 AI、结论可复现，不花额度。它读的是盘上现有的正文与账本，所以能查出「当时没拦住」和「后来被改坏」两类问题。每跑一次落一份记录，不覆盖上一次。</value></data>
+  <data name="HintAuditFindings" xml:space="preserve"><value>能重跑的是引用白名单、账本一致性、漏报、字数、重复、拒答这几级；形状与归一化那两级是写入那一刻的产物，盘上存的已经是归一化之后的结果，重跑没有对象。判定用的比对基准截到这一章之前，与当时生成时看到的一致，所以结论和当时那一次可比。</value></data>
+  <data name="HintAuditIgnore" xml:space="preserve"><value>同一条规则可能每章都报，看到第十次就没人看了，所以每一条都能标「这条不用改」。标记按章与规则记在账本的问题清单里，重新申报那一章也不会把它冲掉；撤销忽略把它放回来。</value></data>
+  <data name="SectionPackage" xml:space="preserve"><value>打包</value></data>
+  <data name="SectionPackageReady" xml:space="preserve"><value>全域设计完成</value></data>
+  <data name="SectionPackageChecks" xml:space="preserve"><value>打包检查</value></data>
+  <data name="MenuPackageNow" xml:space="preserve"><value>进行打包</value></data>
+  <data name="MenuPackageLater" xml:space="preserve"><value>继续设计</value></data>
+  <data name="MenuPackageOpen" xml:space="preserve"><value>跳转打包页</value></data>
+  <data name="MenuPackageIgnore" xml:space="preserve"><value>不处理</value></data>
+  <data name="MessagePackageReady" xml:space="preserve"><value>分配表里的卷与章都已经配齐蓝图，全书的设计到这里就全了。接下来写正文要先打一次包，把设定、大纲、章节纲要与蓝图编成正文生成时读的那份产物；没有这份产物，正文生成会被挡住。现在打包，还是接着设计？</value></data>
+  <data name="MessagePackageFinished" xml:space="preserve"><value>打包完成，编了 {0} 章。现在可以开始生成正文了。</value></data>
+  <data name="MessagePackageBlocked" xml:space="preserve"><value>这次没能打包，有几处要先改：
+
+{0}
+
+改完回来再打一次就行，设定与稿子都没有动过。要现在去打包页看完整的检查清单吗？</value></data>
+  <data name="MessagePackageBlockedKept" xml:space="preserve"><value>这次没能打包，有几处要先改：
+
+{0}
+
+改完回来再打一次就行，设定与稿子都没有动过。上一份打包产物还在，但它是按改动之前的设定编的，生成正文时会被拦下，提示先重新打包。要现在去打包页看完整的检查清单吗？</value></data>
+  <data name="FieldPackageState" xml:space="preserve"><value>产物状态</value></data>
+  <data name="FieldPackageProducts" xml:space="preserve"><value>产物清单</value></data>
+  <data name="ButtonPack" xml:space="preserve"><value>打包</value></data>
+  <data name="ButtonPackClear" xml:space="preserve"><value>清除打包</value></data>
+  <data name="AccessPackageProducts" xml:space="preserve"><value>打包产物清单</value></data>
+  <data name="AccessPackageChecks" xml:space="preserve"><value>打包检查结果</value></data>
+  <data name="CheckReferences" xml:space="preserve"><value>条目引用</value></data>
+  <data name="CheckAttachment" xml:space="preserve"><value>卷章挂靠</value></data>
+  <data name="CheckNumbering" xml:space="preserve"><value>章号</value></data>
+  <data name="CheckScope" xml:space="preserve"><value>蓝图范围</value></data>
+  <data name="CheckElements" xml:space="preserve"><value>章节要素</value></data>
+  <data name="CheckForeshadowing" xml:space="preserve"><value>伏笔回收</value></data>
+  <data name="CheckConflicts" xml:space="preserve"><value>冲突落章</value></data>
+  <data name="CheckAllocation" xml:space="preserve"><value>卷章分配</value></data>
+  <data name="CheckStaging" xml:space="preserve"><value>产物核对</value></data>
+  <data name="SummaryCheckPassed" xml:space="preserve"><value>通过</value></data>
+  <data name="SummaryCheckNothing" xml:space="preserve"><value>没有内容可查</value></data>
+  <data name="SummaryCheckAtPack" xml:space="preserve"><value>打包时核对</value></data>
+  <data name="SummaryCheckErrors" xml:space="preserve"><value>{0} 条错误，要先改</value></data>
+  <data name="SummaryCheckWarnings" xml:space="preserve"><value>{0} 条提醒，不拦打包</value></data>
+  <data name="SummaryCheckBoth" xml:space="preserve"><value>{0} 条错误、{1} 条提醒</value></data>
+  <data name="StatusPackageNever" xml:space="preserve"><value>还没打过包，先打一次才能生成正文</value></data>
+  <data name="StatusPackageChanged" xml:space="preserve"><value>设定改过，产物可能不准</value></data>
+  <data name="StatusPackageLatest" xml:space="preserve"><value>产物是最新的</value></data>
+  <data name="NonePackaged" xml:space="preserve"><value>还没打包</value></data>
+  <data name="StatusDomainChanged" xml:space="preserve"><value>设定改过</value></data>
+  <data name="StatusDomainLatest" xml:space="preserve"><value>已是最新</value></data>
+  <data name="SummaryPackageStamp" xml:space="preserve"><value>{0}（{1} 打包）</value></data>
+  <data name="StatusPackageCleared" xml:space="preserve"><value>打包产物已清除，账本一个字没动</value></data>
+  <data name="StatusPackageCancelled" xml:space="preserve"><value>打包已取消</value></data>
+  <data name="SummaryPackageDesign" xml:space="preserve"><value>设计侧三维</value></data>
+  <data name="SummaryPackageBlueprint" xml:space="preserve"><value>蓝图层</value></data>
+  <data name="StatusPackageDone" xml:space="preserve"><value>打包完成，编了 {0} 章</value></data>
+  <data name="StatusPackageBlocked" xml:space="preserve"><value>没打包：有 {0} 条错误要先改</value></data>
+  <data name="SummaryPackageProgress" xml:space="preserve"><value>已编 {0} / {1} 章</value></data>
+  <data name="SummaryPackageContent" xml:space="preserve"><value>内容层 {0}</value></data>
+  <data name="SectionAudit" xml:space="preserve"><value>全书巡检</value></data>
+  <data name="SectionAuditFindings" xml:space="preserve"><value>查出来的问题</value></data>
+  <data name="FieldAuditRun" xml:space="preserve"><value>上一次巡检</value></data>
+  <data name="NoneAuditRun" xml:space="preserve"><value>还没巡检过</value></data>
+  <data name="ButtonAudit" xml:space="preserve"><value>巡检全书</value></data>
+  <data name="ButtonAuditIgnore" xml:space="preserve"><value>这条不用改</value></data>
+  <data name="ButtonAuditRestore" xml:space="preserve"><value>撤销忽略</value></data>
+  <data name="ButtonAuditOpen" xml:space="preserve"><value>打开那一章</value></data>
+  <data name="AccessAuditFindings" xml:space="preserve"><value>巡检查出来的问题</value></data>
+  <data name="StatusAuditNever" xml:space="preserve"><value>还没巡检过。点一下按现在的正文与账本把校验对全书重跑一遍，不调模型、不花额度。</value></data>
+  <data name="StatusAuditClean" xml:space="preserve"><value>巡检完了，一条问题都没查出来</value></data>
+  <data name="StatusAuditDangling" xml:space="preserve"><value>{0} 处问题的章节已经删掉，这几条不再列出。重跑一次巡检可以刷新这份记录。</value></data>
+  <data name="StatusAuditCancelled" xml:space="preserve"><value>巡检停下了，已经跑过的那几章结果没有落盘</value></data>
+  <data name="StatusAuditNothing" xml:space="preserve"><value>没有可巡检的章：这部书还没有写下正文的章节</value></data>
+  <data name="StatusAuditDone" xml:space="preserve"><value>巡检了 {0}，查出 {1} 处问题</value></data>
+  <data name="SummaryAuditRun" xml:space="preserve"><value>{0} · 巡检了 {1}</value></data>
+  <data name="SummaryAuditFinding" xml:space="preserve"><value>{0}：{1}</value></data>
+</root>

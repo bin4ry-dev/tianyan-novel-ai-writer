@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Models</value>
+  </data>
+  <data name="PageConfig" xml:space="preserve">
+    <value>Endpoints and models</value>
+  </data>
+  <data name="PageParameters" xml:space="preserve">
+    <value>Model parameters</value>
+  </data>
+  <data name="ProtocolAuto" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="ProtocolOpenAI" xml:space="preserve">
+    <value>OpenAI compatible</value>
+  </data>
+  <data name="ProtocolResponses" xml:space="preserve">
+    <value>OpenAI Responses</value>
+  </data>
+  <data name="ProtocolAnthropic" xml:space="preserve">
+    <value>Anthropic messages</value>
+  </data>
+  <data name="ProtocolGemini" xml:space="preserve">
+    <value>Gemini native</value>
+  </data>
+  <data name="EndpointOfficial" xml:space="preserve">
+    <value>Official endpoint</value>
+  </data>
+  <data name="EndpointRelay" xml:space="preserve">
+    <value>Relay endpoint</value>
+  </data>
+  <data name="EndpointReverse" xml:space="preserve">
+    <value>Reverse proxy endpoint</value>
+  </data>
+  <data name="ProviderZhipu" xml:space="preserve">
+    <value>Zhipu</value>
+  </data>
+  <data name="ProviderQwen" xml:space="preserve">
+    <value>Qwen</value>
+  </data>
+  <data name="ProviderDoubao" xml:space="preserve">
+    <value>Volcengine Ark</value>
+  </data>
+  <data name="ProviderHunyuan" xml:space="preserve">
+    <value>Tencent Hunyuan</value>
+  </data>
+  <data name="ProviderSiliconFlow" xml:space="preserve">
+    <value>SiliconFlow</value>
+  </data>
+  <data name="SectionEndpoint" xml:space="preserve">
+    <value>Endpoint</value>
+  </data>
+  <data name="SectionModels" xml:space="preserve">
+    <value>Model list</value>
+  </data>
+  <data name="SectionAssignments" xml:space="preserve">
+    <value>Assignments by purpose</value>
+  </data>
+  <data name="SectionParameters" xml:space="preserve">
+    <value>Model parameters</value>
+  </data>
+  <data name="SectionGeneration" xml:space="preserve">
+    <value>Generation parameters</value>
+  </data>
+  <data name="SectionCapability" xml:space="preserve">
+    <value>Capabilities and limits</value>
+  </data>
+  <data name="AccessEndpoints" xml:space="preserve">
+    <value>Endpoint list</value>
+  </data>
+  <data name="AccessModels" xml:space="preserve">
+    <value>Model list</value>
+  </data>
+  <data name="FieldEndpointKind" xml:space="preserve">
+    <value>Endpoint type</value>
+  </data>
+  <data name="FieldEndpointName" xml:space="preserve">
+    <value>Endpoint name</value>
+  </data>
+  <data name="NoticeOfficialEndpointName" xml:space="preserve">
+    <value>Official endpoints do not require a name</value>
+  </data>
+  <data name="FieldEndpoint" xml:space="preserve">
+    <value>Current endpoint</value>
+  </data>
+  <data name="FieldScope" xml:space="preserve">
+    <value>Scope</value>
+  </data>
+  <data name="FieldListScope" xml:space="preserve">
+    <value>List scope</value>
+  </data>
+  <data name="FieldModel" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="NoticeModelHeader" xml:space="preserve">
+    <value>Model ({0})</value>
+  </data>
+  <data name="FieldModelId" xml:space="preserve">
+    <value>Model ID</value>
+  </data>
+  <data name="FieldKind" xml:space="preserve">
+    <value>Kind</value>
+  </data>
+  <data name="FieldProtocol" xml:space="preserve">
+    <value>Protocol</value>
+  </data>
+  <data name="FieldBaseUrl" xml:space="preserve">
+    <value>Endpoint address</value>
+  </data>
+  <data name="FieldChatPath" xml:space="preserve">
+    <value>Chat path</value>
+  </data>
+  <data name="FieldHeaders" xml:space="preserve">
+    <value>Custom request headers</value>
+  </data>
+  <data name="FieldKey" xml:space="preserve">
+    <value>API key</value>
+  </data>
+  <data name="FieldConcurrency" xml:space="preserve">
+    <value>Concurrency limit</value>
+  </data>
+  <data name="FieldEffort" xml:space="preserve">
+    <value>Reasoning effort</value>
+  </data>
+  <data name="FieldTemperature" xml:space="preserve">
+    <value>Temperature</value>
+  </data>
+  <data name="FieldTopP" xml:space="preserve">
+    <value>Top P</value>
+  </data>
+  <data name="FieldTopK" xml:space="preserve">
+    <value>Top K</value>
+  </data>
+  <data name="FieldMaxOutput" xml:space="preserve">
+    <value>Max output</value>
+  </data>
+  <data name="FieldSeed" xml:space="preserve">
+    <value>Seed</value>
+  </data>
+  <data name="FieldFrequencyPenalty" xml:space="preserve">
+    <value>Frequency penalty</value>
+  </data>
+  <data name="FieldPresencePenalty" xml:space="preserve">
+    <value>Presence penalty</value>
+  </data>
+  <data name="FieldStop" xml:space="preserve">
+    <value>Stop sequences (comma separated, up to eight)</value>
+  </data>
+  <data name="FieldThinking" xml:space="preserve">
+    <value>Thinking</value>
+  </data>
+  <data name="FieldBudget" xml:space="preserve">
+    <value>Thinking budget (tokens)</value>
+  </data>
+  <data name="FieldShowThinking" xml:space="preserve">
+    <value>Show the thinking</value>
+  </data>
+  <data name="FieldTier" xml:space="preserve">
+    <value>Context tier</value>
+  </data>
+  <data name="FieldFast" xml:space="preserve">
+    <value>Fast</value>
+  </data>
+  <data name="FieldContext" xml:space="preserve">
+    <value>Context length</value>
+  </data>
+  <data name="FieldOutputLimit" xml:space="preserve">
+    <value>Max output limit</value>
+  </data>
+  <data name="FieldTools" xml:space="preserve">
+    <value>Supports tools</value>
+  </data>
+  <data name="FieldVision" xml:space="preserve">
+    <value>Supports vision</value>
+  </data>
+  <data name="FieldAcceptsTemperature" xml:space="preserve">
+    <value>Accepts temperature</value>
+  </data>
+  <data name="ScopeEndpoint" xml:space="preserve">
+    <value>Endpoint level</value>
+  </data>
+  <data name="ScopeModel" xml:space="preserve">
+    <value>Model level</value>
+  </data>
+  <data name="SwitchFollow" xml:space="preserve">
+    <value>Inherit</value>
+  </data>
+  <data name="SwitchOn" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="SwitchOff" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="HintEndpointKind" xml:space="preserve">
+    <value>Official: built-in address, direct
+Relay: third-party aggregator
+Reverse proxy: self-hosted</value>
+  </data>
+  <data name="HintEndpointName" xml:space="preserve">
+    <value>A relay or reverse proxy endpoint works as soon as you type its address; the name is only a label so you can pick it out in the model list. After a save the form stays on that endpoint, so editing the name, the address or the key edits that same row; press New endpoint to add another one. An empty name is the single default slot for that kind. The box is unused for official endpoints, whose name and address come from the built-in table.</value>
+  </data>
+  <data name="HintProtocol" xml:space="preserve">
+    <value>Auto: the default for relays and reverse proxies. The catalog is always fetched the OpenAI way, then each model is routed by the protocol it declares or by its name — claude goes Anthropic, gemini goes Gemini, the rest go OpenAI — so one address can mix models of several protocols and each still calls correctly.
+OpenAI compatible: calls the OpenAI shape only.
+Anthropic messages: Claude native, pick it for the official endpoint.
+Gemini native: Google native, pick it for the official endpoint.</value>
+  </data>
+  <data name="HintBaseUrl" xml:space="preserve">
+    <value>Type the full address the service gave you, up to and including the version segment. The protocol appends the rest of the path.</value>
+  </data>
+  <data name="HintBaseUrlOfficial" xml:space="preserve">
+    <value>The address comes from the built-in table and cannot be edited. Pick a relay or reverse proxy endpoint to use a different one.</value>
+  </data>
+  <data name="HintChatPath" xml:space="preserve">
+    <value>Empty means the protocol's own path. Fill it in only when the gateway serves chat somewhere else, for example /v1/openai/chat/completions.</value>
+  </data>
+  <data name="HintHeaders" xml:space="preserve">
+    <value>One per line, written as "name: value", up to sixteen. The API key does not belong here; it has its own box.</value>
+  </data>
+  <data name="HintKey" xml:space="preserve">
+    <value>The key is encrypted for the current Windows account before it is stored, cannot be decrypted on another machine, and never reaches the log.</value>
+  </data>
+  <data name="HintConcurrency" xml:space="preserve">
+    <value>How many requests may run at once against this endpoint; Off leaves it uncapped. Pick a small number when batch generation hits rate limits.</value>
+  </data>
+  <data name="HintModels" xml:space="preserve">
+    <value>The list is fetched from the endpoint, and a row can also be typed in by hand. Changing the enabled switch takes effect and saves immediately; use each row's own buttons to test or delete it.</value>
+  </data>
+  <data name="HintListScope" xml:space="preserve">
+    <value>The list shows the current endpoint by default. Switch to every endpoint to see them all at once, with the owning endpoint in front of each row; the endpoint picker and Add by hand are unavailable there because both need one definite endpoint. Enable all, disable all and delete follow the scope, and their labels say which one they will act on. Enabled here narrows the list to the models you have ticked.</value>
+  </data>
+  <data name="HintAssignments" xml:space="preserve">
+    <value>Pick one primary and one fallback per purpose; a selection takes effect and saves immediately. The main conversation model list shows only the primary and fallback assigned to Chat, with the primary selected by default. The Polish assignment is used only by the polishing sub-agent; the other twelve domains stay on Structured output, and its primary and fallback are configured independently. A failed request is retried a few times with backoff, and only when every retry fails does the primary count as down: the fallback takes over and the primary enters a 15-minute cooldown, after which the fallback hands one request back to the primary. If that fails the cooldown becomes 30 minutes, then 1 hour, and it stops growing there; one success clears the ladder. If the fallback fails too, a dialog says so.</value>
+  </data>
+  <data name="HintParameters" xml:space="preserve">
+    <value>These are per-endpoint parameters; press save when done. Clearing the tick shuts the endpoint down and makes every model under it unavailable.</value>
+  </data>
+  <data name="HintScope" xml:space="preserve">
+    <value>Endpoint level edits this endpoint's template, and every model under it that was never tuned on its own follows along. Model level edits only the selected model, and a box you edit there stops following the template.</value>
+  </data>
+  <data name="HintGeneration" xml:space="preserve">
+    <value>An empty box inherits from the layer above: at model level it follows the endpoint template, at endpoint level nothing is sent and the vendor default applies. A box that is not a number counts as empty and is named below.</value>
+  </data>
+  <data name="HintCapability" xml:space="preserve">
+    <value>These are facts about the model itself, so the endpoint level cannot set them. Editing one stops it tracking the bundled catalog; the auto button puts it back.</value>
+  </data>
+  <data name="HintEndpointState" xml:space="preserve">
+    <value>A freshly configured endpoint is already started. The button names what happens next: while it reads Stop endpoint the endpoint is running, and one click stops it. Once stopped the button reads Start endpoint, and the key, model list and parameter template are all kept, so one click brings it back. Use this when a quota runs out and you switch vendors for a while, instead of deleting the endpoint.</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="ButtonFetch" xml:space="preserve">
+    <value>Fetch models and save</value>
+  </data>
+  <data name="ButtonRefetch" xml:space="preserve">
+    <value>Refetch models</value>
+  </data>
+  <data name="ButtonTest" xml:space="preserve">
+    <value>Test connection</value>
+  </data>
+  <data name="ButtonTestModel" xml:space="preserve">
+    <value>Test selected model</value>
+  </data>
+  <data name="ButtonAuto" xml:space="preserve">
+    <value>Back to automatic</value>
+  </data>
+  <data name="ButtonRemoveEndpoint" xml:space="preserve">
+    <value>Delete endpoint</value>
+  </data>
+  <data name="ButtonNewEndpoint" xml:space="preserve">
+    <value>New endpoint</value>
+  </data>
+  <data name="ButtonAddModel" xml:space="preserve">
+    <value>Add by hand</value>
+  </data>
+  <data name="ButtonRemoveModel" xml:space="preserve">
+    <value>Delete model</value>
+  </data>
+  <data name="ButtonEnableAll" xml:space="preserve">
+    <value>Enable all here</value>
+  </data>
+  <data name="ButtonDisableAll" xml:space="preserve">
+    <value>Disable all here</value>
+  </data>
+  <data name="ButtonEnableEvery" xml:space="preserve">
+    <value>Enable every endpoint</value>
+  </data>
+  <data name="ButtonDisableEvery" xml:space="preserve">
+    <value>Disable every endpoint</value>
+  </data>
+  <data name="ButtonEnabledHere" xml:space="preserve">
+    <value>Enabled here</value>
+  </data>
+  <data name="ButtonEnabledEvery" xml:space="preserve">
+    <value>Enabled everywhere</value>
+  </data>
+  <data name="ButtonShowAll" xml:space="preserve">
+    <value>Show all</value>
+  </data>
+  <data name="ButtonRemoveEvery" xml:space="preserve">
+    <value>Delete every endpoint</value>
+  </data>
+  <data name="ButtonScopeEvery" xml:space="preserve">
+    <value>Switch to every endpoint</value>
+  </data>
+  <data name="ButtonScopeHere" xml:space="preserve">
+    <value>Back to this endpoint</value>
+  </data>
+  <data name="ButtonStopEndpoint" xml:space="preserve">
+    <value>Stop endpoint</value>
+  </data>
+  <data name="ButtonStartEndpoint" xml:space="preserve">
+    <value>Start endpoint</value>
+  </data>
+  <data name="EndpointsNone" xml:space="preserve">
+    <value>No endpoint configured yet; set one up on the endpoints page</value>
+  </data>
+  <data name="ModelsNone" xml:space="preserve">
+    <value>No models on this endpoint yet; fill in the key and fetch once</value>
+  </data>
+  <data name="ModelsNoneEnabled" xml:space="preserve">
+    <value>No model enabled on this endpoint yet; tick one on the endpoints page</value>
+  </data>
+  <data name="ModelsNoneEvery" xml:space="preserve">
+    <value>No models on any endpoint yet; fill in the key and fetch once</value>
+  </data>
+  <data name="ModelsNoneEnabledEvery" xml:space="preserve">
+    <value>No model enabled on any endpoint yet; tick one in the list</value>
+  </data>
+  <data name="PurposeChat" xml:space="preserve">
+    <value>Chat</value>
+  </data>
+  <data name="PurposeStructured" xml:space="preserve">
+    <value>Structured output</value>
+  </data>
+  <data name="PurposePolish" xml:space="preserve">
+    <value>Polish</value>
+  </data>
+  <data name="PurposeEmbedding" xml:space="preserve">
+    <value>Embedding</value>
+  </data>
+  <data name="PurposeImage" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="PurposeRerank" xml:space="preserve">
+    <value>Rerank</value>
+  </data>
+  <data name="LabelPrimary" xml:space="preserve">
+    <value>Primary</value>
+  </data>
+  <data name="LabelFallback" xml:space="preserve">
+    <value>Fallback</value>
+  </data>
+  <data name="SummaryAssignment" xml:space="preserve">
+    <value>{0} ({1} enabled, primary: {2}, fallback: {3})</value>
+  </data>
+  <data name="SummaryAssignmentAlone" xml:space="preserve">
+    <value>{0} ({1} enabled, in use: {2}; no fallback here, one index belongs to exactly one model)</value>
+  </data>
+  <data name="LabelUnset" xml:space="preserve">
+    <value>Not set</value>
+  </data>
+  <data name="LabelBuiltinEmbedding" xml:space="preserve">
+    <value>Bundled local model (offline, no charge)</value>
+  </data>
+  <data name="KindChat" xml:space="preserve">
+    <value>Chat</value>
+  </data>
+  <data name="KindEmbedding" xml:space="preserve">
+    <value>Embedding</value>
+  </data>
+  <data name="KindImage" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="KindRerank" xml:space="preserve">
+    <value>Rerank</value>
+  </data>
+  <data name="LabelStreaming" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="LabelEnabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="LabelConcurrencyOff" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="StatusFetching" xml:space="preserve">
+    <value>Fetching the model list…</value>
+  </data>
+  <data name="StatusFetchFailed" xml:space="preserve">
+    <value>Fetch failed; check the endpoint address and the key</value>
+  </data>
+  <data name="StatusTesting" xml:space="preserve">
+    <value>Testing the connection…</value>
+  </data>
+  <data name="StatusMismatch" xml:space="preserve">
+    <value>The endpoint answered but not with this protocol's model catalog; try another protocol or check the address</value>
+  </data>
+  <data name="StatusCatalogEmpty" xml:space="preserve">
+    <value>The endpoint answered and accepted the key, but this key has no usable models; another protocol would return the same empty catalog. Check the token's group, model limits and account status in the provider's console</value>
+  </data>
+  <data name="StatusWebPage" xml:space="preserve">
+    <value>This address returned a web page, not an API; it is most likely missing the version segment: end OpenAI-compatible and Responses addresses with /v1, Gemini with /v1beta, and use the gateway root for Anthropic. If unsure, pick Auto and enter the root address</value>
+  </data>
+  <data name="StatusUnauthorized" xml:space="preserve">
+    <value>Key rejected; check the key and the account balance</value>
+  </data>
+  <data name="StatusNotFound" xml:space="preserve">
+    <value>Wrong address; this endpoint has no model catalog</value>
+  </data>
+  <data name="StatusRefused" xml:space="preserve">
+    <value>The endpoint refused this request</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>A gateway in front of the endpoint blocked the request, most likely bot protection or rate limiting rather than a key problem; try again later or switch endpoints</value>
+  </data>
+  <data name="StatusThrottled" xml:space="preserve">
+    <value>Rate limited; lower the concurrency limit or try again later</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Cannot connect; check the network and proxy settings</value>
+  </data>
+  <data name="StatusInvalidAddress" xml:space="preserve">
+    <value>Invalid endpoint address; enter a complete URL beginning with http:// or https://</value>
+  </data>
+  <data name="StatusInvalidRequest" xml:space="preserve">
+    <value>Custom request settings are invalid; check the header names and values</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>Canceled</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="StatusSaveFailed" xml:space="preserve">
+    <value>Save failed; the previous value was restored</value>
+  </data>
+  <data name="StatusBothFailedTitle" xml:space="preserve">
+    <value>Primary and fallback are both unavailable</value>
+  </data>
+  <data name="StatusPrimaryOnlyFailedTitle" xml:space="preserve">
+    <value>This purpose has only a primary, and it is unavailable</value>
+  </data>
+  <data name="StatusModelExists" xml:space="preserve">
+    <value>That model ID is already in the list</value>
+  </data>
+  <data name="StatusNewEndpoint" xml:space="preserve">
+    <value>Ready for a new endpoint; fill in its address and key, then save</value>
+  </data>
+  <data name="ConfirmNewEndpoint" xml:space="preserve">
+    <value>Discard the endpoint address, key and name you are filling in and start a new one? Endpoints that were already saved are untouched.</value>
+  </data>
+  <data name="StatusNoEndpoint" xml:space="preserve">
+    <value>Pick an endpoint first</value>
+  </data>
+  <data name="StatusNoModel" xml:space="preserve">
+    <value>Select a model in the list first</value>
+  </data>
+  <data name="StatusIgnored" xml:space="preserve">
+    <value>These are not numbers and were treated as empty: {0}</value>
+  </data>
+  <data name="StatusTemplateSaved" xml:space="preserve">
+    <value>Saved; {0} models on this endpoint follow this template</value>
+  </data>
+  <data name="StatusNoAddress" xml:space="preserve">
+    <value>Fill in the endpoint address first</value>
+  </data>
+  <data name="StatusArtifactMissing" xml:space="preserve">
+    <value>The bundled table is unreadable; capabilities fall back to family defaults</value>
+  </data>
+  <data name="StatusReachable" xml:space="preserve">
+    <value>Connected, the protocol matches, and the endpoint lists {0} models</value>
+  </data>
+  <data name="StatusFetched" xml:space="preserve">
+    <value>Fetched: {0} added, {1} retired</value>
+  </data>
+  <data name="SummaryEndpointNameHeader" xml:space="preserve">
+    <value>Endpoint name (last fetched {0})</value>
+  </data>
+  <data name="SummaryArtifact" xml:space="preserve">
+    <value>The list comes from the endpoint catalog, capabilities from the bundled table, and anything missing falls back to family defaults (bundled table updated {0}, {1} models).</value>
+  </data>
+  <data name="StatusBothFailedMessage" xml:space="preserve">
+    <value>Both the primary and the fallback model for {0} failed. Pick a working model on the model configuration page, or check the endpoint and the network.</value>
+  </data>
+  <data name="StatusPrimaryOnlyFailedMessage" xml:space="preserve">
+    <value>{0} has only a primary model configured and that call failed. Assign a fallback for this purpose on the model configuration page, or check the endpoint and the network.</value>
+  </data>
+  <data name="StatusStalledMessage" xml:space="preserve">
+    <value>The model produced nothing new for {0} seconds in a row, so it was treated as stuck and this call was stopped.</value>
+  </data>
+  <data name="StatusDeadlineMessage" xml:space="preserve">
+    <value>The model did not return a complete result within {0} seconds, so this call was stopped.</value>
+  </data>
+  <data name="StatusWithDetail" xml:space="preserve">
+    <value>{0}; the endpoint replied: {1}</value>
+  </data>
+  <data name="StatusFaultUnauthorized" xml:space="preserve">
+    <value>the endpoint rejected this key: it may be invalid, expired, or without access to this model</value>
+  </data>
+  <data name="StatusFaultNotFound" xml:space="preserve">
+    <value>the endpoint has no such model or no such route</value>
+  </data>
+  <data name="StatusFaultThrottled" xml:space="preserve">
+    <value>the endpoint is rate limiting (429); try again shortly</value>
+  </data>
+  <data name="StatusFaultTimeout" xml:space="preserve">
+    <value>timed out waiting for the endpoint to respond</value>
+  </data>
+  <data name="StatusFaultConnect" xml:space="preserve">
+    <value>cannot reach the endpoint: the connection timed out or was refused</value>
+  </data>
+  <data name="StatusFaultDns" xml:space="preserve">
+    <value>cannot resolve the endpoint's host name</value>
+  </data>
+  <data name="StatusFaultTls" xml:space="preserve">
+    <value>the secure handshake with the endpoint failed over its certificate or protocol</value>
+  </data>
+  <data name="StatusFaultProxy" xml:space="preserve">
+    <value>the proxy is not working; check the proxy settings on the network page</value>
+  </data>
+  <data name="StatusFaultDropped" xml:space="preserve">
+    <value>the connection dropped mid-transfer</value>
+  </data>
+  <data name="StatusFaultTool" xml:space="preserve">
+    <value>a tool failed while running; this is not a model or network problem</value>
+  </data>
+  <data name="StatusFaultUnknown" xml:space="preserve">
+    <value>the call failed; the full reason is in the log</value>
+  </data>
+  <data name="StatusFaultServer" xml:space="preserve">
+    <value>the endpoint is temporarily unavailable ({0})</value>
+  </data>
+  <data name="StatusFaultRejected" xml:space="preserve">
+    <value>the endpoint does not accept this request ({0})</value>
+  </data>
+  <data name="StatusPrimaryOnlyFailedCause" xml:space="preserve">
+    <value>{0} has only a primary configured and no fallback to switch to, and it failed this time: {1}</value>
+  </data>
+  <data name="StatusBothFailedCause" xml:space="preserve">
+    <value>both the primary and the fallback for {0} failed: {1}</value>
+  </data>
+  <data name="StatusModelReachable" xml:space="preserve">
+    <value>{0} passed the live test; the endpoint returned a valid response</value>
+  </data>
+  <data name="StatusKindNotTestable" xml:space="preserve">
+    <value>{0} models do not take chat requests, so this check does not apply; you will find out when it is actually used</value>
+  </data>
+  <data name="StatusEndpointAdded" xml:space="preserve">
+    <value>Endpoint {0} created; fill in the address and the key next</value>
+  </data>
+  <data name="StatusEndpointRemoved" xml:space="preserve">
+    <value>Endpoint {0} deleted along with its model list</value>
+  </data>
+  <data name="StatusEndpointStopped" xml:space="preserve">
+    <value>Endpoint {0} stopped; its models sit out of generation for now, and the key and model list are kept</value>
+  </data>
+  <data name="StatusEndpointStarted" xml:space="preserve">
+    <value>Endpoint {0} started; its enabled models can be called again</value>
+  </data>
+  <data name="StatusModelAdded" xml:space="preserve">
+    <value>{0} added and enabled</value>
+  </data>
+  <data name="StatusModelRemoved" xml:space="preserve">
+    <value>{0} deleted</value>
+  </data>
+  <data name="StatusBulk" xml:space="preserve">
+    <value>Changed the enabled state of {0} models</value>
+  </data>
+  <data name="ConfirmRemoveEndpoint" xml:space="preserve">
+    <value>Delete endpoint {0}? Its address, key and whole model list go with it, and any default model pointing at it is cleared.</value>
+  </data>
+  <data name="ConfirmRemoveModel" xml:space="preserve">
+    <value>Remove {0} from the list? The next fetch will bring it back.</value>
+  </data>
+  <data name="ConfirmRemoveEvery" xml:space="preserve">
+    <value>Delete all {0} endpoints? Every address, key and model list goes with them, and all per-purpose assignments are cleared. Keys are encrypted for this Windows account, so they cannot be recovered and have to be typed in again.</value>
+  </data>
+  <data name="ConfirmDisableEvery" xml:space="preserve">
+    <value>Disable the models on all {0} endpoints? Nothing is left for generation and every per-purpose assignment is cleared. Addresses, keys and model lists all stay.</value>
+  </data>
+  <data name="StatusEveryRemoved" xml:space="preserve">
+    <value>All {0} endpoints deleted along with their model lists</value>
+  </data>
+  <data name="DirectiveToolProtocol" xml:space="preserve">
+    <value>You have no internet access of your own, and you cannot see any local data. Page contents and project entries are only reachable through the tools listed below. When you need any of it, call a tool first; do not conclude that something cannot be opened or seen, and do not guess at contents from a name or a URL.
+
+To call a tool, emit a block on its own:
+&lt;tool_call&gt;
+{"name": "tool_name", "arguments": {"key": "value"}}
+&lt;/tool_call&gt;
+
+arguments must be a JSON object matching that tool's parameter schema. Stop right after this block and never write the result yourself; the result comes back wrapped in &lt;tool_response&gt;, and you continue from there. When no tool is needed, answer directly and do not emit the tag.</value>
+  </data>
+  <data name="DirectiveToolRequired" xml:space="preserve">
+    <value>This turn must call a tool rather than answering directly.</value>
+  </data>
+  <data name="DirectiveToolNamed" xml:space="preserve">
+    <value>This turn must call the {0} tool, not any other tool, and not a direct answer.</value>
+  </data>
+  <data name="DirectiveProbeTool" xml:space="preserve">
+    <value>Connectivity probe. Does nothing and changes no data.</value>
+  </data>
+  <data name="DirectiveProbeAsk" xml:space="preserve">
+    <value>Call the {0} tool once. Emit nothing besides that call.</value>
+  </data>
+</root>

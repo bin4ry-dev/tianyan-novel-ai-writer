@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="SectionInterface" xml:space="preserve">
+    <value>Interface language</value>
+  </data>
+  <data name="FieldLanguage" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="HintLanguage" xml:space="preserve">
+    <value>With "Follow system" the Windows display language decides; unknown languages fall back to Simplified Chinese.</value>
+  </data>
+  <data name="AccessLanguage" xml:space="preserve">
+    <value>Interface language selector</value>
+  </data>
+  <data name="FieldRegionFormat" xml:space="preserve">
+    <value>Regional format</value>
+  </data>
+  <data name="HintRegionFormat" xml:space="preserve">
+    <value>Which side formats dates, numbers and currency. "Follow system" uses the Windows regional settings.</value>
+  </data>
+  <data name="AccessRegionFormat" xml:space="preserve">
+    <value>Regional format selector</value>
+  </data>
+  <data name="RegionFollowLanguage" xml:space="preserve">
+    <value>Follow the interface language</value>
+  </data>
+  <data name="FieldEffective" xml:space="preserve">
+    <value>In effect now</value>
+  </data>
+  <data name="HintCoverage" xml:space="preserve">
+    <value>Text without a translation falls back to Simplified Chinese, so nothing shows up blank.</value>
+  </data>
+  <data name="CoverageComplete" xml:space="preserve">
+    <value>Fully translated</value>
+  </data>
+  <data name="CoveragePending" xml:space="preserve">
+    <value>Measuring translation coverage…</value>
+  </data>
+  <data name="ButtonRestartNow" xml:space="preserve">
+    <value>Restart now</value>
+  </data>
+  <data name="StatusRestart" xml:space="preserve">
+    <value>Saved. Applies after a restart.</value>
+  </data>
+  <data name="StatusRestartFailed" xml:space="preserve">
+    <value>Could not restart automatically. Please close and reopen the program.</value>
+  </data>
+  <data name="StatusPending" xml:space="preserve">
+    <value>Change not saved yet.</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>Language saved</value>
+  </data>
+  <data name="DualName" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="CoveragePartial" xml:space="preserve">
+    <value>{0}% translated, the rest falls back to Simplified Chinese</value>
+  </data>
+  <data name="EffectiveFormats" xml:space="preserve">
+    <value>Regional format {0}</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>The interface switches to "{0}" after a restart.</value>
+  </data>
+  <data name="EffectiveDescription" xml:space="preserve">
+    <value>Currently {0}</value>
+  </data>
+</root>

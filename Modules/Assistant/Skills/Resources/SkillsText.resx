@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>技能包</value>
+  </data>
+  <data name="PageAssembly" xml:space="preserve">
+    <value>技能装配</value>
+  </data>
+  <data name="PageListing" xml:space="preserve">
+    <value>技能包清单</value>
+  </data>
+  <data name="SectionList" xml:space="preserve">
+    <value>技能包清单</value>
+  </data>
+  <data name="SectionListSet" xml:space="preserve">
+    <value>技能包清单（{0}）</value>
+  </data>
+  <data name="SectionEditor" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="SectionView" xml:space="preserve">
+    <value>技能包预览</value>
+  </data>
+  <data name="AccessList" xml:space="preserve">
+    <value>技能包列表</value>
+  </data>
+  <data name="FieldTitle" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="FieldPrompt" xml:space="preserve">
+    <value>提示词</value>
+  </data>
+  <data name="FieldPurpose" xml:space="preserve">
+    <value>模型用途</value>
+  </data>
+  <data name="FieldOrchestration" xml:space="preserve">
+    <value>编排方式</value>
+  </data>
+  <data name="FieldOutput" xml:space="preserve">
+    <value>输出形状</value>
+  </data>
+  <data name="FieldChildren" xml:space="preserve">
+    <value>子技能包</value>
+  </data>
+  <data name="HintList" xml:space="preserve">
+    <value>一个技能包是「提示词 + 模型用途 + 编排方式 + 输出形状」的装配件。内置的跟着程序走，不能改也删不掉，只能启用或停用；自建的可以删。启用的勾选一改就存下来，这一页没有保存按钮。</value>
+  </data>
+  <data name="HintSwitch" xml:space="preserve">
+    <value>默认看内置那一批，按一下切到自建，也就是你自己装的那些。两批分开看，删除只对自建生效。</value>
+  </data>
+  <data name="HintView" xml:space="preserve">
+    <value>在清单里点一条，它装出来的整段指令就显示在下面：全局总则接上这一档提示词，只读。</value>
+  </data>
+  <data name="HintEditor" xml:space="preserve">
+    <value>这一页专管新建：选这一包用哪一档提示词与哪一档模型用途，再填名称，保存就多出一条自建技能包。用途只指定档位，具体选哪个模型由模型配置那一页的按用途分配决定。</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>预览按当前选择实时装一遍，缺提示词或缺子技能包都会写在下面那行状态里。</value>
+  </data>
+  <data name="HintChildren" xml:space="preserve">
+    <value>子技能包由主技能包按编排方式调用：当成工具时由模型自己决定叫谁，流水线与计划模式按顺序跑。填技能包的键，用逗号隔开。</value>
+  </data>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>新建技能包</value>
+  </data>
+  <data name="ButtonSwitchTo" xml:space="preserve">
+    <value>切换到{0}</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="LabelBuiltIn" xml:space="preserve">
+    <value>内置</value>
+  </data>
+  <data name="LabelUser" xml:space="preserve">
+    <value>自建</value>
+  </data>
+  <data name="LabelOverridden" xml:space="preserve">
+    <value>已改</value>
+  </data>
+  <data name="LabelEnabled" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>删除技能包</value>
+  </data>
+  <data name="DeleteMessage" xml:space="preserve">
+    <value>删掉之后这套装配就没了，确定删除吗？</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>已保存</value>
+  </data>
+  <data name="StatusDeleted" xml:space="preserve">
+    <value>已删除</value>
+  </data>
+  <data name="StatusDeleteFailed" xml:space="preserve">
+    <value>删除失败，文件可能正被别的程序占着</value>
+  </data>
+  <data name="StatusEmptyTitle" xml:space="preserve">
+    <value>名称不能为空</value>
+  </data>
+  <data name="StatusRunnable" xml:space="preserve">
+    <value>这一条装配齐了，可以跑</value>
+  </data>
+  <data name="ListNoneBuiltIn" xml:space="preserve">
+    <value>内置清单是空的，程序自带的那张表没读出来</value>
+  </data>
+  <data name="ListNoneUser" xml:space="preserve">
+    <value>还没有自建的技能包，去「技能装配」装一条</value>
+  </data>
+  <data name="OrchestrationSingle" xml:space="preserve">
+    <value>单次</value>
+  </data>
+  <data name="OrchestrationTools" xml:space="preserve">
+    <value>子技能包当工具</value>
+  </data>
+  <data name="OrchestrationPipeline" xml:space="preserve">
+    <value>固定流水线</value>
+  </data>
+  <data name="OrchestrationPlan" xml:space="preserve">
+    <value>先出计划再执行</value>
+  </data>
+  <data name="OutputText" xml:space="preserve">
+    <value>纯文本</value>
+  </data>
+  <data name="OutputStructured" xml:space="preserve">
+    <value>结构化</value>
+  </data>
+  <data name="PurposeChat" xml:space="preserve">
+    <value>对话</value>
+  </data>
+  <data name="PurposeStructured" xml:space="preserve">
+    <value>结构化生成</value>
+  </data>
+  <data name="FieldCategory" xml:space="preserve">
+    <value>分类</value>
+  </data>
+  <data name="CategoryManuscript" xml:space="preserve">
+    <value>正文</value>
+  </data>
+  <data name="CategoryPolish" xml:space="preserve">
+    <value>润色</value>
+  </data>
+  <data name="HintCategory" xml:space="preserve">
+    <value>顶上的分类把技能分成正文、润色两档，按技能的适用域归：正文=正文生成，润色=正文润色。选一档就只看这一档，搜索和翻页都在这一档里进行，内置与自建两批都照这个分。</value>
+  </data>
+  <data name="StatusMissing" xml:space="preserve">
+    <value>装不起来，缺少：{0}</value>
+  </data>
+  <data name="SummaryChildren" xml:space="preserve">
+    <value>{0} 个子技能包</value>
+  </data>
+</root>

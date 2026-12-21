@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="SectionProxy" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="FieldProxyMode" xml:space="preserve">
+    <value>代理模式</value>
+  </data>
+  <data name="HintProxyMode" xml:space="preserve">
+    <value>这里的设置对全部联网功能生效，不只是 AI。改完保存即可，不用重启。</value>
+  </data>
+  <data name="ModeSystem" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="ModeNone" xml:space="preserve">
+    <value>不使用代理</value>
+  </data>
+  <data name="ModeManual" xml:space="preserve">
+    <value>手动指定</value>
+  </data>
+  <data name="FieldProxyServer" xml:space="preserve">
+    <value>服务器</value>
+  </data>
+  <data name="HintProxyServer" xml:space="preserve">
+    <value>本机代理软件常见的是 HTTP 端口 7890 或 SOCKS5 端口 1080，具体看你的客户端。</value>
+  </data>
+  <data name="AccessProxyProtocol" xml:space="preserve">
+    <value>代理协议</value>
+  </data>
+  <data name="AccessProxyHost" xml:space="preserve">
+    <value>代理主机</value>
+  </data>
+  <data name="AccessProxyPort" xml:space="preserve">
+    <value>代理端口</value>
+  </data>
+  <data name="ProtocolHttp" xml:space="preserve">
+    <value>HTTP</value>
+  </data>
+  <data name="ProtocolHttps" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="ProtocolSocks4" xml:space="preserve">
+    <value>SOCKS4</value>
+  </data>
+  <data name="ProtocolSocks4a" xml:space="preserve">
+    <value>SOCKS4a</value>
+  </data>
+  <data name="ProtocolSocks5" xml:space="preserve">
+    <value>SOCKS5</value>
+  </data>
+  <data name="FieldProxyAuthentication" xml:space="preserve">
+    <value>身份验证</value>
+  </data>
+  <data name="HintProxyAuthentication" xml:space="preserve">
+    <value>跟随系统时也生效：凭据会交给系统配置的那个代理，所以公司网关不用改成手动指定。</value>
+  </data>
+  <data name="SystemProxyNone" xml:space="preserve">
+    <value>跟随系统：系统没有配代理，直连</value>
+  </data>
+  <data name="SystemProxyUsing" xml:space="preserve">
+    <value>跟随系统：{0}</value>
+  </data>
+  <data name="AuthNone" xml:space="preserve">
+    <value>不需要</value>
+  </data>
+  <data name="AuthWindows" xml:space="preserve">
+    <value>当前 Windows 账户</value>
+  </data>
+  <data name="AuthUserName" xml:space="preserve">
+    <value>用户名和密码</value>
+  </data>
+  <data name="FieldProxyUserName" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="FieldProxyPassword" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="HintProxyPassword" xml:space="preserve">
+    <value>密码由 Windows 按当前账户加密后落盘，配置文件里看不到原文，换机器或换账户后需要重新填。</value>
+  </data>
+  <data name="FieldBypass" xml:space="preserve">
+    <value>不经过代理的地址</value>
+  </data>
+  <data name="HintBypass" xml:space="preserve">
+    <value>一行一条，支持 * 通配，例如 *.internal 或 192.168.*。</value>
+  </data>
+  <data name="CheckBypassLocal" xml:space="preserve">
+    <value>本机与局域网地址不经过代理</value>
+  </data>
+  <data name="SectionResilience" xml:space="preserve">
+    <value>超时与重试</value>
+  </data>
+  <data name="FieldConnectTimeout" xml:space="preserve">
+    <value>连接超时（秒）</value>
+  </data>
+  <data name="HintConnectTimeout" xml:space="preserve">
+    <value>只管建立连接这一步。代理不通时这个值决定多久才报错。</value>
+  </data>
+  <data name="FieldRequestTimeout" xml:space="preserve">
+    <value>请求超时（秒）</value>
+  </data>
+  <data name="HintRequestTimeout" xml:space="preserve">
+    <value>一次请求从发出到收完的总上限。AI 长文本生成会占用较久，太小会中途断掉。</value>
+  </data>
+  <data name="FieldRetryCount" xml:space="preserve">
+    <value>重试次数</value>
+  </data>
+  <data name="HintRetryCount" xml:space="preserve">
+    <value>只在连接失败、超时，以及服务端返回 408、429、5xx 时重试。填 0 就是不重试。</value>
+  </data>
+  <data name="FieldBackoff" xml:space="preserve">
+    <value>重试间隔</value>
+  </data>
+  <data name="HintBackoff" xml:space="preserve">
+    <value>服务端给了 Retry-After 时一律听它的，下面的算法只在没给的时候用。</value>
+  </data>
+  <data name="BackoffFixed" xml:space="preserve">
+    <value>固定间隔</value>
+  </data>
+  <data name="BackoffExponential" xml:space="preserve">
+    <value>逐次加倍</value>
+  </data>
+  <data name="BackoffJitter" xml:space="preserve">
+    <value>逐次加倍并随机抖动</value>
+  </data>
+  <data name="FieldRetryDelay" xml:space="preserve">
+    <value>首次重试间隔（毫秒）</value>
+  </data>
+  <data name="HintRetryDelay" xml:space="preserve">
+    <value>加倍时以它为基数：500 毫秒配三次重试，等待依次是 0.5、1、2 秒。</value>
+  </data>
+  <data name="SectionConnection" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="FieldMaxConnections" xml:space="preserve">
+    <value>每个服务器最大连接数</value>
+  </data>
+  <data name="HintMaxConnections" xml:space="preserve">
+    <value>批量处理章节时的并发上限。调太高容易被服务端限流。</value>
+  </data>
+  <data name="FieldHttpVersion" xml:space="preserve">
+    <value>HTTP 版本</value>
+  </data>
+  <data name="HintHttpVersion" xml:space="preserve">
+    <value>优先按这个版本协商，对方不支持会自动退回更低的版本。</value>
+  </data>
+  <data name="VersionHttp11" xml:space="preserve">
+    <value>HTTP/1.1</value>
+  </data>
+  <data name="VersionHttp20" xml:space="preserve">
+    <value>HTTP/2</value>
+  </data>
+  <data name="FieldConnectionLifetime" xml:space="preserve">
+    <value>连接回收周期（分钟）</value>
+  </data>
+  <data name="HintConnectionLifetime" xml:space="preserve">
+    <value>到期的连接会被换掉，这样域名改了解析也能跟上，不用重启。</value>
+  </data>
+  <data name="FieldCertificates" xml:space="preserve">
+    <value>证书校验</value>
+  </data>
+  <data name="CheckAllowUntrusted" xml:space="preserve">
+    <value>接受不受信任的服务器证书</value>
+  </data>
+  <data name="HintAllowUntrusted" xml:space="preserve">
+    <value>打开后不再校验服务器身份，任何人都能在中途看到并改写传输内容，包括 AI 密钥。只有公司网关要求时才开，开着的期间每次启动都会记一条警告。</value>
+  </data>
+  <data name="SectionDiagnostics" xml:space="preserve">
+    <value>诊断</value>
+  </data>
+  <data name="FieldTestUrl" xml:space="preserve">
+    <value>测试地址</value>
+  </data>
+  <data name="HintTest" xml:space="preserve">
+    <value>用当前这一页的设置发一次请求。想验证代理能不能出境，把地址换成境外的站点。</value>
+  </data>
+  <data name="ButtonTest" xml:space="preserve">
+    <value>测试连接</value>
+  </data>
+  <data name="FieldEffectiveProxy" xml:space="preserve">
+    <value>当前生效</value>
+  </data>
+  <data name="ProbeRunning" xml:space="preserve">
+    <value>正在测试…</value>
+  </data>
+  <data name="ProbeTimedOut" xml:space="preserve">
+    <value>超时，对方在请求超时内没有回应</value>
+  </data>
+  <data name="StatusTestCanceled" xml:space="preserve">
+    <value>测试已取消</value>
+  </data>
+  <data name="StatusPasswordFailed" xml:space="preserve">
+    <value>密码加密失败，本次没有保存密码，其余设置已保存</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>网络设置已保存</value>
+  </data>
+  <data name="ValidationProxyHost" xml:space="preserve">
+    <value>手动指定代理时要填主机名或 IP</value>
+  </data>
+  <data name="ValidationProxyPort" xml:space="preserve">
+    <value>端口要在 1 到 65535 之间</value>
+  </data>
+  <data name="ValidationTimeout" xml:space="preserve">
+    <value>超时要大于 0 秒，且请求超时不能小于连接超时</value>
+  </data>
+  <data name="ValidationRetry" xml:space="preserve">
+    <value>重试次数不能是负数，重试间隔要在 100 到 60000 毫秒之间</value>
+  </data>
+  <data name="ValidationConnection" xml:space="preserve">
+    <value>最大连接数要在 1 到 256 之间，回收周期要在 1 到 1440 分钟之间</value>
+  </data>
+  <data name="ValidationTestUrl" xml:space="preserve">
+    <value>测试地址要是完整的 http 或 https 地址</value>
+  </data>
+  <data name="ProbeSucceeded" xml:space="preserve">
+    <value>连接成功，状态码 {0}，耗时 {1} 毫秒</value>
+  </data>
+  <data name="ProbeFailed" xml:space="preserve">
+    <value>连接失败：{0}</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>代理已切换为 {0}</value>
+  </data>
+</root>

@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "Chapters": {
+    "Floor": 1,
+    "Ceiling": 3000,
+    "LongWarning": 2000
+  },
+  "ChaptersPerPlot": 5,
+  "Density": {
+    "World": { "Recommended": 6, "Floor": 5, "Ceiling": 8 },
+    "Character": { "Recommended": 18, "Floor": 15, "Ceiling": 20 },
+    "Faction": { "Recommended": 4, "Floor": 3, "Ceiling": 5 },
+    "Place": { "Recommended": 10, "Floor": 8, "Ceiling": 12 }
+  },
+  "Groups": [
+    {
+      "Key": "Mainstream",
+      "ChaptersPerVolume": { "Recommended": 130, "Floor": 100, "Ceiling": 200 },
+      "Stages": { "Beginning": 12, "Rising": 48, "Climax": 25, "Ending": 15 },
+      "Mix": {
+        "Beginning": { "MainPlot": 70, "SidePlot": 10, "Transition": 0, "ForeshadowSetup": 20, "ForeshadowReveal": 0 },
+        "Rising": { "MainPlot": 50, "SidePlot": 30, "Transition": 3, "ForeshadowSetup": 12, "ForeshadowReveal": 5 },
+        "Climax": { "MainPlot": 60, "SidePlot": 10, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 30 },
+        "Ending": { "MainPlot": 60, "SidePlot": 5, "Transition": 5, "ForeshadowSetup": 0, "ForeshadowReveal": 30 }
+      },
+      "Weights": {
+        "VolumeMain": 0,
+        "MainPlot": 4,
+        "SidePlot": 2,
+        "Transition": 1,
+        "ForeshadowSetup": 1,
+        "ForeshadowReveal": 2
+      }
+    },
+    {
+      "Key": "FastPaced",
+      "ChaptersPerVolume": { "Recommended": 130, "Floor": 100, "Ceiling": 200 },
+      "Stages": { "Beginning": 10, "Rising": 45, "Climax": 30, "Ending": 15 },
+      "Mix": {
+        "Beginning": { "MainPlot": 75, "SidePlot": 10, "Transition": 0, "ForeshadowSetup": 15, "ForeshadowReveal": 0 },
+        "Rising": { "MainPlot": 57, "SidePlot": 25, "Transition": 3, "ForeshadowSetup": 10, "ForeshadowReveal": 5 },
+        "Climax": { "MainPlot": 65, "SidePlot": 5, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 30 },
+        "Ending": { "MainPlot": 60, "SidePlot": 5, "Transition": 5, "ForeshadowSetup": 0, "ForeshadowReveal": 30 }
+      },
+      "Weights": {
+        "VolumeMain": 0,
+        "MainPlot": 5,
+        "SidePlot": 2,
+        "Transition": 1,
+        "ForeshadowSetup": 1,
+        "ForeshadowReveal": 2
+      }
+    },
+    {
+      "Key": "Romance",
+      "ChaptersPerVolume": { "Recommended": 130, "Floor": 100, "Ceiling": 200 },
+      "Stages": { "Beginning": 12, "Rising": 45, "Climax": 28, "Ending": 15 },
+      "Mix": {
+        "Beginning": { "MainPlot": 60, "SidePlot": 25, "Transition": 0, "ForeshadowSetup": 15, "ForeshadowReveal": 0 },
+        "Rising": { "MainPlot": 40, "SidePlot": 42, "Transition": 3, "ForeshadowSetup": 10, "ForeshadowReveal": 5 },
+        "Climax": { "MainPlot": 55, "SidePlot": 20, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 25 },
+        "Ending": { "MainPlot": 55, "SidePlot": 15, "Transition": 5, "ForeshadowSetup": 0, "ForeshadowReveal": 25 }
+      },
+      "Weights": {
+        "VolumeMain": 0,
+        "MainPlot": 4,
+        "SidePlot": 3,
+        "Transition": 1,
+        "ForeshadowSetup": 1,
+        "ForeshadowReveal": 2
+      }
+    },
+    {
+      "Key": "SlowBurn",
+      "ChaptersPerVolume": { "Recommended": 130, "Floor": 100, "Ceiling": 200 },
+      "Stages": { "Beginning": 15, "Rising": 48, "Climax": 22, "Ending": 15 },
+      "Mix": {
+        "Beginning": { "MainPlot": 60, "SidePlot": 10, "Transition": 5, "ForeshadowSetup": 25, "ForeshadowReveal": 0 },
+        "Rising": { "MainPlot": 50, "SidePlot": 27, "Transition": 3, "ForeshadowSetup": 15, "ForeshadowReveal": 5 },
+        "Climax": { "MainPlot": 55, "SidePlot": 10, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 35 },
+        "Ending": { "MainPlot": 55, "SidePlot": 5, "Transition": 10, "ForeshadowSetup": 0, "ForeshadowReveal": 30 }
+      },
+      "Weights": {
+        "VolumeMain": 0,
+        "MainPlot": 4,
+        "SidePlot": 2,
+        "Transition": 2,
+        "ForeshadowSetup": 2,
+        "ForeshadowReveal": 2
+      }
+    },
+    {
+      "Key": "Dread",
+      "ChaptersPerVolume": { "Recommended": 130, "Floor": 100, "Ceiling": 200 },
+      "Stages": { "Beginning": 15, "Rising": 45, "Climax": 25, "Ending": 15 },
+      "Mix": {
+        "Beginning": { "MainPlot": 60, "SidePlot": 5, "Transition": 5, "ForeshadowSetup": 30, "ForeshadowReveal": 0 },
+        "Rising": { "MainPlot": 45, "SidePlot": 20, "Transition": 5, "ForeshadowSetup": 25, "ForeshadowReveal": 5 },
+        "Climax": { "MainPlot": 50, "SidePlot": 5, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 45 },
+        "Ending": { "MainPlot": 50, "SidePlot": 0, "Transition": 5, "ForeshadowSetup": 0, "ForeshadowReveal": 45 }
+      },
+      "Weights": {
+        "VolumeMain": 0,
+        "MainPlot": 4,
+        "SidePlot": 2,
+        "Transition": 2,
+        "ForeshadowSetup": 2,
+        "ForeshadowReveal": 3
+      }
+    },
+    {
+      "Key": "Homestead",
+      "ChaptersPerVolume": { "Recommended": 130, "Floor": 100, "Ceiling": 200 },
+      "Stages": { "Beginning": 15, "Rising": 50, "Climax": 22, "Ending": 13 },
+      "Mix": {
+        "Beginning": { "MainPlot": 55, "SidePlot": 25, "Transition": 0, "ForeshadowSetup": 20, "ForeshadowReveal": 0 },
+        "Rising": { "MainPlot": 40, "SidePlot": 40, "Transition": 3, "ForeshadowSetup": 12, "ForeshadowReveal": 5 },
+        "Climax": { "MainPlot": 55, "SidePlot": 15, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 30 },
+        "Ending": { "MainPlot": 50, "SidePlot": 20, "Transition": 5, "ForeshadowSetup": 0, "ForeshadowReveal": 25 }
+      },
+      "Weights": {
+        "VolumeMain": 0,
+        "MainPlot": 3,
+        "SidePlot": 3,
+        "Transition": 2,
+        "ForeshadowSetup": 2,
+        "ForeshadowReveal": 2
+      }
+    },
+    {
+      "Key": "ShortBurst",
+      "ChaptersPerVolume": { "Recommended": 10, "Floor": 1, "Ceiling": 20 },
+      "Stages": { "Beginning": 10, "Rising": 40, "Climax": 40, "Ending": 10 },
+      "Mix": {
+        "Beginning": { "MainPlot": 80, "SidePlot": 0, "Transition": 0, "ForeshadowSetup": 20, "ForeshadowReveal": 0 },
+        "Rising": { "MainPlot": 80, "SidePlot": 10, "Transition": 0, "ForeshadowSetup": 10, "ForeshadowReveal": 0 },
+        "Climax": { "MainPlot": 70, "SidePlot": 0, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 30 },
+        "Ending": { "MainPlot": 60, "SidePlot": 0, "Transition": 0, "ForeshadowSetup": 0, "ForeshadowReveal": 40 }
+      },
+      "Weights": {
+        "VolumeMain": 0,
+        "MainPlot": 5,
+        "SidePlot": 1,
+        "Transition": 1,
+        "ForeshadowSetup": 1,
+        "ForeshadowReveal": 2
+      },
+      "Skips": [1, 2, 3, 5]
+    }
+  ],
+  "Genres": {
+    "Manuscript": "Mainstream",
+    "Chuanyuechongsheng": "Mainstream",
+    "Dushi": "Mainstream",
+    "Guyan": "Mainstream",
+    "Wuxia": "Mainstream",
+    "Xianxia": "Mainstream",
+    "Xuanhuan": "Mainstream",
+    "Xuanyi": "Mainstream",
+    "Xitong": "FastPaced",
+    "Youxi": "FastPaced",
+    "Tiyu": "FastPaced",
+    "Tongren": "FastPaced",
+    "Qingxiaoshuo": "FastPaced",
+    "Wuxianliu": "FastPaced",
+    "Danmei": "Romance",
+    "Yanqing": "Romance",
+    "Lishi": "SlowBurn",
+    "Junshi": "SlowBurn",
+    "Kehuan": "SlowBurn",
+    "Qihuan": "SlowBurn",
+    "Xianshi": "SlowBurn",
+    "Mori": "SlowBurn",
+    "Kongbu": "Dread",
+    "Lingyi": "Dread",
+    "Zhongtian": "Homestead",
+    "Duanpianshuangwen": "ShortBurst"
+  }
+}

@@ -1,0 +1,488 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:po="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    mc:Ignorable="po">
+
+    <DrawingImage x:Key="LibraryIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="8,3,12,18" RadiusX="1.5" RadiusY="1.5" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="4,3,4.5,18" RadiusX="1.5" RadiusY="1.5" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="11,7.4,6,1.6" RadiusX="0.8" RadiusY="0.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="11,11.4,6,1.6" RadiusX="0.8" RadiusY="0.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <DrawingImage x:Key="SettingsIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconTrackBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="4,6.4,16,1.6" RadiusX="0.8" RadiusY="0.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconTrackBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="4,11.2,16,1.6" RadiusX="0.8" RadiusY="0.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconTrackBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="4,16,16,1.6" RadiusX="0.8" RadiusY="0.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="9,7.2" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconWarnBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="15,12" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconOkBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="11,16.8" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="AppearanceIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <DrawingGroup>
+                    <DrawingGroup.ClipGeometry>
+                        <EllipseGeometry Center="12,12" RadiusX="8" RadiusY="8" />
+                    </DrawingGroup.ClipGeometry>
+                    <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                        <GeometryDrawing.Geometry>
+                            <RectangleGeometry Rect="4,4,8,16" />
+                        </GeometryDrawing.Geometry>
+                    </GeometryDrawing>
+                    <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                        <GeometryDrawing.Geometry>
+                            <RectangleGeometry Rect="12,4,8,16" />
+                        </GeometryDrawing.Geometry>
+                    </GeometryDrawing>
+                </DrawingGroup>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <DrawingImage x:Key="FileIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="5,3,14,18" RadiusX="2" RadiusY="2" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="8,7.5,8,1.5" RadiusX="0.75" RadiusY="0.75" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="8,11.25,8,1.5" RadiusX="0.75" RadiusY="0.75" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="8,15,5,1.5" RadiusX="0.75" RadiusY="0.75" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <DrawingImage x:Key="ConfigIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconTrackBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="5,3,14,18" RadiusX="2" RadiusY="2" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="8,7.5,8,1.5" RadiusX="0.75" RadiusY="0.75" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="8,11.25,5,1.5" RadiusX="0.75" RadiusY="0.75" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconWarnBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="15.5,15.5" RadiusX="3.4" RadiusY="3.4" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="AssistantIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconTrackBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="3,5,18,13" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="9,11" RadiusX="1.7" RadiusY="1.7" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="15,11" RadiusX="1.7" RadiusY="1.7" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M8.4,18 H15.6 L12,21.6 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconWarnBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="11.25,1.4,1.5,3.2" RadiusX="0.75" RadiusY="0.75" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="NotificationIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M12,3.2 C15.2,3.2 17.8,5.8 17.8,9 V13.4 L19.6,16.6 H4.4 L6.2,13.4 V9 C6.2,5.8 8.8,3.2 12,3.2 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="12,18.8" RadiusX="2.4" RadiusY="2.4" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconWarnBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="17.6,6" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="AboutIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="12,12" RadiusX="9" RadiusY="9" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="12,7.4" RadiusX="1.5" RadiusY="1.5" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="10.6,10.4,2.8,7.2" RadiusX="1.4" RadiusY="1.4" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="FontIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry FillRule="EvenOdd"
+                                      Figures="M12,3.4 L18.8,17.4 L15.9,17.4 L14.6,14.6 L9.4,14.6 L8.1,17.4 L5.2,17.4 Z M12,7.9 L10.4,12.1 L13.6,12.1 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="5.2,19.2,13.6,1.6" RadiusX="0.8" RadiusY="0.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="LanguageIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry FillRule="EvenOdd"
+                                      Figures="M3.2,12 A8.8,8.8 0 0 1 20.8,12 A8.8,8.8 0 0 1 3.2,12 Z M4.8,12 A7.2,7.2 0 0 1 19.2,12 A7.2,7.2 0 0 1 4.8,12 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry FillRule="EvenOdd"
+                                      Figures="M12,3.2 A4.6,8.8 0 0 1 12,20.8 A4.6,8.8 0 0 1 12,3.2 Z M12,4.8 A3,7.2 0 0 1 12,19.2 A3,7.2 0 0 1 12,4.8 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="3.6,11.2,16.8,1.6" RadiusX="0.8" RadiusY="0.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="WindowIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="3.2,4.4,17.6,15.2" RadiusX="2.2" RadiusY="2.2" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="3.2,4.4,17.6,3.6" RadiusX="1.8" RadiusY="1.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="5.6,10.4,9.6,1.4" RadiusX="0.7" RadiusY="0.7" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="5.6,13.6,12.8,1.4" RadiusX="0.7" RadiusY="0.7" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="BackupIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="4.6,9.2,14.8,10.4" RadiusX="1.8" RadiusY="1.8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="3,4.4,18,4" RadiusX="1.5" RadiusY="1.5" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconOkBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M10.9,10.6 H13.1 V13.9 H15.6 L12,17.6 L8.4,13.9 H10.9 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="CleanupIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="6.2,8.6,11.6,12" RadiusX="2" RadiusY="2" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="{DynamicResource IconTrackBrush}" Thickness="1.4" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M9.6,11.6 V17.6 M12,11.6 V17.6 M14.4,11.6 V17.6" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="4.4,5.6,15.2,2.6" RadiusX="1.3" RadiusY="1.3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="9.6,3.2,4.8,2.2" RadiusX="1.1" RadiusY="1.1" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="NetworkIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="{DynamicResource IconTrackBrush}" Thickness="1.6" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M12,7 L6.4,17 M12,7 L17.6,17 M6.4,17 L17.6,17" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="6.4,17.4" RadiusX="2.6" RadiusY="2.6" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="17.6,17.4" RadiusX="2.6" RadiusY="2.6" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="12,6.4" RadiusX="3" RadiusY="3" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="UpdateIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconSecondaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="3.6,18,16.8,2.4" RadiusX="1.2" RadiusY="1.2" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconTrackBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M12,2.6 A9,9 0 0 1 20.4,8.4 L18.6,9.1 A7.2,7.2 0 0 0 12,4.4 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconOkBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M10.7,3.4 H13.3 V9.4 H16.4 L12,14.6 L7.6,9.4 H10.7 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+    <DrawingImage x:Key="ResetIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,24,24" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="{DynamicResource IconTrackBrush}" Thickness="2" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M12,4.6 A7.4,7.4 0 1 1 5.1,14.6" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconWarnBrush}">
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M12,1.4 L12,7.8 L7.6,4.6 Z" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource IconPrimaryBrush}">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="12,12" RadiusX="2.6" RadiusY="2.6" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+</ResourceDictionary>

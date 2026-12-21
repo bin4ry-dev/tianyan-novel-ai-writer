@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="LeafTracking" xml:space="preserve"><value>追踪账本</value></data>
+  <data name="HintTracking" xml:space="preserve"><value>追踪账本是写作过程中攒出来的东西：每写完一章，AI 申报这一章改变了什么，代码校验通过后按十二个分区写进账本，下一章生成时它就是比对基准。所以它只有写过的章才有内容，这一页是给你在出问题时插手的入口，日常写作不用来这里。</value></data>
+  <data name="HintTrackingEntities" xml:space="preserve"><value>这张表装两种实体，都不在设计域里。一种是道具、秘密、誓约、截止，它们不是你在开书前列出来的，是写的过程中冒出来的，清单归账本自己管。另一种是临时角色、临时势力、临时地点：正文提到了、但你还没在角色、势力、地点里建条目的人和地方，先记在这里，账本照常追踪它们的状态。临时条目只在这一章真正入账时才落下来，被重写掉的那几稿不留痕迹；某一章重写后不再提它、别处也没有记录时会自动清掉。每条记着它是 AI 申报时自动加的还是你手建的、第一次出现在哪一章。改名只改显示名，标识与它名下的全部历史不动。</value></data>
+  <data name="HintTrackingMerge" xml:space="preserve"><value>合并是这一页存在的主要理由。AI 把「玄铁剑」和「那把黑剑」当成两件东西时，没有任何自动办法能判定它们是同一件，只能你选两条点一下合并——源的全部状态历史会改挂到目标标识上，源那一条消失。临时条目还可以并进它那一域里已经建好的条目：AI 把你写过的「老槐树下」又记成了临时地点，就选中它、填那个地点的标识合并，设计域一行不动，所以也不需要重新打包。删除只在这条实体没有任何状态记录时才允许。</value></data>
+  <data name="HintTrackingPromote" xml:space="preserve"><value>临时条目觉得值得正式设定时，选中它点「建成正式条目」：会在对应的角色、势力或地点里新建一条同名条目，账本里挂在临时标识下的全部状态记录一并改挂过去，临时那一条消失。新条目只有名字，设定要你去那一域里补。设计域多了一条，打包产物随之过期，下一次写正文前会要求重新打包，这是预期行为。</value></data>
+  <data name="HintTrackingRecords" xml:space="preserve"><value>十二个分区按标题竖排，每个标题下是那个分区的逐章记录，没有记录的分区不出现。这一格是只读的阅览视图，和条目页点阅览之后一样：不分块、没有内滚动，记录顺着往下铺，整页一个滚动条。一个分区最多列最近 40 条，更早的在标题下说一句有多少没列出来——它们在账本文件里一条不少，生成下一章时照常拿去比对，这里只是不往屏幕上铺。分区的合并方式不同：累积型留全部历史（要判「状态不能倒退、能力是怎么丢的」就得看历史），覆盖型只留最新一条，混合型是一格状态取最新加一个列表累积。记录里存的是标识，名字是打开这一页时按标识解析出来的，所以改名之后这里跟着变。</value></data>
+  <data name="HintTrackingGaps" xml:space="preserve"><value>每卷写到末章时系统会存一份当时的账本快照，跨卷参照要用它——第九卷开头得知道第一卷末主角什么境界。你不按顺序写、或者中途改过卷章分配时可能漏存。补这一份不需要你决定什么：它按账本流水重算截到那一卷为止的状态，结果唯一、不调模型，所以打开这一页时代码自己就补了，页面上没有这一格。</value></data>
+  <data name="HintTrackingUnbooked" xml:space="preserve"><value>正文写进盘了而账本没有这一章，就叫未入账，三种成因：重写用尽仍然没过校验、生成中途取消、你自己改过正文但没重新申报。这种章会让后面每一章的比对基准缺一段，所以生成下一章之前系统会问你一句。点重新申报只把这一章的正文交给 AI，要求它只出变更声明、不重写正文。</value></data>
+  <data name="HintTrackingLoose" xml:space="preserve"><value>直接把 txt 丢进正文目录时，盘上有正文而目录树里没有这一章，账本也就无处可标。这一格把这类文件列出来，点一下给它补一个索引行，之后就能走重新申报把它补进账本。</value></data>
+  <data name="HintTrackingShaky" xml:space="preserve"><value>跳着写、或者前面有章没入账时，系统会先问你一句；你回答照旧往下写，那一章就记一格基准不全——它自己入了账，但它写的时候拿到的比对基准缺一段，所以后面查出来的矛盾可能追不到源头。这一格把这些章列出来，回头补齐前面那几章之后，重写这一章能让它变干净。</value></data>
+  <data name="HintLedgerStale" xml:space="preserve"><value>改动或删掉一条设定（角色、势力、地点、剧情等）时，引用了它的下游条目会被标成"待复核"——它们是照旧内容写的，上游一变就可能对不上。这一格把这些下游列出来，点一条就只重生成那一条，走和初次生成一样的闸门；重建成功后它自动从这里消失。不想现在动的可以先放着，标记不会丢。</value></data>
+  <data name="HintTrackingDigests" xml:space="preserve"><value>每章入账时代码顺手落一份章节摘要，供窗口之外那些章的注入使用。取消、崩溃、或者删章之后可能出现两种缺口：入了账却没有摘要，或者摘要指着一个已经不存在的章。补法是按正文与账本把缺的拼出来、把孤立的连同它的里程碑行一起删掉，纯字符串拼接、不调模型，所以和补存档一样由打开这一页时自动做掉，页面上没有这一格。两样一共补了多少会在实体注册表那一格的标题上说一句。</value></data>
+  <data name="HintTrackingIndexes" xml:space="preserve"><value>向量索引是长距离召回那一路的底子：每写完一章，代码用随程序发的本地嵌入模型把这一章切段编成向量，落在缓存区，删章会跟着清掉。这一格列出还没有向量的章——存量作品第一次开、或者清过缓存之后会有一批，点补建按章逐个补，可以随时停下，已经建好的留着。模型不在时这一路自动关掉，关键词与全文两路照旧工作。</value></data>
+  <data name="HintTrackingFaults" xml:space="preserve"><value>这一格把账本的几类缺口收在一起，一行一类：未入账的章节、待复核的设定、索引外的正文、向量索引缺口、基准不全的章。哪一类有东西才出现哪一行，一行都没有时这一格说一句「账本没有缺口」，所以这一格里只要出现行就是真有事要办。每行给条数与头几条明细，明细按阅读顺序排，也就是先按卷、再按卷内次序。按钮办多少各不相同：未入账与待复核各调一次模型，所以一次只办最靠前的那一条——先修最早出问题的那一章，后面的基准才接得上，办完这一条清单会重排，接着点就是下一条；索引外的正文按正式章号归入全书规模对应的已建卷，没有合法位置或编号已占用时不补；向量索引一次补完整本，按章逐个走、带进度。基准不全那一行没有按钮，它是个记号，补齐前面几章之后重写那一章才消得掉。三类会跑久的（补索引、重新申报、复核重建）各带一个取消，停下来已经做完的留着。</value></data>
+  <data name="SectionLedgerEntities" xml:space="preserve"><value>实体注册表</value></data>
+  <data name="SectionLedgerRecords" xml:space="preserve"><value>状态</value></data>
+  <data name="SectionLedgerFaults" xml:space="preserve"><value>问题</value></data>
+  <data name="SectionLedgerGaps" xml:space="preserve"><value>缺存档的卷</value></data>
+  <data name="SectionLedgerUnbooked" xml:space="preserve"><value>未入账的章节</value></data>
+  <data name="SectionLedgerLoose" xml:space="preserve"><value>索引外的正文</value></data>
+  <data name="SectionLedgerShaky" xml:space="preserve"><value>基准不全的章</value></data>
+  <data name="SectionLedgerStale" xml:space="preserve"><value>待复核的设定</value></data>
+  <data name="SectionLedgerDigests" xml:space="preserve"><value>摘要缺口</value></data>
+  <data name="SectionLedgerIndexes" xml:space="preserve"><value>向量索引缺口</value></data>
+  <data name="ButtonLedgerIndex" xml:space="preserve"><value>补建索引</value></data>
+  <data name="StatusLedgerIndexEmpty" xml:space="preserve"><value>索引没有缺口，一章都不用补</value></data>
+  <data name="StatusLedgerIndexOff" xml:space="preserve"><value>内置的嵌入模型不在，向量那一路关着；关键词与全文两路照旧工作</value></data>
+  <data name="StatusLedgerIndexStopped" xml:space="preserve"><value>补建停下了，已经建好的那几章留着，下次接着补</value></data>
+  <data name="StatusLedgerIndexed" xml:space="preserve"><value>补建了 {0} 的向量索引</value></data>
+  <data name="StatusIndexStaleTitle" xml:space="preserve"><value>换了嵌入模型，向量索引要重建</value></data>
+  <data name="StatusIndexStaleMessage" xml:space="preserve"><value>嵌入模型换过了，旧的向量是上一个模型编的，认不回来，所以这一本有 {0} 章缺索引。到账本页点补建索引重新编一遍；在那之前长距离召回这一路空着，关键词与全文两路照旧工作。</value></data>
+  <data name="StatusLedgerMended" xml:space="preserve"><value>顺手补了 {0} 处摘要与存档缺口</value></data>
+  <data name="NoneLedgerEntities" xml:space="preserve"><value>还没有实体。道具、秘密、誓约、截止这几类是写的过程中冒出来的，临时角色、临时势力、临时地点也由 AI 申报时记进来，所以这张表在写第一章之前是空的。</value></data>
+  <data name="NoneLedgerRecords" xml:space="preserve"><value>还没有记录。每写完一章，AI 申报这一章改变了什么，校验通过后按分区写进来，有记录的分区才会在这里列出一块。</value></data>
+  <data name="NoneLedgerFaults" xml:space="preserve"><value>账本没有缺口，这一本是干净的。</value></data>
+  <data name="FieldLedgerName" xml:space="preserve"><value>名称</value></data>
+  <data name="FieldLedgerTarget" xml:space="preserve"><value>并到哪个标识</value></data>
+  <data name="ButtonLedgerRename" xml:space="preserve"><value>改名</value></data>
+  <data name="ButtonLedgerMerge" xml:space="preserve"><value>合并</value></data>
+  <data name="ButtonLedgerPromote" xml:space="preserve"><value>建成正式条目</value></data>
+  <data name="ButtonLedgerRemove" xml:space="preserve"><value>删除</value></data>
+  <data name="ButtonLedgerCreate" xml:space="preserve"><value>新建</value></data>
+  <data name="ButtonLedgerAdopt" xml:space="preserve"><value>补索引</value></data>
+  <data name="ButtonLedgerRevise" xml:space="preserve"><value>复核重建</value></data>
+  <data name="ButtonLedgerDeclare" xml:space="preserve"><value>重新申报</value></data>
+  <data name="AccessLedgerEntities" xml:space="preserve"><value>账本实体清单</value></data>
+  <data name="AccessLedgerPartitions" xml:space="preserve"><value>账本分区清单</value></data>
+  <data name="AccessLedgerFaults" xml:space="preserve"><value>账本缺口清单</value></data>
+  <data name="SummaryLedgerElided" xml:space="preserve"><value>更早的 {0} 条没有列出</value></data>
+  <data name="SummaryLedgerAuthored" xml:space="preserve"><value>作者手建</value></data>
+  <data name="SummaryLedgerDeclared" xml:space="preserve"><value>写作中申报</value></data>
+  <data name="SummaryLedgerBooked" xml:space="preserve"><value>已入账</value></data>
+  <data name="SummaryLedgerPending" xml:space="preserve"><value>未入账</value></data>
+  <data name="SummaryLedgerFailed" xml:space="preserve"><value>未入账：变更没过校验</value></data>
+  <data name="SummaryLedgerStale" xml:space="preserve"><value>正文已改，账本可能失准</value></data>
+  <data name="StatusLedgerMergeRefused" xml:space="preserve"><value>合并没做：目标标识不存在或类别不同</value></data>
+  <data name="StatusLedgerPromoteRefused" xml:space="preserve"><value>只有临时条目能建成正式条目</value></data>
+  <data name="StatusLedgerRemoveRefused" xml:space="preserve"><value>删不掉：账本里还有它的记录，先合并或先删那些记录</value></data>
+  <data name="StatusLedgerAdoptNoVolume" xml:space="preserve"><value>补不了：这部书还没有卷，正文没有可挂的位置</value></data>
+  <data name="StatusLedgerAdoptNothing" xml:space="preserve"><value>没补上：这几份正文的标识不合法或者索引里已经有了</value></data>
+  <data name="StatusLedgerDeclaring" xml:space="preserve"><value>正在按 {0} 的正文重新申报……</value></data>
+  <data name="StatusLedgerDeclared" xml:space="preserve"><value>{0} 已经重新申报并入账</value></data>
+  <data name="StatusLedgerDeclareRefused" xml:space="preserve"><value>{0} 没能入账，问题在下面的清单里</value></data>
+  <data name="StatusLedgerDeclareStopped" xml:space="preserve"><value>{0} 的重新申报被取消了</value></data>
+  <data name="StatusLedgerRevising" xml:space="preserve"><value>正在复核重建 {0}……</value></data>
+  <data name="StatusLedgerRevised" xml:space="preserve"><value>{0} 已重建</value></data>
+  <data name="StatusLedgerReviseStopped" xml:space="preserve"><value>{0} 的重建被取消了</value></data>
+  <data name="StatusLedgerReviseRefused" xml:space="preserve"><value>{0} 没能重建，问题在下面的清单里</value></data>
+  <data name="StatusLedgerAdopted" xml:space="preserve"><value>已补 {0} 行索引，已按全书规模归入各自所属卷</value></data>
+  <data name="StatusLedgerRenamed" xml:space="preserve"><value>已改名为 {0}，标识与历史都没动</value></data>
+  <data name="StatusLedgerMerged" xml:space="preserve"><value>已把 {0} 并进 {1}</value></data>
+  <data name="StatusLedgerPromoted" xml:space="preserve"><value>「{0}」已建成正式条目 {1}，账本记录一并挂过去了</value></data>
+  <data name="StatusLedgerRemoved" xml:space="preserve"><value>已删除 {0}</value></data>
+  <data name="StatusLedgerCreated" xml:space="preserve"><value>已新建 {0}</value></data>
+  <data name="MessageLedgerRemove" xml:space="preserve"><value>删掉 {0}？删除即永久，没有回收站</value></data>
+  <data name="NoticeFieldsMissing" xml:space="preserve"><value>这几格没填或留空了：{0}。</value></data>
+  <data name="NoticeReferenceDangling" xml:space="preserve"><value>{0} 引用的 {1} 找不到对应条目</value></data>
+  <data name="NoticeReferenceDomainMismatch" xml:space="preserve"><value>{0} 的「{1}」填的 {2} 是{3}条目，这一格要的不是这个域，换成对的标识</value></data>
+  <data name="NoticeReferenceProse" xml:space="preserve"><value>{0} 的「{1}」认出了 {2}，但这一格里还混着说明文字；引用格只放标识，说明挪到对应的说明格</value></data>
+  <data name="NoticeReferencePacked" xml:space="preserve"><value>{0} 的「{1}」把 {2} 条引用挤在一格里，拆成多项分别填</value></data>
+  <data name="NoticeReferenceAmbiguous" xml:space="preserve"><value>{0} 的「{1}」填的「{2}」有多条同名条目，改填标识把它定准</value></data>
+  <data name="NoticeSiblingDuplicate" xml:space="preserve"><value>{0} 和已有的同名条目可能重复，确认要不要改名或合并</value></data>
+  <data name="NoticeOutputShapeBroken" xml:space="preserve"><value>{0} 这一轮的输出不是完整的 JSON，可能是被截断或混进了解释文字，没有一条能落盘的条目。</value></data>
+  <data name="NoticeSlotRepeated" xml:space="preserve"><value>这一批里序号 {0} 被几条同时占用，分不清各条该落在哪个位置，这一批没有落盘。可用的序号是：{1}</value></data>
+  <data name="NoticeSlotUnknown" xml:space="preserve"><value>序号 {0} 不在系统给的位置里，这几条没有落盘，缺的位置下一轮会补上。可用的序号是：{1}</value></data>
+  <data name="NoticePackageChapterGap" xml:space="preserve"><value>第 {0} 卷缺第 {1} 章，章号不连续；对这一卷再排一次章节纲要，缺的章号会补上</value></data>
+  <data name="NoticePackageBlueprintRepeated" xml:space="preserve"><value>{0} 挂了不止一份蓝图：{1}。正文分不清该照哪一份写，删掉多出来的那几份</value></data>
+  <data name="NoticePackageBlueprintVolume" xml:space="preserve"><value>蓝图 {0} 放在 {1} 下，它对应的章节 {2} 在 {3} 下，把蓝图挪到章节所在的那一卷</value></data>
+  <data name="LedgerCharacterStates" xml:space="preserve"><value>角色状态</value></data>
+  <data name="LedgerCharacterPlaces" xml:space="preserve"><value>角色位置</value></data>
+  <data name="LedgerConflicts" xml:space="preserve"><value>冲突进度</value></data>
+  <data name="LedgerForeshadowings" xml:space="preserve"><value>伏笔状态</value></data>
+  <data name="LedgerPlotPoints" xml:space="preserve"><value>剧情节点</value></data>
+  <data name="LedgerPlaceStates" xml:space="preserve"><value>地点状态</value></data>
+  <data name="LedgerFactionStates" xml:space="preserve"><value>势力状态</value></data>
+  <data name="LedgerTimeline" xml:space="preserve"><value>时间线</value></data>
+  <data name="LedgerProps" xml:space="preserve"><value>物品状态</value></data>
+  <data name="LedgerSecrets" xml:space="preserve"><value>秘密状态</value></data>
+  <data name="LedgerPledges" xml:space="preserve"><value>誓约约束</value></data>
+  <data name="LedgerDeadlines" xml:space="preserve"><value>截止约束</value></data>
+  <data name="LedgerEntityProp" xml:space="preserve"><value>道具</value></data>
+  <data name="LedgerEntitySecret" xml:space="preserve"><value>秘密</value></data>
+  <data name="LedgerEntityPledge" xml:space="preserve"><value>誓约</value></data>
+  <data name="LedgerEntityDeadline" xml:space="preserve"><value>截止</value></data>
+  <data name="LedgerEntityDraftCharacter" xml:space="preserve"><value>临时角色</value></data>
+  <data name="LedgerEntityDraftFaction" xml:space="preserve"><value>临时势力</value></data>
+  <data name="LedgerEntityDraftPlace" xml:space="preserve"><value>临时地点</value></data>
+  <data name="NoticeAllocationNoPlots" xml:space="preserve"><value>还没有剧情事件，先生成剧情再算卷章分配</value></data>
+  <data name="NoticeAllocationUnknownStage" xml:space="preserve"><value>剧情 {0} 的所属阶段不在取值表里</value></data>
+  <data name="NoticeAllocationCycle" xml:space="preserve"><value>前置剧情成环，这几条排不出先后：{0}</value></data>
+  <data name="NoticeAllocationEmptyVolume" xml:space="preserve"><value>第 {0} 卷没有分到剧情</value></data>
+  <data name="NoticeAllocationNoClimax" xml:space="preserve"><value>第 {0} 卷缺主线剧情，撑不起这一卷的高潮</value></data>
+  <data name="NoticeAllocationTooManyPlots" xml:space="preserve"><value>第 {0} 卷 {1} 章装不下 {2} 条剧情，请加章数或减事件</value></data>
+  <data name="NoticeAllocationTooManyVolumes" xml:space="preserve"><value>要 {0} 卷但只有 {1} 章，一卷至少一章，已按 {1} 卷分配</value></data>
+  <data name="NoticeAllocationChapterMismatch" xml:space="preserve"><value>各卷章数合计 {0} 章，与总章数 {1} 章不符，分配表算错了</value></data>
+  <data name="NoticeAllocationOutOfOrder" xml:space="preserve"><value>剧情 {0} 排在它的前置 {1} 之前</value></data>
+  <data name="NoticeLedgerForeshadowRepeatedSetup" xml:space="preserve"><value>伏笔 {0} 已经揭示过了，不能再埋一次</value></data>
+  <data name="NoticeLedgerForeshadowRevealBeforeSetup" xml:space="preserve"><value>伏笔 {0} 被揭示了，但账本里从没记过它的埋设，可能是埋下它的那一章漏报了</value></data>
+  <data name="NoticeLedgerConflictBackward" xml:space="preserve"><value>冲突 {0} 的进度从「{1}」变回「{2}」，冲突只能往前推，化解了就不再重开</value></data>
+  <data name="NoticeLedgerTrustDeltaTooLarge" xml:space="preserve"><value>{0} 对 {1} 的信任度一章变动 {2}，超过上限 {3}</value></data>
+  <data name="NoticeLedgerLevelChangedWithoutEvent" xml:space="preserve"><value>{0} 的等级从「{1}」变成「{2}」，但这一条没写起因或关键事件</value></data>
+  <data name="NoticeLedgerAbilityLostWithoutEvent" xml:space="preserve"><value>{0} 失去了「{1}」，但这一条没写起因或关键事件</value></data>
+  <data name="NoticeLedgerMovementChainBreak" xml:space="preserve"><value>{0} 这一章的移动接不上：上一段停在 {1}，这一段从 {2} 出发</value></data>
+  <data name="NoticeLedgerPropHolderMismatch" xml:space="preserve"><value>道具 {0} 此刻在 {1} 手上，这一章却从 {2} 转出</value></data>
+  <data name="NoticeLedgerRelationContradiction" xml:space="preserve"><value>{0} 对 {1} 的信任在同一章里既升又降，请合成一条净变化再申报</value></data>
+  <data name="NoticeLedgerPledgeStatusBackward" xml:space="preserve"><value>誓约 {0} 的状态从「{1}」变成「{2}」，兑现或违背之后结局就定了</value></data>
+  <data name="NoticeLedgerDeadlineWithoutDue" xml:space="preserve"><value>截止 {0} 没给到期章号，逾期只能按悬置的章数估算，请补上到期章号</value></data>
+  <data name="NoticeLedgerDeadlineStatusBackward" xml:space="preserve"><value>截止 {0} 的状态从「{1}」变成「{2}」，达成或错过之后结局就定了</value></data>
+  <data name="NoticeLedgerSecretKnowerRepeated" xml:space="preserve"><value>{0} 已经知道秘密 {1}，这一章又申报了一次</value></data>
+  <data name="NoticeLedgerSecretStatusBackward" xml:space="preserve"><value>秘密 {0} 的状态从「{1}」退回「{2}」</value></data>
+  <data name="NoticeLedgerEntityMissing" xml:space="preserve"><value>{0} 的设定条目已经不在了，账本里还留着它的记录</value></data>
+  <data name="NoticeLedgerEntityAppended" xml:space="preserve"><value>「{0}」已记成{2} {3}</value></data>
+  <data name="NoticeProseDropped" xml:space="preserve"><value>「{0}」对不上任何{1}，这一格已经留空</value></data>
+  <data name="NoticeProseMismatched" xml:space="preserve"><value>标识 {0} 配的名字是「{1}」，而这个名字属于 {2}；先按标识记了，请核一下是不是记混了</value></data>
+  <data name="NoticePackageVolumeReference" xml:space="preserve"><value>分卷 {0} 引用的 {1} 不存在</value></data>
+  <data name="NoticePackageChapterReference" xml:space="preserve"><value>章节 {0} 引用的 {1} 不存在</value></data>
+  <data name="NoticePackageBlueprintReference" xml:space="preserve"><value>蓝图 {0} 引用的 {1} 不存在</value></data>
+  <data name="NoticePackageChapterWithoutVolume" xml:space="preserve"><value>章节 {0} 没挂在任何一卷下</value></data>
+  <data name="NoticePackageBlueprintWithoutChapter" xml:space="preserve"><value>蓝图 {0} 没挂在任何一章下</value></data>
+  <data name="NoticePackageChapterWithoutBlueprint" xml:space="preserve"><value>{0} 还没有蓝图。章节与蓝图要一一对应，先给这一章补上蓝图再打包</value></data>
+  <data name="NoticePackageDuplicateNumber" xml:space="preserve"><value>第 {0} 章有两条章节条目：{1}</value></data>
+  <data name="NoticePackageBeyondChapter" xml:space="preserve"><value>蓝图 {0} 用了本章没声明的 {1}</value></data>
+  <data name="NoticePackageChapterOutsideVolume" xml:space="preserve"><value>{0} 的章号是第 {1} 章，落在第 {2} 卷的 {3} 章之外，分配表改过之后它没有跟着挪</value></data>
+  <data name="NoticePackageStagingMismatch" xml:space="preserve"><value>{0} 的产物里 {1} 不在索引里，这一批产物已丢弃</value></data>
+  <data name="NoticePackageForeshadowNeverPaid" xml:space="preserve"><value>伏笔 {0} 埋了，但没有任何一条剧情揭示它</value></data>
+  <data name="NoticePackageConflictNeverTouched" xml:space="preserve"><value>带冲突的剧情 {0} 没有任何一章提到</value></data>
+  <data name="NoticePackageEmptyChapter" xml:space="preserve"><value>章节 {0} 没有角色、势力、地点里的任何一样</value></data>
+  <data name="NoticePackageEmptyWork" xml:space="preserve"><value>当前没有任何内容，先在设计、创作域生成完整内容再进行打包</value></data>
+  <data name="NoticePackageNothingToPack" xml:space="preserve"><value>设计域有内容，但一章都还没有，先在创作域把分卷与章节铺出来再进行打包</value></data>
+  <data name="NoticeProseShapeBroken" xml:space="preserve"><value>模型没按约定出：正文与变更那两格没凑齐，这一轮判协议层失败</value></data>
+  <data name="NoticeProseHalvesRepeated" xml:space="preserve"><value>这一章前半段与后半段太像，像是把同一段写了两遍</value></data>
+  <data name="NoticeProseOpeningRepeated" xml:space="preserve"><value>这一章开头与上一章结尾太像，像是把上一章的收束又写了一遍</value></data>
+  <data name="NoticeProseRefused" xml:space="preserve"><value>模型没写正文，返回的是一句拒答，换个端点或换个模型再试</value></data>
+  <data name="NoticeProseMissedReport" xml:space="preserve"><value>正文里写到了 {0}，但{1}那一格没有申报它的变化</value></data>
+  <data name="NoticeProsePatched" xml:space="preserve"><value>正文里写到了 {0}，{1}那一格没申报，已经替它补了一条</value></data>
+  <data name="NoticeProsePartitionMissing" xml:space="preserve"><value>变更里少了这些分区：{0}</value></data>
+  <data name="NoticeProseUnknownEntity" xml:space="preserve"><value>{0} 既不在索引里也不在账本里，这个标识是编的</value></data>
+  <data name="NoticeProseResolved" xml:space="preserve"><value>「{0}」按名字解析成了 {1}</value></data>
+  <data name="NoticeProseWordCount" xml:space="preserve"><value>这一章写了 {0} 字，目标是 {1} 字，超出允许的上下限</value></data>
+  <data name="NoticeProseEmpty" xml:space="preserve"><value>这一章的正文是空的，变更填得再全也不算交稿，必须把整章正文写出来</value></data>
+  <data name="NoticePolishOverflow" xml:space="preserve"><value>润色后涨到 {0} 字，原文 {1} 字，超出 {2}，技巧只许替换原表达不许叠加扩写</value></data>
+  <data name="NoticePolishShrunk" xml:space="preserve"><value>润色后只剩 {0} 字，原文 {1} 字，疑似模型没照做，这一次不采用润色结果</value></data>
+  <data name="NoticePolishDropped" xml:space="preserve"><value>润色后 {0} 只出现 {1} 次，原文里是 {2} 次，专名必须原样保留、出现次数不得减少</value></data>
+  <data name="NoticePolishMerged" xml:space="preserve"><value>润色后只剩 {0} 段，原文是 {1} 段，段落划分必须与原文一致，不许并段或漏段</value></data>
+  <data name="NoticePolishUnchanged" xml:space="preserve"><value>润色稿除空白外与原文一字不差，等于没有润色，必须按润色技巧真正改写</value></data>
+  <data name="NoticePolishWriteFailed" xml:space="preserve"><value>润色稿过了校验，但没能写回正文（磁盘或权限出错，详见日志），这一章仍是原稿</value></data>
+  <data name="NoticeProseParagraphRepeated" xml:space="preserve"><value>第 {0} 段与第 {1} 段太像，像是复读</value></data>
+  <data name="StatusSessionLostMessage" xml:space="preserve"><value>{0} 的会话文件读不回来，已经改名留了一份，这一次从空会话开始，之前的语感不在了</value></data>
+  <data name="NoticeScaleUnplanned" xml:space="preserve"><value>这本书还没有规模规划。要不要先定一下全书打算写多少章？定完之后角色、势力、剧情这些要几条都由代码按题材算好，不用再逐个问你。需要就说一声，我开规划弹窗；不需要就直接往下做，后面每次要数量时我再问。</value></data>
+  <data name="NoticePackagePlotUnplaced" xml:space="preserve"><value>剧情 {0} 不在卷章分配表里，它的内容进不了任何一卷。先重算一次分配，或者把这条剧情删掉。</value></data>
+  <data name="NoticePackageEntityUnused" xml:space="preserve"><value>{0} {1} 没有被任何章节用到。只是提醒：它要么还没排进剧情，要么该标成背景。</value></data>
+  <data name="NoticeReferenceOffStage" xml:space="preserve"><value>{0} 让 {1} 出场了，但他不在这一卷任何一条剧情的参与方里。要么把他写进某条剧情的参与方，要么标成龙套或背景，要么这一章别用他。</value></data>
+  <data name="NoticeScaleUnframed" xml:space="preserve"><value>这本书没有规模表，所以「剧情装不装得进卷章框架」这一项没有检查。大纲照样生成了，但卷数章数是按现有剧情反推的，不是按作者定的篇幅。要让这一项生效，先做一次全书规模规划。</value></data>
+  <data name="NoticeFrameChanged" xml:space="preserve"><value>规模或卷章结构已改变，或编号与所属卷存在冲突。本次结果未写入，请检查全书规模和卷章后重试。</value></data>
+</root>

@@ -1,0 +1,265 @@
+<UserControl x:Class="TY.Framework.General.Notifications.NotificationsPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:text="clr-namespace:TY.Framework.UI.Text"
+             xmlns:notifications="clr-namespace:TY.Framework.General.Notifications">
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static notifications:NotificationsText.SectionPopup}" IconKey="{x:Static icons:IconKeys.Notification}" Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static notifications:NotificationsText.FieldEnabled}">
+                    <CheckBox IsChecked="{Binding Enabled, Mode=TwoWay}"
+                              Content="{x:Static notifications:NotificationsText.CheckEnabled}"
+                              AutomationProperties.Name="{x:Static notifications:NotificationsText.FieldEnabled}" />
+                </ui:FormField>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="10" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static notifications:NotificationsText.FieldPlacement}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding AvailablePlacements}"
+                                  DisplayMemberPath="Name"
+                                  SelectedValuePath="Value"
+                                  SelectedValue="{Binding Placement, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessPlacement}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="2"
+                                  Header="{x:Static notifications:NotificationsText.FieldMinimumLevel}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding AvailableLevels}"
+                                  DisplayMemberPath="Name"
+                                  SelectedValuePath="Value"
+                                  SelectedValue="{Binding MinimumLevel, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static notifications:NotificationsText.FieldMinimumLevel}" />
+                    </ui:FormField>
+                </Grid>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="10" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static notifications:NotificationsText.FieldDuration}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding DurationSeconds, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessDuration}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="2"
+                                  Header="{x:Static notifications:NotificationsText.FieldVisibleCount}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding VisibleCount, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static notifications:NotificationsText.FieldVisibleCount}" />
+                    </ui:FormField>
+                </Grid>
+
+                <TextBlock Text="{Binding Validation}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="10" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0" Header="{x:Static notifications:NotificationsText.FieldHover}">
+                        <CheckBox IsChecked="{Binding KeepVisibleOnHover, Mode=TwoWay}"
+                                  Content="{x:Static notifications:NotificationsText.CheckHover}"
+                                  AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessHover}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="2" Header="{x:Static notifications:NotificationsText.FieldSound}">
+                        <CheckBox IsChecked="{Binding Sound, Mode=TwoWay}"
+                                  Content="{x:Static notifications:NotificationsText.CheckSound}"
+                                  AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessSound}" />
+                    </ui:FormField>
+                </Grid>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="10" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static notifications:NotificationsText.FieldQuietRange}"
+                                  HorizontalContentAlignment="Stretch">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox Grid.Column="0"
+                                     Text="{Binding QuietFrom, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                     IsEnabled="{Binding QuietHours}"
+                                     FontFamily="{DynamicResource AppFontFamilyMono}"
+                                     AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessQuietFrom}" />
+                            <TextBlock Grid.Column="1"
+                                       Text="{x:Static notifications:NotificationsText.QuietRangeSeparator}"
+                                       Margin="8,0,8,0"
+                                       VerticalAlignment="Center"
+                                       Foreground="{DynamicResource ShellMutedBrush}" />
+                            <TextBox Grid.Column="2"
+                                     Text="{Binding QuietTo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                     IsEnabled="{Binding QuietHours}"
+                                     FontFamily="{DynamicResource AppFontFamilyMono}"
+                                     AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessQuietTo}" />
+                        </Grid>
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="2" Header="{x:Static notifications:NotificationsText.FieldQuiet}">
+                        <CheckBox IsChecked="{Binding QuietHours, Mode=TwoWay}"
+                                  Content="{x:Static notifications:NotificationsText.CheckQuiet}"
+                                  AutomationProperties.Name="{x:Static notifications:NotificationsText.FieldQuietRange}" />
+                    </ui:FormField>
+                </Grid>
+
+                <TextBlock Text="{Binding Validation}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static text:FormText.Save}"
+                            Command="{Binding SaveCommand}"
+                            Padding="18,6" />
+                    <Button Content="{x:Static text:FormText.Reset}"
+                            Command="{Binding ResetCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                </StackPanel>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static notifications:NotificationsText.SectionTest}" IconKey="{x:Static icons:IconKeys.Settings}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <Grid Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <ItemsControl Grid.Column="0" ItemsSource="{Binding AvailableLevels}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel Orientation="Horizontal" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button Content="{Binding Name}"
+                                        Command="{Binding DataContext.TestCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                        CommandParameter="{Binding Value}"
+                                        Margin="0,0,10,0"
+                                        Padding="16,6" />
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+
+                    <StackPanel Grid.Column="1"
+                                Orientation="Horizontal"
+                                VerticalAlignment="Center">
+                        <Button Content="{x:Static notifications:NotificationsText.ButtonClearVisible}"
+                                Command="{Binding ClearVisibleCommand}"
+                                Padding="14,6" />
+                    </StackPanel>
+                </Grid>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static notifications:NotificationsText.SectionHistory}"
+                        IconKey="{x:Static icons:IconKeys.Notification}"
+                        Count="{Binding RecordCount}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <Grid Height="360"
+                      Margin="0,10,0,0">
+                    <ListBox ItemsSource="{Binding Records}"
+                             Style="{DynamicResource FormListStyle}"
+                             MaxHeight="360"
+                             VerticalAlignment="Stretch"
+                             AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessHistory}">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="0,0,0,6" ToolTip="{Binding Describe}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="{Binding MomentText}"
+                                                   Width="86"
+                                                   FontFamily="{DynamicResource AppFontFamilyMono}"
+                                                   FontSize="{DynamicResource AppFontSizeSmall}"
+                                                   VerticalAlignment="Center"
+                                                   Foreground="{DynamicResource ShellMutedBrush}" />
+                                        <TextBlock Text="{Binding LevelName}"
+                                                   Width="72"
+                                                   VerticalAlignment="Center"
+                                                   Foreground="{DynamicResource ShellMutedBrush}" />
+                                        <TextBlock Text="{Binding Title}"
+                                                   VerticalAlignment="Center"
+                                                   FontWeight="SemiBold"
+                                                   Foreground="{DynamicResource ShellForegroundBrush}" />
+                                    </StackPanel>
+                                    <TextBlock Text="{Binding Message}"
+                                               Margin="158,2,0,0"
+                                               TextWrapping="Wrap"
+                                               Foreground="{DynamicResource ShellMutedBrush}" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+
+                    <TextBlock Text="{x:Static notifications:NotificationsText.StatusEmptyHistory}"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"
+                               Foreground="{DynamicResource ShellMutedBrush}">
+                        <TextBlock.Style>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="Visibility" Value="Collapsed" />
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding RecordCount}" Value="0">
+                                        <Setter Property="Visibility" Value="Visible" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </TextBlock.Style>
+                    </TextBlock>
+                </Grid>
+
+                <Button Content="{x:Static notifications:NotificationsText.ButtonClearHistory}"
+                        Command="{Binding ClearHistoryCommand}"
+                        Margin="0,10,0,0"
+                        Padding="14,6"
+                        HorizontalAlignment="Right"
+                        AutomationProperties.Name="{x:Static notifications:NotificationsText.AccessClearHistory}" />
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static text:FormText.ConfigFile}" IconKey="{x:Static icons:IconKeys.Config}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBlock Text="{Binding OptionsFilePath}"
+                           FontFamily="{DynamicResource AppFontFamilyMono}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <Button Content="{x:Static text:FormText.OpenConfigDirectory}"
+                        Command="{Binding OpenConfigDirectoryCommand}"
+                        Margin="0,10,0,0"
+                        Padding="14,6"
+                        HorizontalAlignment="Right" />
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="SectionInterfaceFont" xml:space="preserve">
+    <value>Interface font</value>
+  </data>
+  <data name="HintSearch" xml:space="preserve">
+    <value>Type a name to filter both lists below; leave it empty to show everything</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="HintFamily" xml:space="preserve">
+    <value>With "Follow system" the Windows interface font is used. Each entry is drawn in its own font.</value>
+  </data>
+  <data name="AccessFamily" xml:space="preserve">
+    <value>Interface font selector</value>
+  </data>
+  <data name="FieldMono" xml:space="preserve">
+    <value>Monospace font</value>
+  </data>
+  <data name="HintMono" xml:space="preserve">
+    <value>Used for paths, logs and JSON where alignment matters. It does not follow the interface font.</value>
+  </data>
+  <data name="AccessMono" xml:space="preserve">
+    <value>Monospace font selector</value>
+  </data>
+  <data name="MonoBuiltIn" xml:space="preserve">
+    <value>Built-in (Consolas)</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Base size</value>
+  </data>
+  <data name="HintSize" xml:space="preserve">
+    <value>Headings, body text and small text are all derived from this base</value>
+  </data>
+  <data name="AccessSize" xml:space="preserve">
+    <value>Base font size selector</value>
+  </data>
+  <data name="FieldWeight" xml:space="preserve">
+    <value>Font weight</value>
+  </data>
+  <data name="HintWeight" xml:space="preserve">
+    <value>Slightly heavier overall, which reads better at small sizes</value>
+  </data>
+  <data name="AccessWeight" xml:space="preserve">
+    <value>Font weight selector</value>
+  </data>
+  <data name="WeightNormal" xml:space="preserve">
+    <value>Regular</value>
+  </data>
+  <data name="WeightMedium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="WeightSemiBold" xml:space="preserve">
+    <value>Semibold</value>
+  </data>
+  <data name="FieldScale" xml:space="preserve">
+    <value>Interface scale</value>
+  </data>
+  <data name="HintScale" xml:space="preserve">
+    <value>Scales the whole interface up or down, spacing and icons included</value>
+  </data>
+  <data name="AccessScale" xml:space="preserve">
+    <value>Interface scale selector</value>
+  </data>
+  <data name="FieldPreview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="PreviewSample" xml:space="preserve">
+    <value>天衍 Writing · Chapter One · Typography 12345</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>Font saved</value>
+  </data>
+  <data name="SizeChoice" xml:space="preserve">
+    <value>{0:0} pt</value>
+  </data>
+  <data name="ScaleChoice" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="NotifySavedFollowingSystem" xml:space="preserve">
+    <value>Font follows the system, base size {0}</value>
+  </data>
+  <data name="NotifySavedWithFamily" xml:space="preserve">
+    <value>Font "{0}", base size {1}</value>
+  </data>
+</root>

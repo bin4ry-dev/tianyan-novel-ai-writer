@@ -1,0 +1,78 @@
+<Window x:Class="TY.Framework.UI.Dialogs.ConfirmDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Width="420"
+        SizeToContent="Height"
+        ResizeMode="NoResize"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        Background="Transparent"
+        FontFamily="{DynamicResource AppFontFamily}"
+        FontSize="{DynamicResource AppFontSize}"
+        FontWeight="{DynamicResource AppFontWeight}">
+    <Border x:Name="Surface"
+            Background="{DynamicResource ShellPopupBrush}"
+            BorderBrush="{DynamicResource ShellGlassBorderBrush}"
+            BorderThickness="1"
+            CornerRadius="8"
+            SnapsToDevicePixels="True">
+        <Border.LayoutTransform>
+            <ScaleTransform ScaleX="{DynamicResource AppScale}" ScaleY="{DynamicResource AppScale}" />
+        </Border.LayoutTransform>
+
+        <Border x:Name="GradientArea"
+                Background="{DynamicResource ShellBackgroundGradientBrush}"
+                CornerRadius="7">
+            <Grid RowDefinitions="Auto,*">
+                <Border x:Name="TitleArea"
+                        Grid.Row="0"
+                        Background="Transparent"
+                        BorderBrush="{DynamicResource ShellChromeBorderBrush}"
+                        BorderThickness="0,0,0,1"
+                        Padding="18,8"
+                        MouseLeftButtonDown="OnDragArea">
+                    <TextBlock x:Name="TitleText"
+                               Text="{Binding Title}"
+                               FontSize="{DynamicResource AppFontSize}"
+                               FontWeight="SemiBold"
+                               TextWrapping="Wrap"
+                               Foreground="{DynamicResource ShellForegroundBrush}" />
+                </Border>
+
+                <Border x:Name="BodyArea"
+                        Grid.Row="1"
+                        Background="{DynamicResource ShellContentGlassBrush}"
+                        CornerRadius="0,0,7,7">
+                    <Grid RowDefinitions="*,Auto">
+                        <Border Grid.Row="0" Padding="22,20,22,22">
+                            <TextBlock x:Name="MessageText"
+                                       Text="{Binding Message}"
+                                       TextWrapping="Wrap"
+                                       Foreground="{DynamicResource ShellForegroundBrush}" />
+                        </Border>
+
+                        <Border x:Name="FooterArea" Grid.Row="1" Padding="22,0,22,20">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                <Button x:Name="CancelButton"
+                                        Content="{Binding CancelLabel}"
+                                        IsCancel="True"
+                                        MinWidth="88"
+                                        Padding="16,6" />
+                                <Button x:Name="ConfirmButton"
+                                        Content="{Binding ConfirmText}"
+                                        Style="{DynamicResource PrimaryButtonStyle}"
+                                        IsDefault="True"
+                                        MinWidth="88"
+                                        Margin="10,0,0,0"
+                                        Padding="16,6"
+                                        Click="OnConfirm" />
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+    </Border>
+</Window>

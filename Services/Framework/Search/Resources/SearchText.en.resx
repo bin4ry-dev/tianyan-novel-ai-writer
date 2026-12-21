@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ToolSearchDescription" xml:space="preserve"><value>Web search: pass keywords, query several search engines for public web pages, and get back titles, URLs and snippets so you can decide whether to fetch a page. Use it to look things up or to find a table-of-contents link by book title.</value></data>
+  <data name="ToolFetchDescription" xml:space="preserve"><value>Fetch web page text: pass a URL and get back cleaned body text (scripts, navigation and ads removed) for further reading or analysis. Read-only, changes nothing.</value></data>
+  <data name="ArgumentQuery" xml:space="preserve"><value>The search keywords.</value></data>
+  <data name="ArgumentUrl" xml:space="preserve"><value>The full URL of the page to fetch (starting with http or https).</value></data>
+  <data name="PreviewSearch" xml:space="preserve"><value>Web search: {0}</value></data>
+  <data name="PreviewFetch" xml:space="preserve"><value>Fetch page: {0}</value></data>
+  <data name="StatusSearchEmpty" xml:space="preserve"><value>No results this time. Try different keywords, or paste a URL directly.</value></data>
+  <data name="StatusFetchFailed" xml:space="preserve"><value>Could not retrieve this page; the address may be invalid, refused, or timed out. Try another URL.</value></data>
+  <data name="StatusResponseTooLarge" xml:space="preserve"><value>The web response exceeded the {0}-byte read limit; no content was returned.</value></data>
+  <data name="StatusAddressRejected" xml:space="preserve"><value>The address or redirect failed the public-address and redirect checks; no page content was obtained.</value></data>
+  <data name="StatusResponseEmpty" xml:space="preserve"><value>The web service returned an empty response body.</value></data>
+  <data name="StatusContentUnavailable" xml:space="preserve"><value>No readable body supported by this tool was extracted from the response.</value></data>
+</root>

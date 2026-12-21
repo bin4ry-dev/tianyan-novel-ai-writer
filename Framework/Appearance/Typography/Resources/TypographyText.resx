@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>  <data name="NavigationTitle" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="SectionInterfaceFont" xml:space="preserve">
+    <value>界面字体</value>
+  </data>
+  <data name="HintSearch" xml:space="preserve">
+    <value>输入名字筛选下面两个字体列表，留空显示全部</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="HintFamily" xml:space="preserve">
+    <value>选「跟随系统」时用 Windows 的界面字体，列表里每项按自己的字体显示</value>
+  </data>
+  <data name="AccessFamily" xml:space="preserve">
+    <value>界面字体选择</value>
+  </data>
+  <data name="FieldMono" xml:space="preserve">
+    <value>等宽字体</value>
+  </data>
+  <data name="HintMono" xml:space="preserve">
+    <value>路径、日志、JSON 这类要对齐的文本用它，不跟界面字体变</value>
+  </data>
+  <data name="AccessMono" xml:space="preserve">
+    <value>等宽字体选择</value>
+  </data>
+  <data name="MonoBuiltIn" xml:space="preserve">
+    <value>内置（Consolas）</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>基准字号</value>
+  </data>
+  <data name="HintSize" xml:space="preserve">
+    <value>标题、正文、小字都按这个基准等比推算</value>
+  </data>
+  <data name="AccessSize" xml:space="preserve">
+    <value>基准字号选择</value>
+  </data>
+  <data name="FieldWeight" xml:space="preserve">
+    <value>字重</value>
+  </data>
+  <data name="HintWeight" xml:space="preserve">
+    <value>整体加粗一点，字号偏小时更清楚</value>
+  </data>
+  <data name="AccessWeight" xml:space="preserve">
+    <value>字重选择</value>
+  </data>
+  <data name="WeightNormal" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="WeightMedium" xml:space="preserve">
+    <value>中等</value>
+  </data>
+  <data name="WeightSemiBold" xml:space="preserve">
+    <value>半粗</value>
+  </data>
+  <data name="FieldScale" xml:space="preserve">
+    <value>界面缩放</value>
+  </data>
+  <data name="HintScale" xml:space="preserve">
+    <value>整个界面按比例放大或缩小，间距与图标一起变</value>
+  </data>
+  <data name="AccessScale" xml:space="preserve">
+    <value>界面缩放选择</value>
+  </data>
+  <data name="FieldPreview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="PreviewSample" xml:space="preserve">
+    <value>天衍写作 · 第一章 风起 · Typography 12345</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>字体已保存</value>
+  </data>
+  <data name="SizeChoice" xml:space="preserve">
+    <value>{0:0} 号</value>
+  </data>
+  <data name="ScaleChoice" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="NotifySavedFollowingSystem" xml:space="preserve">
+    <value>字体跟随系统，基准字号 {0}</value>
+  </data>
+  <data name="NotifySavedWithFamily" xml:space="preserve">
+    <value>字体「{0}」，基准字号 {1}</value>
+  </data>
+</root>

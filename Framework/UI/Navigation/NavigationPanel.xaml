@@ -1,0 +1,33 @@
+<UserControl x:Class="TY.Framework.UI.Navigation.NavigationPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:menus="clr-namespace:TY.Framework.UI.Menus"
+             xmlns:trees="clr-namespace:TY.Framework.UI.Trees"
+             xmlns:navigation="clr-namespace:TY.Framework.UI.Navigation">
+    <Grid RowDefinitions="34,*">
+        <Border Grid.Row="0"
+                Padding="2,0"
+                BorderBrush="{DynamicResource ShellChromeBorderBrush}"
+                BorderThickness="0,0,0,1">
+            <TextBlock Text="{Binding Title}" Style="{DynamicResource PanelHeaderTextStyle}" />
+        </Border>
+        <trees:TreeList Grid.Row="1"
+                        Margin="6,4"
+                        Roots="{Binding Roots}"
+                        SelectedNode="{Binding SelectedNode, Mode=TwoWay}"
+                        ActivateCommand="{Binding ActivateCommand}"
+                        menus:ContextMenuHost.Entries="{Binding Menu}"
+                        menus:ContextMenuHost.SelectsOnRightClick="True"
+                        AutomationProperties.Name="{x:Static navigation:NavigationText.AccessTree}">
+            <trees:TreeList.NodeTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <controls:AppIcon IconKey="{Binding IconKey}" Margin="0,0,8,0" />
+                        <TextBlock Text="{Binding Title}" VerticalAlignment="Center" />
+                    </StackPanel>
+                </DataTemplate>
+            </trees:TreeList.NodeTemplate>
+        </trees:TreeList>
+    </Grid>
+</UserControl>

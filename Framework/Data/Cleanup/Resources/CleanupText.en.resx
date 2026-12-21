@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>Cache cleanup</value>
+  </data>
+  <data name="SectionUsage" xml:space="preserve">
+    <value>Reclaimable</value>
+  </data>
+  <data name="FieldUsage" xml:space="preserve">
+    <value>Reclaimable space</value>
+  </data>
+  <data name="HintUsage" xml:space="preserve">
+    <value>A cache is an intermediate result each feature can rebuild on its own. Clearing it only means the next run computes it again. Settings, logs and your works are not in there.</value>
+  </data>
+  <data name="ButtonMeasure" xml:space="preserve">
+    <value>Measure again</value>
+  </data>
+  <data name="UsageUnknown" xml:space="preserve">
+    <value>Not measured yet</value>
+  </data>
+  <data name="UsageNone" xml:space="preserve">
+    <value>Nothing to reclaim</value>
+  </data>
+  <data name="SectionDirectories" xml:space="preserve">
+    <value>Cache directories</value>
+  </data>
+  <data name="AccessDirectories" xml:space="preserve">
+    <value>Cache directory list</value>
+  </data>
+  <data name="HintDirectories" xml:space="preserve">
+    <value>The contents of the directories below are removed. The directories themselves stay.</value>
+  </data>
+  <data name="HintSafety" xml:space="preserve">
+    <value>Only directories named Cache are cleaned. File names, extensions and timestamps are never used to decide, and your works directory is out of scope.</value>
+  </data>
+  <data name="DirectoryNone" xml:space="preserve">
+    <value>No cache directory yet. They appear here once a feature starts writing caches.</value>
+  </data>
+  <data name="ButtonClean" xml:space="preserve">
+    <value>Clean cache</value>
+  </data>
+  <data name="ButtonOpenDirectory" xml:space="preserve">
+    <value>Open selected directory</value>
+  </data>
+  <data name="CleanTitle" xml:space="preserve">
+    <value>Clean the cache?</value>
+  </data>
+  <data name="CleanMessage" xml:space="preserve">
+    <value>Every feature regenerates what it needs next time. Settings, logs and your works are untouched.</value>
+  </data>
+  <data name="CleanConfirm" xml:space="preserve">
+    <value>Clean</value>
+  </data>
+  <data name="StatusMeasuring" xml:space="preserve">
+    <value>Measuring reclaimable space…</value>
+  </data>
+  <data name="StatusMeasured" xml:space="preserve">
+    <value>Measurement finished</value>
+  </data>
+  <data name="StatusCleaning" xml:space="preserve">
+    <value>Cleaning {0}%</value>
+  </data>
+  <data name="StatusOpenDirectoryFailed" xml:space="preserve">
+    <value>Could not open that directory. Please open the path above by hand.</value>
+  </data>
+  <data name="FolderSummary" xml:space="preserve">
+    <value>{0} in {1} files</value>
+  </data>
+  <data name="StatusNothingToClean" xml:space="preserve">
+    <value>Nothing to reclaim, no cleaning needed</value>
+  </data>
+  <data name="StatusCanceled" xml:space="preserve">
+    <value>Canceled</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Could not finish. See the log for why.</value>
+  </data>
+  <data name="NotifyCleanedTitle" xml:space="preserve">
+    <value>Cache cleaned</value>
+  </data>
+  <data name="SizeKilobytes" xml:space="preserve">
+    <value>{0:F1} KB</value>
+  </data>
+  <data name="SizeMegabytes" xml:space="preserve">
+    <value>{0:F1} MB</value>
+  </data>
+  <data name="UsageSummary" xml:space="preserve">
+    <value>{0} across {1} files</value>
+  </data>
+  <data name="UsageSummaryWithSkips" xml:space="preserve">
+    <value>{0} across {1} files; another {2} entries could not be read and are not counted</value>
+  </data>
+  <data name="StatusCleaned" xml:space="preserve">
+    <value>Cleaned {0} files and freed {1}</value>
+  </data>
+  <data name="StatusCleanedWithSkips" xml:space="preserve">
+    <value>Cleaned {0} files and freed {1}; {2} entries were in use or not permitted and were skipped. You can clean again later.</value>
+  </data>
+  <data name="NotifyCleanedMessage" xml:space="preserve">
+    <value>Freed {0}</value>
+  </data>
+</root>

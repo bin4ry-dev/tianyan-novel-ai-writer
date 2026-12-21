@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ToggleLeftBar" xml:space="preserve">
+    <value>折叠或展开左侧栏</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>最大化</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>还原</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>窗口置顶</value>
+  </data>
+  <data name="Unpin" xml:space="preserve">
+    <value>取消置顶</value>
+  </data>
+  <data name="AccessProjectSplitter" xml:space="preserve">
+    <value>调整项目栏宽度</value>
+  </data>
+  <data name="AccessTabStrip" xml:space="preserve">
+    <value>内容标签区</value>
+  </data>
+  <data name="CloseAllTabs" xml:space="preserve">
+    <value>关闭全部标签</value>
+  </data>
+  <data name="CloseAllTabsHint" xml:space="preserve">
+    <value>关闭全部标签，回到主页</value>
+  </data>
+  <data name="AccessChatSplitter" xml:space="preserve">
+    <value>调整对话区宽度</value>
+  </data>
+  <data name="AttachmentTooLargeTitle" xml:space="preserve">
+    <value>附件过大</value>
+  </data>
+  <data name="AttachmentTooLargeMessage" xml:space="preserve">
+    <value>单个文本附件最多为 {0:N0} KB，当前文件超过限制，未添加。请拆分文件后重试。</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>确定</value>
+  </data>
+</root>

@@ -1,0 +1,254 @@
+<UserControl x:Class="TY.Framework.Platform.Logging.LoggingPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:TY.Framework.UI.Controls"
+             xmlns:icons="clr-namespace:TY.Framework.UI.Icons"
+             xmlns:text="clr-namespace:TY.Framework.UI.Text"
+             xmlns:logging="clr-namespace:TY.Framework.Platform.Logging">
+    <ui:PageBody>
+
+        <ui:FormSection Header="{x:Static logging:LoggingText.SectionRetention}" IconKey="{x:Static icons:IconKeys.Settings}" Status="{Binding Status}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static logging:LoggingText.FieldLevel}">
+                    <ComboBox ItemsSource="{Binding AvailableLevels}"
+                              DisplayMemberPath="Name"
+                              SelectedValuePath="Value"
+                              SelectedValue="{Binding Level, Mode=TwoWay}"
+                              MinWidth="220"
+                              HorizontalAlignment="Left"
+                              AutomationProperties.Name="{x:Static logging:LoggingText.AccessLevel}" />
+                </ui:FormField>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="10" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="10" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static logging:LoggingText.FieldRetainedDays}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding RetainedDays, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static logging:LoggingText.FieldRetainedDays}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="2"
+                                  Header="{x:Static logging:LoggingText.FieldFileLimit}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding FileSizeLimitMegabytes, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static logging:LoggingText.AccessFileLimit}" />
+                    </ui:FormField>
+
+                    <ui:FormField Grid.Column="4"
+                                  Header="{x:Static logging:LoggingText.FieldTotalLimit}"
+                                  HorizontalContentAlignment="Stretch">
+                        <TextBox Text="{Binding TotalSizeLimitMegabytes, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AutomationProperties.Name="{x:Static logging:LoggingText.AccessTotalLimit}" />
+                    </ui:FormField>
+                </Grid>
+
+                <TextBlock Text="{Binding Validation}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static text:FormText.Save}"
+                            Command="{Binding SaveCommand}"
+                            Padding="18,6" />
+                    <Button Content="{x:Static text:FormText.Reset}"
+                            Command="{Binding ResetCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                    <Button Content="{x:Static logging:LoggingText.ButtonVerbose}"
+                            Command="{Binding ToggleVerboseCommand}"
+                            Margin="10,0,0,0"
+                            Padding="18,6" />
+                </StackPanel>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static logging:LoggingText.SectionModules}" IconKey="{x:Static icons:IconKeys.Settings}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <ui:FormField Header="{x:Static logging:LoggingText.FieldPrefix}">
+                    <TextBox Text="{Binding NewModulePrefix, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                             Width="320"
+                             HorizontalAlignment="Left"
+                             FontFamily="{DynamicResource AppFontFamilyMono}"
+                             AutomationProperties.Name="{x:Static logging:LoggingText.FieldPrefix}" />
+                </ui:FormField>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <ui:FormField Grid.Column="0"
+                                  Header="{x:Static logging:LoggingText.FieldModuleLevel}"
+                                  HorizontalContentAlignment="Stretch">
+                        <ComboBox ItemsSource="{Binding AvailableLevels}"
+                                  DisplayMemberPath="Name"
+                                  SelectedValuePath="Value"
+                                  SelectedValue="{Binding NewModuleLevel, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static logging:LoggingText.AccessModuleLevel}" />
+                    </ui:FormField>
+
+                    <Button Grid.Column="1"
+                            Content="{x:Static logging:LoggingText.ButtonAddModule}"
+                            Command="{Binding AddModuleCommand}"
+                            Margin="10,10,0,0"
+                            Padding="18,6"
+                            VerticalAlignment="Bottom"
+                            HorizontalAlignment="Right"
+                            AutomationProperties.Name="{x:Static logging:LoggingText.AccessAddModule}" />
+                </Grid>
+
+                <ListBox ItemsSource="{Binding ModuleLevels}"
+                         Style="{DynamicResource FormListStyle}"
+                         Margin="0,10,0,0"
+                         AutomationProperties.Name="{x:Static logging:LoggingText.AccessModuleList}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,6">
+                                <TextBlock Text="{Binding Prefix}"
+                                           Width="300"
+                                           VerticalAlignment="Center"
+                                           FontFamily="{DynamicResource AppFontFamilyMono}"
+                                           FontSize="{DynamicResource AppFontSizeSmall}"
+                                           Foreground="{DynamicResource ShellForegroundBrush}" />
+                                <TextBlock Text="{Binding Level}"
+                                           Width="100"
+                                           VerticalAlignment="Center"
+                                           Foreground="{DynamicResource ShellMutedBrush}" />
+                                <Button Content="{x:Static logging:LoggingText.ButtonRemoveModule}"
+                                        Command="{Binding DataContext.RemoveModuleCommand, RelativeSource={RelativeSource AncestorType=ListBox}}"
+                                        CommandParameter="{Binding}"
+                                        Padding="10,3"
+                                        AutomationProperties.Name="{x:Static logging:LoggingText.AccessRemoveModule}" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static logging:LoggingText.SectionFiles}"
+                        IconKey="{x:Static icons:IconKeys.File}"
+                        Count="{Binding FileCount}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBlock Text="{Binding FileSummary}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+                <TextBlock Text="{Binding LogDirectory}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static logging:LoggingText.ButtonOpenDirectory}"
+                            Command="{Binding OpenDirectoryCommand}"
+                            Padding="14,6" />
+                    <Button Content="{x:Static logging:LoggingText.ButtonRefresh}"
+                            Command="{Binding RefreshCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                    <Button Content="{x:Static logging:LoggingText.ButtonClearFiles}"
+                            Command="{Binding ClearFilesCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                    <Button Content="{x:Static logging:LoggingText.ButtonCancelClear}"
+                            Command="{Binding ClearFilesCancelCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                </StackPanel>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static logging:LoggingText.SectionPreview}" IconKey="{x:Static icons:IconKeys.File}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <Border Margin="0,10,0,0"
+                        MaxHeight="240"
+                        CornerRadius="4"
+                        BorderThickness="1"
+                        BorderBrush="{DynamicResource ShellChromeBorderBrush}"
+                        Background="{DynamicResource ShellFieldBrush}">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                                  HorizontalScrollBarVisibility="Auto"
+                                  Padding="10,8">
+                        <TextBox Text="{Binding Preview, Mode=OneWay}"
+                                 IsReadOnly="True"
+                                 BorderThickness="0"
+                                 Background="Transparent"
+                                 FontFamily="{DynamicResource AppFontFamilyMono}"
+                                 FontSize="{DynamicResource AppFontSizeSmall}"
+                                 TextWrapping="NoWrap"
+                                 AutomationProperties.Name="{x:Static logging:LoggingText.AccessPreview}" />
+                    </ScrollViewer>
+                </Border>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static logging:LoggingText.SectionCrash}"
+                        IconKey="{x:Static icons:IconKeys.Config}"
+                        Count="{Binding CrashCount}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <CheckBox IsChecked="{Binding CrashPrompt, Mode=TwoWay}"
+                          Margin="0,10,0,0"
+                          Content="{x:Static logging:LoggingText.CheckCrashPrompt}" />
+
+                <TextBlock Text="{Binding CrashSummary}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+                <TextBlock Text="{Binding CrashDirectory}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+
+                <ListBox ItemsSource="{Binding CrashReports}"
+                         Style="{DynamicResource FormListStyle}"
+                         Margin="0,10,0,0"
+                         AutomationProperties.Name="{x:Static logging:LoggingText.AccessCrashList}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Summary}"
+                                       ToolTip="{Binding Path}"
+                                       TextTrimming="CharacterEllipsis"
+                                       FontFamily="{DynamicResource AppFontFamilyMono}"
+                                       FontSize="{DynamicResource AppFontSizeSmall}"
+                                       Foreground="{DynamicResource ShellForegroundBrush}" />
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,10,0,0"
+                            HorizontalAlignment="Right">
+                    <Button Content="{x:Static logging:LoggingText.ButtonOpenCrashDirectory}"
+                            Command="{Binding OpenCrashDirectoryCommand}"
+                            Padding="14,6" />
+                    <Button Content="{x:Static logging:LoggingText.ButtonCopyLatestCrash}"
+                            Command="{Binding CopyLatestCrashCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                    <Button Content="{x:Static logging:LoggingText.ButtonClearCrashes}"
+                            Command="{Binding ClearCrashesCommand}"
+                            Margin="10,0,0,0"
+                            Padding="14,6" />
+                </StackPanel>
+            </StackPanel>
+        </ui:FormSection>
+
+        <ui:FormSection Header="{x:Static text:FormText.ConfigFile}" IconKey="{x:Static icons:IconKeys.Config}">
+            <StackPanel Style="{DynamicResource FormFieldsStyle}">
+                <TextBlock Text="{Binding OptionsFilePath}"
+                           Style="{DynamicResource PageHintTextStyle}" />
+                <Button Content="{x:Static text:FormText.OpenConfigDirectory}"
+                        Command="{Binding OpenConfigDirectoryCommand}"
+                        Margin="0,10,0,0"
+                        Padding="14,6"
+                        HorizontalAlignment="Right" />
+            </StackPanel>
+        </ui:FormSection>
+
+    </ui:PageBody>
+</UserControl>

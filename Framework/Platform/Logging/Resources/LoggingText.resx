@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavigationTitle" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="SectionRetention" xml:space="preserve">
+    <value>记录与保留</value>
+  </data>
+  <data name="FieldLevel" xml:space="preserve">
+    <value>记录级别</value>
+  </data>
+  <data name="AccessLevel" xml:space="preserve">
+    <value>记录级别选择</value>
+  </data>
+  <data name="FieldRetainedDays" xml:space="preserve">
+    <value>保留天数</value>
+  </data>
+  <data name="FieldFileLimit" xml:space="preserve">
+    <value>单文件上限（MB）</value>
+  </data>
+  <data name="AccessFileLimit" xml:space="preserve">
+    <value>单文件上限</value>
+  </data>
+  <data name="FieldTotalLimit" xml:space="preserve">
+    <value>总大小上限（MB）</value>
+  </data>
+  <data name="AccessTotalLimit" xml:space="preserve">
+    <value>总大小上限</value>
+  </data>
+  <data name="ButtonVerbose" xml:space="preserve">
+    <value>临时详细日志</value>
+  </data>
+  <data name="SectionModules" xml:space="preserve">
+    <value>模块级别</value>
+  </data>
+  <data name="HintRecording" xml:space="preserve">
+    <value>所有级别统一省略动态文本、地址、密钥、账号、稿件内容与异常消息，只保留固定事件、受控状态、计数和去掉文件路径的调用栈。异步队列最多 512 条；普通、警告、错误记录每秒分别最多 20、10、10 条，超出时丢弃并汇总，不阻塞操作。每条日志最多 3000 字符。保留天数可设 1～30 天，单文件最多 20 MB，总大小最多 200 MB，任一上限先到就清理最旧的日志；崩溃报告单份最多 16 KB，最多保留 20 份。缓冲约每 2 秒落盘，正常退出会排空队列，强制结束或断电可能丢失末尾记录。</value>
+  </data>
+  <data name="HintModules" xml:space="preserve">
+    <value>为指定命名空间前缀单独设定级别，未列出的走全局级别。保存并重启后生效。</value>
+  </data>
+  <data name="FieldPrefix" xml:space="preserve">
+    <value>命名空间前缀</value>
+  </data>
+  <data name="FieldModuleLevel" xml:space="preserve">
+    <value>级别</value>
+  </data>
+  <data name="AccessModuleLevel" xml:space="preserve">
+    <value>模块级别</value>
+  </data>
+  <data name="ButtonAddModule" xml:space="preserve">
+    <value>加入</value>
+  </data>
+  <data name="AccessAddModule" xml:space="preserve">
+    <value>加入模块级别</value>
+  </data>
+  <data name="AccessModuleList" xml:space="preserve">
+    <value>模块级别列表</value>
+  </data>
+  <data name="ButtonRemoveModule" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="AccessRemoveModule" xml:space="preserve">
+    <value>移除模块级别</value>
+  </data>
+  <data name="SectionFiles" xml:space="preserve">
+    <value>日志文件</value>
+  </data>
+  <data name="ButtonOpenDirectory" xml:space="preserve">
+    <value>打开日志目录</value>
+  </data>
+  <data name="ButtonRefresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="ButtonClearFiles" xml:space="preserve">
+    <value>清理日志</value>
+  </data>
+  <data name="ButtonCancelClear" xml:space="preserve">
+    <value>取消清理</value>
+  </data>
+  <data name="SectionPreview" xml:space="preserve">
+    <value>最近日志</value>
+  </data>
+  <data name="SectionCrash" xml:space="preserve">
+    <value>崩溃提示</value>
+  </data>
+  <data name="CheckCrashPrompt" xml:space="preserve">
+    <value>崩溃时弹出提示</value>
+  </data>
+  <data name="HintCrash" xml:space="preserve">
+    <value>崩溃报告始终会写入下面的目录，这一项只决定崩溃时是否弹窗询问。报告最多保留 20 份，超出后自动删除最旧的。</value>
+  </data>
+  <data name="ButtonOpenCrashDirectory" xml:space="preserve">
+    <value>打开崩溃报告目录</value>
+  </data>
+  <data name="ButtonClearCrashes" xml:space="preserve">
+    <value>清理崩溃报告</value>
+  </data>
+  <data name="ButtonCopyLatestCrash" xml:space="preserve">
+    <value>复制最近一份</value>
+  </data>
+  <data name="AccessCrashList" xml:space="preserve">
+    <value>崩溃报告列表</value>
+  </data>
+  <data name="NoCrashes" xml:space="preserve">
+    <value>暂无崩溃报告</value>
+  </data>
+  <data name="CrashPending" xml:space="preserve">
+    <value>正在统计崩溃报告…</value>
+  </data>
+  <data name="CrashOriginDispatcher" xml:space="preserve">
+    <value>界面线程</value>
+  </data>
+  <data name="CrashOriginBackground" xml:space="preserve">
+    <value>后台线程</value>
+  </data>
+  <data name="CrashPromptTitle" xml:space="preserve">
+    <value>程序遇到了无法继续的问题</value>
+  </data>
+  <data name="CrashPromptConfirm" xml:space="preserve">
+    <value>复制详情并打开目录</value>
+  </data>
+  <data name="StatusCrashCopied" xml:space="preserve">
+    <value>已复制最近一份崩溃报告</value>
+  </data>
+  <data name="StatusCrashCopyFailed" xml:space="preserve">
+    <value>复制失败，请手动打开崩溃报告目录</value>
+  </data>
+  <data name="StatusOpenCrashDirectoryFailed" xml:space="preserve">
+    <value>打不开崩溃报告目录，请手动打开上面的路径</value>
+  </data>
+  <data name="AccessPreview" xml:space="preserve">
+    <value>最近日志内容</value>
+  </data>
+  <data name="HintPreview" xml:space="preserve">
+    <value>显示最新日志文件的末尾内容，正在写入时也可读取</value>
+  </data>
+  <data name="PendingSummary" xml:space="preserve">
+    <value>正在统计日志文件…</value>
+  </data>
+  <data name="NoFiles" xml:space="preserve">
+    <value>暂无日志文件</value>
+  </data>
+  <data name="LevelVerbose" xml:space="preserve">
+    <value>详细（Verbose）</value>
+  </data>
+  <data name="LevelDebug" xml:space="preserve">
+    <value>调试（Debug）</value>
+  </data>
+  <data name="LevelInformation" xml:space="preserve">
+    <value>信息（Information）</value>
+  </data>
+  <data name="LevelWarning" xml:space="preserve">
+    <value>警告（Warning）</value>
+  </data>
+  <data name="LevelError" xml:space="preserve">
+    <value>错误（Error）</value>
+  </data>
+  <data name="LevelFatal" xml:space="preserve">
+    <value>致命（Fatal）</value>
+  </data>
+  <data name="ValidationRetainedDays" xml:space="preserve">
+    <value>保留天数必须在 1～30 天之间</value>
+  </data>
+  <data name="ValidationFileLimit" xml:space="preserve">
+    <value>单文件上限必须在 1～20 MB 之间</value>
+  </data>
+  <data name="ValidationTotalLimit" xml:space="preserve">
+    <value>总大小上限不能小于单文件上限，且不能超过 200 MB</value>
+  </data>
+  <data name="StatusLevelApplied" xml:space="preserve">
+    <value>级别已立即生效</value>
+  </data>
+  <data name="StatusSaved" xml:space="preserve">
+    <value>已保存。级别立即生效，保留策略与模块级别重启后生效</value>
+  </data>
+  <data name="StatusVerboseOn" xml:space="preserve"><value>已临时开启详细日志，日志量会增大并可能影响流式响应；未保存，重启或切换级别即恢复</value></data>
+  <data name="StatusVerboseOff" xml:space="preserve">
+    <value>已恢复为所选级别</value>
+  </data>
+  <data name="StatusModuleAdded" xml:space="preserve">
+    <value>已加入模块级别，保存并重启后生效</value>
+  </data>
+  <data name="StatusModuleRemoved" xml:space="preserve">
+    <value>已移除模块级别，保存并重启后生效</value>
+  </data>
+  <data name="StatusRefreshed" xml:space="preserve">
+    <value>已刷新</value>
+  </data>
+  <data name="StatusOpenDirectoryFailed" xml:space="preserve">
+    <value>打不开日志目录，请手动打开上面的路径</value>
+  </data>
+  <data name="StatusNothingCleared" xml:space="preserve">
+    <value>没有可删除的日志文件，当前正在写入的文件会被跳过</value>
+  </data>
+  <data name="StatusClearCanceled" xml:space="preserve">
+    <value>已取消清理，取消前删除的文件不会恢复</value>
+  </data>
+  <data name="NotifySavedTitle" xml:space="preserve">
+    <value>日志设置已保存</value>
+  </data>
+  <data name="NotifySavedMessage" xml:space="preserve">
+    <value>级别立即生效，保留策略重启后生效</value>
+  </data>
+  <data name="NotifyClearedTitle" xml:space="preserve">
+    <value>日志清理完成</value>
+  </data>
+  <data name="NotifyNothingCleared" xml:space="preserve">
+    <value>没有可删除的文件</value>
+  </data>
+  <data name="NotifyCanceledTitle" xml:space="preserve">
+    <value>已取消清理</value>
+  </data>
+  <data name="NotifyCanceledMessage" xml:space="preserve">
+    <value>取消前删除的文件不会恢复</value>
+  </data>
+  <data name="FileSummary" xml:space="preserve">
+    <value>{0} 个文件，共 {1:F2} MB</value>
+  </data>
+  <data name="StatusCleared" xml:space="preserve">
+    <value>已删除 {0} 个日志文件，正在写入的文件被跳过</value>
+  </data>
+  <data name="NotifyClearedMessage" xml:space="preserve">
+    <value>已删除 {0} 个文件，点这条可以打开日志目录</value>
+  </data>
+  <data name="CrashSummary" xml:space="preserve">
+    <value>{0} 份崩溃报告</value>
+  </data>
+  <data name="CrashEntry" xml:space="preserve">
+    <value>{0}　{1}</value>
+  </data>
+  <data name="CrashPromptMessage" xml:space="preserve">
+    <value>崩溃详情已写入：
+{0}
+
+点「复制详情并打开目录」会把这份报告复制到剪贴板，并打开它所在的目录。</value>
+  </data>
+  <data name="CrashReportHeader" xml:space="preserve">
+    <value>{0} 崩溃报告
+时间：{1}
+版本：{2}
+来源：{3}
+运行时：{4}
+系统：{5}</value>
+  </data>
+  <data name="StatusCrashesCleared" xml:space="preserve">
+    <value>已删除 {0} 份崩溃报告</value>
+  </data>
+</root>
