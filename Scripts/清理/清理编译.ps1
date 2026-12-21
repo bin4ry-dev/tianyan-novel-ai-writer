@@ -9,37 +9,75 @@ if (-not (Test-Path -LiteralPath $marker)) {
     exit 1
 }
 
-$targets = @(
-    '产物',
-    'Core\App\obj',
-    'Tests\bin',
-    'Tests\obj'
-)
-
 Write-Host "项目根目录：$projectRoot"
 Write-Host ""
 
 $removed = 0
 $skipped = 0
 
-foreach ($relative in $targets) {
-    $full = Join-Path $projectRoot $relative
+Push-Location -LiteralPath $projectRoot
 
-    if (-not (Test-Path -LiteralPath $full)) {
-        Write-Host "跳过  $relative（不存在）" -ForegroundColor DarkGray
+try {
+    if (Test-Path -LiteralPath '产物' -PathType Container) {
+        Remove-Item -LiteralPath '产物' -Recurse -Force
+        Write-Host "已删  产物" -ForegroundColor Green
+        $removed++
+    }
+    else {
+        Write-Host "跳过  产物（不存在）" -ForegroundColor DarkGray
         $skipped++
-        continue
     }
 
-    $leaf = Split-Path $full -Leaf
-    if ($leaf -ne '产物' -and $leaf -ne 'bin' -and $leaf -ne 'obj') {
-        Write-Host "拒绝  $relative（目标不是 产物、bin 或 obj）" -ForegroundColor Red
-        exit 1
+    if (Test-Path -LiteralPath 'Core\App\bin' -PathType Container) {
+        Remove-Item -LiteralPath 'Core\App\bin' -Recurse -Force
+        Write-Host "已删  Core\App\bin" -ForegroundColor Green
+        $removed++
+    }
+    else {
+        Write-Host "跳过  Core\App\bin（不存在）" -ForegroundColor DarkGray
+        $skipped++
     }
 
-    Remove-Item -LiteralPath $full -Recurse -Force
-    Write-Host "已删  $relative" -ForegroundColor Green
-    $removed++
+    if (Test-Path -LiteralPath 'Core\App\obj' -PathType Container) {
+        Remove-Item -LiteralPath 'Core\App\obj' -Recurse -Force
+        Write-Host "已删  Core\App\obj" -ForegroundColor Green
+        $removed++
+    }
+    else {
+        Write-Host "跳过  Core\App\obj（不存在）" -ForegroundColor DarkGray
+        $skipped++
+    }
+
+    if (Test-Path -LiteralPath 'Tests\bin' -PathType Container) {
+        Remove-Item -LiteralPath 'Tests\bin' -Recurse -Force
+        Write-Host "已删  Tests\bin" -ForegroundColor Green
+        $removed++
+    }
+    else {
+        Write-Host "跳过  Tests\bin（不存在）" -ForegroundColor DarkGray
+        $skipped++
+    }
+
+    if (Test-Path -LiteralPath 'Tests\obj' -PathType Container) {
+        Remove-Item -LiteralPath 'Tests\obj' -Recurse -Force
+        Write-Host "已删  Tests\obj" -ForegroundColor Green
+        $removed++
+    }
+    else {
+        Write-Host "跳过  Tests\obj（不存在）" -ForegroundColor DarkGray
+        $skipped++
+    }
+
+    $temporaryProjects = Get-ChildItem -LiteralPath 'Core\App' -Filter '天衍_*_wpftmp.csproj' -File -Force
+
+    foreach ($file in $temporaryProjects) {
+        Remove-Item -LiteralPath $file.FullName -Force
+        Write-Host "已删  Core\App\$($file.Name)" -ForegroundColor Green
+        $removed++
+    }
+}
+finally {
+    Pop-Location
 }
 
 Write-Host ""

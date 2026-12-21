@@ -167,6 +167,29 @@ function Get-Controls {
     return , $list.ToArray()
 }
 
+function Get-ImageInput {
+    param([string]$ProviderKey, [string]$Id, $Model, [string]$Kind)
+
+    if ($Kind -ne 'Chat' -or $null -eq $Model.modalities.input) { return $null }
+
+    $inputFacts = [ordered]@{
+        Vision = @($Model.modalities.input) -contains 'image'
+        Context = [int]$Model.limit.context
+    }
+    if ($Model.limit.input -gt 0) { $inputFacts.MaxInput = [int]$Model.limit.input }
+    if (-not $inputFacts.Vision) { return $inputFacts }
+
+    if ($ProviderKey -eq 'alibaba-cn' -and $Id -cmatch '^qwen(?:3-vl-(?:plus|30b-a3b|235b-a22b)|3\.[567]-(?:plus|flash)|3\.8-flash)$') {
+        $inputFacts.Meter = 'Grid32'
+    }
+    elseif ($ProviderKey -eq 'volcengine' -and $Id -cmatch '^doubao-seed-2-(?:0-(?:pro|mini|lite)|1-(?:pro|turbo))-\d{6}$') {
+        $inputFacts.Meter = 'UpperBound'
+        $inputFacts.Tokens = 1280
+    }
+
+    return $inputFacts
+}
+
 function Test-Fast {
     param($Model)
 
@@ -218,6 +241,7 @@ foreach ($providerKey in $providers) {
             ReasoningField = [string]$model.interleaved.field
             Status = [string]$model.status
             Fast = (Test-Fast -Model $model)
+            ImageInput = (Get-ImageInput -ProviderKey $providerKey -Id $id -Model $model -Kind $kind)
         })
 
         $vision = @($model.modalities.input) -contains 'image'
@@ -329,6 +353,7 @@ for ($index = 0; $index -lt $providerBuckets.Count; $index++) {
         if (-not [string]::IsNullOrWhiteSpace($entry.ReasoningField)) { $row.Add('ReasoningField', $entry.ReasoningField) }
         if (-not [string]::IsNullOrWhiteSpace($entry.Status)) { $row.Add('Status', $entry.Status) }
         if ($entry.Fast) { $row.Add('Fast', $true) }
+        if ($null -ne $entry.ImageInput) { $row.Add('ImageInput', $entry.ImageInput) }
 
         $comma = ''
         if ($inner -lt $served.Count - 1) { $comma = ',' }

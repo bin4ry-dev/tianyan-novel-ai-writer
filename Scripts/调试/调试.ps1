@@ -150,12 +150,25 @@ $env:TY_LOG_CONSOLE = '1'
 $env:DOTNET_ENVIRONMENT = 'Development'
 $env:TY_STORAGE_ROOT = Join-Path $projectRoot 'Storage'
 
+$endpointFile = Join-Path $env:TY_STORAGE_ROOT 'Framework\Membership\Settings\服务器.json'
+
+if ($env:TY_MEMBERSHIP_ENDPOINT) {
+    $endpointNote = "$env:TY_MEMBERSHIP_ENDPOINT  来自环境变量 TY_MEMBERSHIP_ENDPOINT，正式包不认这个变量"
+}
+elseif (Test-Path -LiteralPath $endpointFile) {
+    $endpointNote = "按 $endpointFile 指定的地址，正式包不认这个文件"
+}
+else {
+    $endpointNote = '内置正式服务器地址，和正式包同一套验证'
+}
+
 $jobReady = [TianYanDebugJob]::Create()
 
 Write-Host ""
 Write-Host "启动：$exe --debug"
 Write-Host "环境：TY_LOG_LEVEL=Debug  DOTNET_ENVIRONMENT=Development"
 Write-Host "存储：$env:TY_STORAGE_ROOT"
+Write-Host "授权：$endpointNote"
 Write-Host "日志：$(Join-Path $logDir '天衍-<日期>.log')  程序唯一的日志，下面实时跟读它"
 Write-Host "捕获：$stdoutLog"
 Write-Host "      $stderrLog  进程级崩溃与外部组件噪音都落这里"
